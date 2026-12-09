@@ -1,12 +1,14 @@
 # Local source material and extraction tools are not needed by the static site.
 SEMESTER_5_SWT301*.html
 Sever_1_SEMESTER_4_SSG105*.html
+Sever_1_SEMESTER_5_WDU203c*.html
 screencapture-*.pdf
 scripts/
 data/ocr_cache.json
 data/extraction_report.json
 data/ssg105/
 data/prj301/
+data/wdu203c/
 PRJ301_Questions_Answers
 # Local/browser artifacts
 .DS_Store

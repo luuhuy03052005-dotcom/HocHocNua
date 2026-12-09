@@ -433,6 +433,14 @@ DNS chạy mặc định ở cổng nào?\t53`;
         isCustom: false,
         questions: window.SSG105_DATA?.questions || [],
         updatedAt: null
+      },
+      {
+        id: 'WDU203c',
+        code: 'WDU203c',
+        title: 'User Experience Design — Semester 5',
+        isCustom: false,
+        questions: window.WDU203C_DATA?.questions || [],
+        updatedAt: null
       }
     ];
     const customs = customSets.map((s) => ({

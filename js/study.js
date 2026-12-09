@@ -885,6 +885,22 @@
         });
         btnRow.append(kwBtn, editBtn);
         unavail.append(headBadge, h2, btnRow);
+      } else {
+        unavail.replaceChildren();
+        const { el } = SWTApp.utils;
+        const headBadge = el('span', 'badge', 'Ôn tập kiến thức');
+        const h2 = el('h2', '', 'Chưa có tài liệu Lesson riêng cho ' + (curCourse?.code || courseCode));
+        const description = el('p', '', 'Bạn vẫn có thể học toàn bộ câu hỏi bằng Luyện nhanh, Flashcard, Keyword và Ngân hàng câu hỏi.');
+        const btnRow = el('div', 'action-group');
+        btnRow.style.justifyContent = 'center';
+        const keywordBtn = el('button', 'btn btn-primary btn-sm', 'Xem Keyword tự động');
+        keywordBtn.type = 'button';
+        keywordBtn.addEventListener('click', () => SWTApp.app?.selectTab('tab-keyword'));
+        const bankBtn = el('button', 'btn btn-secondary btn-sm', 'Mở ngân hàng câu hỏi');
+        bankBtn.type = 'button';
+        bankBtn.addEventListener('click', () => SWTApp.app?.selectTab('tab-bank'));
+        btnRow.append(keywordBtn, bankBtn);
+        unavail.append(headBadge, h2, description, btnRow);
       }
     }
     byId('study-content').hidden = !hasStudy;

@@ -6,7 +6,8 @@
   const COURSE_CONFIG = {
     SWT301: { id: 'SWT301', code: 'SWT301', subtitle: 'SWT301 — Software Testing — Semester 5', dataKey: 'SWT301_DATA', isCustom: false },
     SSG105: { id: 'SSG105', code: 'SSG105', subtitle: 'SSG105 — Communication & Teamwork Skills — Semester 4', dataKey: 'SSG105_DATA', isCustom: false },
-    PRJ301: { id: 'PRJ301', code: 'PRJ301', subtitle: 'PRJ301 — Java Web Application Development — Semester 4', dataKey: 'PRJ301_DATA', isCustom: false }
+    PRJ301: { id: 'PRJ301', code: 'PRJ301', subtitle: 'PRJ301 — Java Web Application Development — Semester 4', dataKey: 'PRJ301_DATA', isCustom: false },
+    WDU203C: { id: 'WDU203c', code: 'WDU203c', subtitle: 'WDU203c — User Experience Design — Semester 5', dataKey: 'WDU203C_DATA', isCustom: false }
   };
   let questions = [];
   let activeTabId = 'tab-practice';
@@ -265,7 +266,8 @@
     [
       ['SWT301', 'SWT301'],
       ['PRJ301', 'PRJ301'],
-      ['SSG105', 'SSG105']
+      ['SSG105', 'SSG105'],
+      ['WDU203c', 'WDU203c']
     ].forEach(([val, label]) => {
       const opt = el('option', '', label);
       opt.value = val;
