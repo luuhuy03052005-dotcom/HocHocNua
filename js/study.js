@@ -841,6 +841,8 @@
       ? window.PRJ301_STUDY
       : courseCode === 'SWT301'
       ? window.SWT301_STUDY
+      : courseCode === 'WDU203c'
+      ? window.WDU203C_STUDY
       : null;
     extra = courseCode === 'SSG105'
       ? window.SSG105_STUDY_EXTRA
