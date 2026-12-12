@@ -148,6 +148,26 @@
     summary.append(number, heading, pages);
 
     const body = el('div', 'study-lesson-body');
+    const patternGrid = el('div', 'study-pattern-grid');
+    (lesson.patterns || []).forEach((pattern) => {
+      const card = el('article', 'study-pattern-card');
+      const trigger = el('div', 'study-pattern-trigger');
+      trigger.append(
+        el('span', 'study-pattern-label', 'Khi thấy'),
+        el('mark', 'study-pattern-keyword', pattern.see || '')
+      );
+      const memory = el('div', 'study-pattern-row study-pattern-memory');
+      memory.append(el('span', 'study-pattern-label', 'Nhớ'), el('strong', '', pattern.remember || ''));
+      const answer = el('div', 'study-pattern-row study-pattern-answer');
+      answer.append(el('span', 'study-pattern-label', 'Chọn'), el('strong', '', pattern.choose || ''));
+      card.append(trigger, memory, answer);
+      if (pattern.avoid) {
+        const avoid = el('div', 'study-pattern-row study-pattern-avoid');
+        avoid.append(el('span', 'study-pattern-label', 'Tránh'), el('strong', '', pattern.avoid));
+        card.appendChild(avoid);
+      }
+      patternGrid.appendChild(card);
+    });
     const list = el('ul', 'study-point-list');
     (lesson.points || []).forEach((point) => {
       const item = el('li');
@@ -164,7 +184,9 @@
     });
     const remember = el('div', 'study-remember');
     remember.append(el('span', 'study-remember-label', studyMeta.summaryLabel || 'Cần nhớ'), el('p', '', lesson.remember || ''));
-    body.append(list, remember);
+    if (patternGrid.childElementCount) body.appendChild(patternGrid);
+    if (list.childElementCount) body.appendChild(list);
+    body.appendChild(remember);
 
     const supplement = extra?.lessonSupplements?.[String(lesson.number)];
     if (supplement) {
