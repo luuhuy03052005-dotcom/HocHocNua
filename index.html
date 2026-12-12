@@ -15,27 +15,27 @@
   </script>
   <title>Học tập 123 — Ôn tập và thi thử</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="css/tokens.css?v=multi-course-48">
-  <link rel="stylesheet" href="css/app.css?v=multi-course-48">
-  <script defer src="data/questions.js?v=multi-course-48"></script>
-  <script defer src="data/questions-ssg105.js?v=multi-course-48"></script>
-  <script defer src="data/questions-prj301.js?v=multi-course-48"></script>
-  <script defer src="data/questions-wdu203c.js?v=multi-course-48"></script>
-  <script defer src="data/study-wdu203c.js?v=multi-course-48"></script>
-  <script defer src="data/study-ssg105.js?v=multi-course-48"></script>
-  <script defer src="data/study-ssg105-extra.js?v=multi-course-48"></script>
-  <script defer src="data/study-ssg105-recall.js?v=multi-course-48"></script>
-  <script defer src="data/study-prj301.js?v=multi-course-48"></script>
-  <script defer src="data/study-swt301.js?v=multi-course-48"></script>
-  <script defer src="js/storage.js?v=multi-course-48"></script>
-  <script defer src="js/custom-sets.js?v=multi-course-48"></script>
-  <script defer src="js/concept-helper.js?v=multi-course-48"></script>
-  <script defer src="js/practice.js?v=multi-course-48"></script>
-  <script defer src="js/exam.js?v=multi-course-48"></script>
-  <script defer src="js/keyword.js?v=multi-course-48"></script>
-  <script defer src="js/study.js?v=multi-course-48"></script>
-  <script defer src="js/notes.js?v=multi-course-48"></script>
-  <script defer src="js/app.js?v=multi-course-48"></script>
+  <link rel="stylesheet" href="css/tokens.css?v=multi-course-49">
+  <link rel="stylesheet" href="css/app.css?v=multi-course-49">
+  <script defer src="data/questions.js?v=multi-course-49"></script>
+  <script defer src="data/questions-ssg105.js?v=multi-course-49"></script>
+  <script defer src="data/questions-prj301.js?v=multi-course-49"></script>
+  <script defer src="data/questions-wdu203c.js?v=multi-course-49"></script>
+  <script defer src="data/study-wdu203c.js?v=multi-course-49"></script>
+  <script defer src="data/study-ssg105.js?v=multi-course-49"></script>
+  <script defer src="data/study-ssg105-extra.js?v=multi-course-49"></script>
+  <script defer src="data/study-ssg105-recall.js?v=multi-course-49"></script>
+  <script defer src="data/study-prj301.js?v=multi-course-49"></script>
+  <script defer src="data/study-swt301.js?v=multi-course-49"></script>
+  <script defer src="js/storage.js?v=multi-course-49"></script>
+  <script defer src="js/custom-sets.js?v=multi-course-49"></script>
+  <script defer src="js/concept-helper.js?v=multi-course-49"></script>
+  <script defer src="js/practice.js?v=multi-course-49"></script>
+  <script defer src="js/exam.js?v=multi-course-49"></script>
+  <script defer src="js/keyword.js?v=multi-course-49"></script>
+  <script defer src="js/study.js?v=multi-course-49"></script>
+  <script defer src="js/notes.js?v=multi-course-49"></script>
+  <script defer src="js/app.js?v=multi-course-49"></script>
 </head>
 <body>
   <header class="topbar">
@@ -385,6 +385,35 @@
             </div>
             <div class="study-total-box"><strong id="study-total-count">0</strong><span>Lesson</span></div>
           </div>
+
+          <section class="study-wdu-cram card" id="study-wdu-cram" aria-labelledby="study-wdu-cram-title" hidden>
+            <div class="study-section-heading">
+              <div class="study-shortcuts-header-top">
+                <span class="badge badge-accent">Học đáp án trong 1 ngày</span>
+                <span class="badge badge-warning">Không học chữ A/B/C/D</span>
+              </div>
+              <h2 id="study-wdu-cram-title">Từ khóa câu hỏi → Nội dung đáp án đúng</h2>
+              <p class="study-wdu-cram-lead">Bỏ toàn bộ đáp án nhiễu và giải thích dài. Chia 328 câu thành 4 chặng, mỗi chặng khoảng 82 câu.</p>
+              <div class="study-wdu-warning">
+                <strong>⚠ Chống học nhầm:</strong>
+                <span>Có 4 nhóm câu hỏi trùng nguyên văn và vị trí đáp án có thể đổi. Hãy nhớ phần chữ màu xanh, không nhớ mỗi chữ cái.</span>
+              </div>
+            </div>
+            <div class="study-wdu-cram-tabs" id="study-wdu-cram-tabs" role="group" aria-label="Chọn chặng học đáp án">
+              <button type="button" class="distinction-kind-btn is-active" data-wdu-cram-segment="1">Chặng 1 · Câu 1–82</button>
+              <button type="button" class="distinction-kind-btn" data-wdu-cram-segment="2">Chặng 2 · Câu 83–164</button>
+              <button type="button" class="distinction-kind-btn" data-wdu-cram-segment="3">Chặng 3 · Câu 165–246</button>
+              <button type="button" class="distinction-kind-btn" data-wdu-cram-segment="4">Chặng 4 · Câu 247–328</button>
+              <button type="button" class="distinction-kind-btn" data-wdu-cram-segment="repeat">Đáp án bị lặp</button>
+            </div>
+            <div class="study-wdu-cram-toolbar">
+              <label for="study-wdu-cram-search" class="sr-only">Tìm câu hỏi hoặc đáp án đúng</label>
+              <input type="search" id="study-wdu-cram-search" placeholder="Tìm nhanh trong câu hỏi hoặc đáp án đúng...">
+              <span id="study-wdu-cram-count" class="counter-pill">0 câu</span>
+            </div>
+            <div id="study-wdu-cram-list" class="study-wdu-cram-list"></div>
+            <div id="study-wdu-cram-empty" class="study-empty" hidden>Không tìm thấy đáp án phù hợp.</div>
+          </section>
 
           <nav id="study-quick-jump" class="study-quick-jump card" aria-label="Đi nhanh đến phần ôn tập" hidden>
             <span class="study-quick-jump-label">Đi nhanh đến mục:</span>

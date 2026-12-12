@@ -21,6 +21,8 @@
   let swtRoteMode = 'anskw';
   let swtRoteQuery = '';
   let swtRoteChapter = 'all';
+  let wduCramSegment = '1';
+  let wduCramQuery = '';
   let activeCourseCode = '';
   let listenersBound = false;
 
@@ -480,6 +482,83 @@
     document.querySelectorAll('#study-lesson-list details').forEach((item) => { item.open = open; });
   }
 
+  function renderWduCram() {
+    const { byId, el, setText } = SWTApp.utils;
+    const list = byId('study-wdu-cram-list');
+    const empty = byId('study-wdu-cram-empty');
+    if (!list) return;
+    if (activeCourseCode !== 'WDU203c') {
+      list.replaceChildren();
+      return;
+    }
+
+    const questions = Array.isArray(window.WDU203C_DATA?.questions)
+      ? window.WDU203C_DATA.questions
+      : [];
+    const answerFrequency = new Map();
+    questions.forEach((question) => {
+      (question.options || []).forEach((option) => {
+        if (!(question.correctKeys || []).includes(option.key)) return;
+        const key = normalize(option.text);
+        answerFrequency.set(key, (answerFrequency.get(key) || 0) + 1);
+      });
+    });
+
+    const ranges = {
+      '1': [1, 82],
+      '2': [83, 164],
+      '3': [165, 246],
+      '4': [247, 328]
+    };
+    let filtered = questions.filter((question) => {
+      const correctOptions = (question.options || []).filter((option) => (question.correctKeys || []).includes(option.key));
+      if (wduCramSegment === 'repeat') {
+        return correctOptions.some((option) => (answerFrequency.get(normalize(option.text)) || 0) > 1);
+      }
+      const range = ranges[wduCramSegment] || ranges['1'];
+      return question.id >= range[0] && question.id <= range[1];
+    });
+    if (wduCramQuery) {
+      filtered = filtered.filter((question) => {
+        const answers = (question.options || [])
+          .filter((option) => (question.correctKeys || []).includes(option.key))
+          .map((option) => option.text);
+        return normalize([question.id, question.question, ...answers].join(' ')).includes(wduCramQuery);
+      });
+    }
+
+    list.replaceChildren();
+    filtered.forEach((question) => {
+      const card = el('article', 'study-wdu-answer-card');
+      const head = el('div', 'study-wdu-answer-head');
+      head.append(
+        el('span', 'badge badge-accent', '#' + question.id),
+        el('span', 'study-wdu-slide', 'Slide ' + question.slideNumber)
+      );
+      const cue = el('p', 'study-wdu-answer-cue', question.question);
+      const answers = el('div', 'study-wdu-correct-list');
+      (question.options || []).forEach((option) => {
+        if (!(question.correctKeys || []).includes(option.key)) return;
+        const answer = el('div', 'study-wdu-correct-answer');
+        answer.append(
+          el('span', 'study-wdu-answer-key', option.key),
+          el('mark', 'study-wdu-answer-text', option.text)
+        );
+        const frequency = answerFrequency.get(normalize(option.text)) || 1;
+        if (frequency > 1) answer.appendChild(el('span', 'badge study-wdu-repeat-badge', 'lặp ' + frequency + ' lần'));
+        answers.appendChild(answer);
+      });
+      card.append(head, cue, answers);
+      list.appendChild(card);
+    });
+
+    setText('study-wdu-cram-count', filtered.length + ' câu');
+    if (empty) empty.hidden = filtered.length !== 0;
+    document.querySelectorAll('[data-wdu-cram-segment]').forEach((button) => {
+      button.classList.toggle('is-active', button.getAttribute('data-wdu-cram-segment') === wduCramSegment);
+    });
+  }
+
   function swtChapterMatches(ch) {
     if (swtChapterFilter !== 'all' && String(ch.number) !== swtChapterFilter) return false;
     if (!swtConceptsQuery) return true;
@@ -882,6 +961,8 @@
     swtRoteMode = 'anskw';
     swtRoteQuery = '';
     swtRoteChapter = 'all';
+    wduCramSegment = '1';
+    wduCramQuery = '';
     distinctionsData = data && Array.isArray(data.distinctions) ? data.distinctions : [];
     distinctionsQuery = '';
     distinctionsCategory = 'all';
@@ -967,6 +1048,9 @@
     const quickJump = byId('study-quick-jump');
     if (quickJump) quickJump.hidden = !hasDistinctions;
 
+    const wduCram = byId('study-wdu-cram');
+    if (wduCram) wduCram.hidden = courseCode !== 'WDU203c';
+
     if (hasStudy) {
       const knowledgeOnly = Boolean(studyMeta.knowledgeOnly) || courseCode === 'SWT301' || courseCode === 'PRJ301';
       [
@@ -999,6 +1083,13 @@
         const totalUnit = document.querySelector('.study-total-box span');
         if (totalUnit) totalUnit.textContent = 'câu hỏi';
         setText('study-source-label', 'Software Testing — Semester 5');
+      } else if (courseCode === 'WDU203c') {
+        setText('study-intro-title', data?.meta?.title || 'Mẹo nhớ đáp án nhanh WDU203c');
+        setText('study-intro-description', 'Học nội dung đáp án đúng theo 4 chặng trong 1 ngày; không cần đọc đáp án nhiễu.');
+        setText('study-total-count', '328');
+        const totalUnit = document.querySelector('.study-total-box span');
+        if (totalUnit) totalUnit.textContent = 'câu hỏi';
+        setText('study-source-label', data?.meta?.source || 'Tổng hợp trực tiếp từ bộ đề');
       } else {
         const questionCount = data?.meta?.questionCount || extra?.meta?.basedOnQuestions || '';
         setText('study-intro-title', data?.meta?.title || 'Kiến thức trọng tâm');
@@ -1018,6 +1109,8 @@
         lessonSearch.value = '';
         lessonSearch.placeholder = data?.meta?.searchPlaceholder || 'Tìm Lesson hoặc thuật ngữ...';
       }
+      const wduCramSearch = byId('study-wdu-cram-search');
+      if (wduCramSearch) wduCramSearch.value = '';
       if (recallSearch) {
         recallSearch.value = '';
         recallSearch.placeholder = data?.meta?.recallPlaceholder || 'Ví dụ: thuật ngữ, tình huống hoặc đáp án...';
@@ -1042,6 +1135,7 @@
       renderSwtRote();
       renderSwtConcepts();
       renderDistinctions();
+      renderWduCram();
       renderExtra();
       render();
     }
@@ -1053,6 +1147,16 @@
         if (!btn) return;
         swtRoteMode = btn.getAttribute('data-rote-mode') || 'instant';
         renderSwtRote();
+      });
+      byId('study-wdu-cram-tabs')?.addEventListener('click', (event) => {
+        const button = event.target.closest('[data-wdu-cram-segment]');
+        if (!button) return;
+        wduCramSegment = button.getAttribute('data-wdu-cram-segment') || '1';
+        renderWduCram();
+      });
+      byId('study-wdu-cram-search')?.addEventListener('input', (event) => {
+        wduCramQuery = normalize(event.target.value);
+        renderWduCram();
       });
       byId('swt-rote-search')?.addEventListener('input', (event) => {
         swtRoteQuery = normalize(event.target.value);
