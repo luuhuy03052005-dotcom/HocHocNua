@@ -257,47 +257,116 @@
       suggestions.push(
         { label: 'Vì sao mình chọn sai?', prompt: 'Vì sao đáp án mình vừa chọn bị sai? Giải thích ngắn gọn, dễ hiểu giúp mình.', allowReveal: true },
         { label: 'Giải thích đáp án đúng', prompt: 'Giải thích ngắn gọn, dễ hiểu vì sao đáp án đúng là chính xác.', allowReveal: true },
-        { label: 'Mẹo nhớ khỏi sai lại', prompt: 'Cho mình 1 mẹo nhớ nhanh hoặc từ khóa nhận diện để lần sau gặp lại câu này không sai nữa.', allowReveal: true },
+        { label: 'Mẹo nhớ để khỏi sai lại', prompt: 'Cho mình 1 mẹo nhớ nhanh hoặc từ khóa nhận diện để lần sau gặp lại câu này không sai nữa.', allowReveal: true },
         { label: 'Phân biệt đáp án dễ nhầm', prompt: 'Phân biệt ngắn gọn các lựa chọn dễ gây nhầm lẫn nhất trong câu này.', allowReveal: true }
       );
     } else if (c.status === 'correct' || c.status === 'flipped') {
       suggestions.push(
-        { label: 'Tóm tắt bản chất (3 dòng)', prompt: 'Tóm tắt bản chất kiến thức của câu này trong đúng 3 dòng ngắn dễ nhớ.', allowReveal: true },
-        { label: 'Mẹo nhận diện nhanh', prompt: 'Cho mình mẹo nhìn từ khóa đề bài để chốt nhanh đáp án câu này khi đi thi.', allowReveal: true },
-        { label: 'So sánh đáp án nhiễu', prompt: 'Vì sao các phương án còn lại sai? So sánh thật ngắn gọn giúp mình.', allowReveal: true },
-        { label: 'Ví dụ thực tế dễ nhớ', prompt: 'Cho mình 1 ví dụ thực tế ngắn gọn minh họa kiến thức của câu này.', allowReveal: true }
+        { label: 'Tóm tắt bản chất trong 3 dòng', prompt: 'Tóm tắt bản chất kiến thức của câu này trong đúng 3 dòng ngắn dễ nhớ.', allowReveal: true },
+        { label: 'Mẹo nhận diện nhanh khi thi', prompt: 'Cho mình mẹo nhìn từ khóa đề bài để chốt nhanh đáp án câu này khi đi thi.', allowReveal: true },
+        { label: 'Vì sao các đáp án khác sai?', prompt: 'Vì sao các phương án còn lại sai? So sánh thật ngắn gọn giúp mình.', allowReveal: true },
+        { label: 'Cho 1 ví dụ thực tế dễ nhớ', prompt: 'Cho mình 1 ví dụ thực tế ngắn gọn minh họa kiến thức của câu này.', allowReveal: true }
       );
     } else {
-      // unanswered / selected / exam
       if (hintMode && !c.graded) {
         suggestions.push(
-          { label: 'Gợi ý tư duy (không lộ)', prompt: 'Gợi ý cho mình hướng tư duy và cách loại trừ cho câu này. Tuyệt đối KHÔNG lộ đáp án đúng.', allowReveal: false },
-          { label: 'Từ khóa quan trọng?', prompt: 'Chỉ ra các từ khóa quan trọng nhất trong đề bài này giúp mình (chưa lộ đáp án).', allowReveal: false },
-          { label: 'Giải thích thuật ngữ', prompt: 'Giải thích ngắn gọn, dễ hiểu các thuật ngữ chính xuất hiện trong câu này (chưa lộ đáp án).', allowReveal: false },
+          { label: 'Gợi ý tư duy (không lộ đáp án)', prompt: 'Gợi ý cho mình hướng tư duy và cách loại trừ cho câu này. Tuyệt đối KHÔNG lộ đáp án đúng.', allowReveal: false },
+          { label: 'Từ khóa quan trọng trong đề?', prompt: 'Chỉ ra các từ khóa quan trọng nhất trong đề bài này giúp mình (chưa lộ đáp án).', allowReveal: false },
+          { label: 'Giải thích các thuật ngữ', prompt: 'Giải thích ngắn gọn, dễ hiểu các thuật ngữ chính xuất hiện trong câu này (chưa lộ đáp án).', allowReveal: false },
           { label: 'Mở đáp án & giải thích', prompt: 'Mở đáp án đúng và giải thích ngắn gọn, dễ hiểu vì sao đáp án đó đúng.', allowReveal: true, isRevealChip: true }
         );
       } else {
         suggestions.push(
           { label: 'Giải thích đáp án đúng', prompt: 'Giải thích ngắn gọn, dễ hiểu đáp án đúng của câu này.', allowReveal: true },
           { label: 'Phân tích từng lựa chọn', prompt: 'Phân tích ngắn gọn đúng/sai của từng phương án trong câu này.', allowReveal: true },
-          { label: 'Mẹo nhớ nhanh', prompt: 'Cho mình mẹo nhớ nhanh câu này để đi thi đánh chuẩn.', allowReveal: true }
+          { label: 'Mẹo nhớ nhanh khi đi thi', prompt: 'Cho mình mẹo nhớ nhanh câu này để đi thi đánh chuẩn.', allowReveal: true }
         );
       }
       if (q.isMulti) {
         suggestions.push({ label: 'Cách loại trừ đáp án nhiễu?', prompt: 'Câu này chọn nhiều đáp án. Gợi ý cách nhận diện và loại trừ phương án nhiễu giúp mình (chưa lộ đáp án).', allowReveal: false });
       }
       if (q.fillBlank) {
-        suggestions.push({ label: 'Gợi ý dạng đáp án điền', prompt: 'Gợi ý cho mình dạng đáp án hoặc đơn vị/kiểu từ cần điền (không lộ đáp án chính xác).', allowReveal: false });
+        suggestions.push({ label: 'Gợi ý dạng đáp án cần điền', prompt: 'Gợi ý cho mình dạng đáp án hoặc đơn vị/kiểu từ cần điền (không lộ đáp án chính xác).', allowReveal: false });
       }
       if (questionHasCode(q)) {
         suggestions.push({ label: 'Phân tích từng dòng code', prompt: 'Giải thích ngắn gọn luồng chạy từng dòng code trong câu hỏi này (không lộ đáp án nếu mình chưa trả lời).', allowReveal: false });
       }
       if (Array.isArray(q.images) && q.images.length > 0) {
-        suggestions.push({ label: 'Cần nhìn gì trên hình?', prompt: 'Với câu có hình minh họa này, mình cần tập trung kiểm tra những chi tiết nào trên hình để giải?', allowReveal: false });
+        suggestions.push({ label: 'Cần nhìn chi tiết nào trên hình?', prompt: 'Với câu có hình minh họa này, mình cần tập trung kiểm tra những chi tiết nào trên hình để giải?', allowReveal: false });
       }
     }
 
     return suggestions.slice(0, 6);
+  }
+
+  function extractSuggestions(rawText) {
+    const src = String(rawText || '');
+    const markerIdx = src.search(/\n?\s*\[\[SUGGEST\]\]/i);
+    if (markerIdx < 0) {
+      return { text: src.trim(), followUps: [] };
+    }
+    const cleanText = src.slice(0, markerIdx).trim();
+    const tail = src.slice(markerIdx).replace(/^\s*\[\[SUGGEST\]\]\s*/i, '').trim();
+    const firstLine = tail.split('\n').map((l) => l.trim()).filter(Boolean).join(' | ');
+    const seen = new Set();
+    const followUps = firstLine
+      .split(/\s*\|\s*/)
+      .map((s) => s.replace(/^[-*•\d.)\s]+/, '').replace(/["`]+/g, '').trim())
+      .filter((s) => {
+        if (!s || s.length < 4 || s.length > 56) return false;
+        const k = s.toLowerCase();
+        if (seen.has(k)) return false;
+        seen.add(k);
+        return true;
+      })
+      .slice(0, 3);
+    return { text: cleanText || src.trim(), followUps };
+  }
+
+  function buildFollowUpSuggestions(ctx, msgs, revealAllowed, hintFirstEnabled) {
+    const c = ctx || currentCtx;
+    const list = Array.isArray(msgs) ? msgs : [];
+    const lastModel = [...list].reverse().find((m) => m && m.role === 'model' && !m.error);
+    const hintMode = typeof hintFirstEnabled === 'boolean' ? hintFirstEnabled : state.hintFirst;
+    const canReveal = Boolean(revealAllowed || c?.graded || !hintMode);
+
+    if (lastModel && Array.isArray(lastModel.followUps) && lastModel.followUps.length > 0) {
+      const asked = new Set(list.filter((m) => m.role === 'user').map((m) => String(m.text || '').toLowerCase()));
+      const fresh = lastModel.followUps
+        .filter((txt) => !asked.has(String(txt || '').toLowerCase()))
+        .map((txt) => ({
+          label: txt,
+          prompt: txt,
+          allowReveal: canReveal || /mở đáp án|đáp án đúng/i.test(txt),
+          isRevealChip: !canReveal && /mở đáp án|đáp án đúng/i.test(txt)
+        }));
+      if (fresh.length > 0) return fresh.slice(0, 3);
+    }
+
+    const lastUserText = String([...list].reverse().find((m) => m && m.role === 'user')?.text || '').toLowerCase();
+    const askedText = list.filter((m) => m.role === 'user').map((m) => String(m.text || '').toLowerCase()).join(' | ');
+    const pool = [];
+
+    if (!c || !c.question) {
+      if (!/ví dụ/.test(lastUserText)) pool.push({ label: 'Cho 1 ví dụ dễ nhớ', prompt: 'Cho mình 1 ví dụ thực tế ngắn gọn dễ nhớ về phần vừa nói.', allowReveal: false });
+      if (!/trắc nghiệm|câu hỏi/.test(lastUserText)) pool.push({ label: 'Cho 1 câu trắc nghiệm luyện tập', prompt: 'Ra cho mình 1 câu trắc nghiệm ngắn kiểm tra lại ý vừa giải thích (chưa đưa đáp án).', allowReveal: false });
+      if (!/tóm tắt/.test(lastUserText)) pool.push({ label: 'Tóm tắt lại 3 ý chính', prompt: 'Tóm tắt lại nội dung vừa trao đổi thành đúng 3 ý ngắn gọn.', allowReveal: false });
+      return pool.slice(0, 3);
+    }
+
+    if (!canReveal) {
+      if (!/từ khóa/.test(askedText)) pool.push({ label: 'Từ khóa quan trọng?', prompt: 'Chỉ ra các từ khóa quan trọng trong đề (chưa lộ đáp án).', allowReveal: false });
+      if (!/thuật ngữ/.test(askedText)) pool.push({ label: 'Giải thích thuật ngữ khó', prompt: 'Giải thích ngắn các thuật ngữ khó trong câu này (chưa lộ đáp án).', allowReveal: false });
+      if (!/loại trừ/.test(askedText)) pool.push({ label: 'Gợi ý cách loại trừ', prompt: 'Gợi ý cách loại trừ bớt phương án nhiễu (chưa lộ đáp án).', allowReveal: false });
+      pool.push({ label: 'Mở đáp án & giải thích', prompt: 'Mở đáp án đúng và giải thích ngắn gọn vì sao đúng.', allowReveal: true, isRevealChip: true });
+    } else {
+      if (!/mẹo/.test(lastUserText)) pool.push({ label: 'Mẹo nhớ nhanh?', prompt: 'Cho mình 1 mẹo nhớ nhanh để đi thi gặp lại chốt liền.', allowReveal: true });
+      if (!/phân biệt|so sánh|nhiễu/.test(lastUserText)) pool.push({ label: 'Vì sao các đáp án khác sai?', prompt: 'So sánh ngắn gọn vì sao các đáp án còn lại sai.', allowReveal: true });
+      if (!/ví dụ/.test(lastUserText)) pool.push({ label: 'Cho 1 ví dụ thực tế', prompt: 'Cho 1 ví dụ thực tế ngắn giúp mình nhớ lâu câu này.', allowReveal: true });
+      if (!/tương tự/.test(lastUserText)) pool.push({ label: 'Cho 1 câu tương tự', prompt: 'Ra cho mình 1 câu trắc nghiệm tương tự để tự luyện (chưa đưa đáp án).', allowReveal: true });
+    }
+
+    return pool.slice(0, 3);
   }
 
   function buildSystemPrompt(ctx, revealAllowed, hintFirstEnabled) {
@@ -380,11 +449,16 @@
       lines.push('- Người dùng CHƯA chốt/chấm câu này và đang bật chế độ Gợi ý trước.');
       lines.push('- TUYỆT ĐỐI KHÔNG tiết lộ chữ cái đáp án đúng (A/B/C/D...), KHÔNG nêu thẳng nội dung đáp án đúng là cái nào.');
       lines.push('- Chỉ gợi ý từ khóa quan trọng, kiến thức nền ngắn gọn, và hướng tư duy để người dùng tự chọn.');
-      lines.push('- Nếu người dùng muốn biết thẳng đáp án, nhắc họ bấm chip "Mở đáp án & giải thích".');
+      lines.push('- Nếu người dùng muốn biết thẳng đáp án, nhắc họ bấm "Mở đáp án & giải thích".');
     } else {
       lines.push('');
       lines.push('Cho phép phân tích trực tiếp đáp án đúng, giải thích vì sao lựa chọn đúng/sai và đưa mẹo nhớ ngắn gọn.');
     }
+
+    lines.push('');
+    lines.push('Ở dòng CUỐI CÙNG của câu trả lời, luôn thêm đúng 1 dòng gợi ý 3 câu hỏi tiếp theo liên quan trực tiếp đến điều bạn vừa giải thích theo mẫu:');
+    lines.push('[[SUGGEST]] Câu hỏi 1 | Câu hỏi 2 | Câu hỏi 3');
+    lines.push('(Mỗi câu tối đa 7 từ tiếng Việt, ngắn gọn tự nhiên, ' + (!canReveal ? 'KHÔNG được lộ đáp án trong gợi ý' : 'hữu ích để đào sâu hoặc nhớ nhanh') + '.)');
 
     return lines.join('\n');
   }
@@ -596,24 +670,29 @@
     if (dom.bubble) {
       dom.bubble.title = 'AI Tutor — ' + meta.badgeText + ' (Bấm để mở · Kéo để di chuyển)';
     }
+    if (dom.input) {
+      dom.input.placeholder = currentCtx.question
+        ? 'Hỏi về câu #' + currentCtx.question.id + '...'
+        : 'Hỏi tự do...';
+    }
+  }
+
+  function createSuggestionButton(item, className) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = className + (item.isRevealChip ? ' is-reveal' : '');
+    btn.textContent = item.label;
+    btn.disabled = Boolean(activeAbort);
+    btn.addEventListener('click', () => {
+      if (item.isRevealChip) revealOnceForThread = true;
+      sendPrompt(item.prompt, Boolean(item.allowReveal));
+    });
+    return btn;
   }
 
   function renderQuickBar() {
-    if (!dom.quickBar) return;
-    dom.quickBar.replaceChildren();
-    const items = buildQuickSuggestions(currentCtx, state.hintFirst && !revealOnceForThread);
-    items.forEach((item) => {
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'ai-quick-chip' + (item.isRevealChip ? ' is-reveal' : '');
-      btn.textContent = item.label;
-      btn.disabled = Boolean(activeAbort);
-      btn.addEventListener('click', () => {
-        if (item.isRevealChip) revealOnceForThread = true;
-        sendPrompt(item.prompt, Boolean(item.allowReveal));
-      });
-      dom.quickBar.appendChild(btn);
-    });
+    // Suggestions are now rendered cleanly inside #ai-messages (centered when empty,
+    // wrapped follow-up chips beneath the latest AI reply).
   }
 
   function renderMessages() {
@@ -624,30 +703,28 @@
 
     if (!state.apiKey) {
       const box = document.createElement('div');
-      box.className = 'ai-empty-state';
-      box.innerHTML = '<strong>Chưa cấu hình Gemini API Key</strong><p>Dán API Key của riêng bạn (lưu cục bộ trên trình duyệt, không gửi đi đâu ngoài Gemini API).</p>';
+      box.className = 'ai-center-minimal';
+      const title = document.createElement('div');
+      title.className = 'ai-center-title';
+      title.textContent = 'Nhập Gemini API Key để bắt đầu';
       const cfgBtn = document.createElement('button');
       cfgBtn.type = 'button';
       cfgBtn.className = 'btn btn-primary btn-sm';
-      cfgBtn.textContent = '⚙️ Nhập API Key';
+      cfgBtn.textContent = '⚙ Mở cài đặt';
       cfgBtn.addEventListener('click', () => setViewMode('settings'));
-      box.appendChild(cfgBtn);
+      box.append(title, cfgBtn);
       dom.messages.appendChild(box);
       return;
     }
 
     if (msgs.length === 0) {
-      const box = document.createElement('div');
-      box.className = 'ai-empty-state';
-      if (currentCtx.question) {
-        const hintLine = state.hintFirst && !currentCtx.graded
-          ? 'Đang bật <b>Gợi ý trước</b> — chưa lộ đáp án.'
-          : 'Hỏi bất kỳ điều gì về câu #' + currentCtx.question.id + '.';
-        box.innerHTML = '<strong>Sẵn sàng hỗ trợ câu #' + escapeHtml(String(currentCtx.question.id)) + '</strong><p>' + hintLine + ' Chọn gợi ý bên dưới hoặc gõ câu hỏi.</p>';
-      } else {
-        box.innerHTML = '<strong>Hỏi tự do • ' + escapeHtml(currentCtx.courseCode) + '</strong><p>Hỏi khái niệm, so sánh, bài tập vận dụng hoặc chọn gợi ý nhanh bên dưới.</p>';
-      }
-      dom.messages.appendChild(box);
+      const wrap = document.createElement('div');
+      wrap.className = 'ai-suggest-center';
+      const items = buildQuickSuggestions(currentCtx, state.hintFirst && !revealOnceForThread);
+      items.forEach((item) => {
+        wrap.appendChild(createSuggestionButton(item, 'ai-suggest-item'));
+      });
+      dom.messages.appendChild(wrap);
       return;
     }
 
@@ -706,6 +783,16 @@
       typing.className = 'ai-msg is-model is-loading';
       typing.innerHTML = '<div class="ai-msg-body"><span class="ai-dots">Đang suy nghĩ...</span></div>';
       dom.messages.appendChild(typing);
+    } else {
+      const followUps = buildFollowUpSuggestions(currentCtx, msgs, revealOnceForThread, state.hintFirst);
+      if (followUps.length > 0) {
+        const fuWrap = document.createElement('div');
+        fuWrap.className = 'ai-followup-wrap';
+        followUps.forEach((item) => {
+          fuWrap.appendChild(createSuggestionButton(item, 'ai-followup-chip'));
+        });
+        dom.messages.appendChild(fuWrap);
+      }
     }
 
     dom.messages.scrollTop = dom.messages.scrollHeight;
@@ -815,19 +902,24 @@
     saveState();
   }
 
+  let lastStatusKey = '';
+
   function syncContext() {
     const nextCtx = resolveCurrentContext();
     const nextKey = getThreadKey(nextCtx);
+    const nextStatusKey = nextKey + '|' + nextCtx.status;
     const keyChanged = nextKey !== activeThreadKey;
+    const statusChanged = nextStatusKey !== lastStatusKey;
     currentCtx = nextCtx;
+    lastStatusKey = nextStatusKey;
     if (keyChanged) {
       activeThreadKey = nextKey;
       revealOnceForThread = false;
     }
     updateStatusUI();
     if (state.isOpen && viewMode === 'chat') {
-      renderQuickBar();
-      if (keyChanged) renderMessages();
+      const msgCount = state.threads[activeThreadKey]?.messages?.length || 0;
+      if (keyChanged || (statusChanged && msgCount === 0)) renderMessages();
     }
   }
 
@@ -870,6 +962,7 @@
     if (dom.input) {
       dom.input.value = '';
       dom.input.style.height = 'auto';
+      dom.input.style.overflowY = 'hidden';
     }
 
     const controller = new AbortController();
@@ -879,13 +972,14 @@
 
     try {
       const systemPrompt = buildSystemPrompt(currentCtx, Boolean(allowReveal || revealOnceForThread), state.hintFirst);
-      const reply = await callGemini({
+      const rawReply = await callGemini({
         messages: thread.messages,
         systemPrompt,
         maxOutputTokens: 1024,
         signal: controller.signal
       });
-      thread.messages.push({ role: 'model', text: reply, ts: Date.now() });
+      const parsed = extractSuggestions(rawReply);
+      thread.messages.push({ role: 'model', text: parsed.text, followUps: parsed.followUps, ts: Date.now() });
       thread.updatedAt = Date.now();
     } catch (err) {
       if (err && err.name === 'AbortError') {
@@ -1193,7 +1287,9 @@
 
     dom.input?.addEventListener('input', () => {
       dom.input.style.height = 'auto';
-      dom.input.style.height = Math.min(96, dom.input.scrollHeight) + 'px';
+      const nextH = Math.min(96, dom.input.scrollHeight);
+      dom.input.style.height = nextH + 'px';
+      dom.input.style.overflowY = dom.input.scrollHeight > 96 ? 'auto' : 'hidden';
     });
 
     dom.input?.addEventListener('keydown', (e) => {
@@ -1222,6 +1318,8 @@
     syncContext,
     setExamReviewQuestion,
     buildQuickSuggestions,
+    buildFollowUpSuggestions,
+    extractSuggestions,
     buildSystemPrompt,
     renderMarkdownSafe,
     resolveModelId,
