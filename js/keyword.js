@@ -223,8 +223,10 @@
 
   function makeKeywordRecord(question) {
     const qKeywords = questionKeywords(question.question);
-    const correctAnswers = (question.options || [])
-      .filter((option) => question.correctKeys.includes(option.key))
+    const correctOptions = question.fillBlank
+      ? [{ key: '', text: question.fillBlank.answer }]
+      : (question.options || []).filter((option) => question.correctKeys.includes(option.key));
+    const correctAnswers = correctOptions
       .map((option) => ({ key: option.key, text: option.text, keywords: answerKeywords(option.text) }));
     return {
       question,
@@ -300,10 +302,11 @@
     appendHighlightedText(stem, q.question, record.qKeywords, 'keyword-mark keyword-question-mark');
 
     const options = el('div', 'keyword-options');
-    (q.options || []).forEach((option) => {
-      const correct = q.correctKeys.includes(option.key);
+    const displayedOptions = q.fillBlank ? record.correctAnswers : q.options || [];
+    displayedOptions.forEach((option) => {
+      const correct = Boolean(q.fillBlank) || q.correctKeys.includes(option.key);
       const row = el('div', 'keyword-option' + (correct ? ' is-correct' : ''));
-      row.appendChild(el('span', 'option-key', option.key));
+      if (option.key) row.appendChild(el('span', 'option-key', option.key));
       const text = el('span', 'option-text');
       const answerRecord = record.correctAnswers.find((answer) => answer.key === option.key);
       if (correct && answerRecord) {
@@ -346,7 +349,7 @@
       if (topic !== 'all' && q.topic !== topic) return false;
       if (searchTokens.length === 0) return true;
       const searchable = normalizeText([
-        q.id, q.topic, q.question, (q.options || []).map((option) => option.text).join(' '),
+        q.id, q.topic, q.question, q.fillBlank?.answer, (q.options || []).map((option) => option.text).join(' '),
         record.qKeywords.join(' '), record.correctAnswers.flatMap((answer) => answer.keywords).join(' '), record.explanation
       ].join(' '));
       return searchTokens.every((token) => searchable.includes(token));

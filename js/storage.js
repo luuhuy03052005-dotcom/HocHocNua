@@ -12,6 +12,7 @@
     if (up === 'SSG105') return 'ssg105_progress_v1';
     if (up === 'PRJ301') return 'prj301_progress_v1';
     if (up === 'WDU203C') return 'wdu203c_progress_v1';
+    if (up === 'DINHDUONG') return 'dinhduong_progress_v1';
     return 'custom_' + raw.toLowerCase().replace(/[^a-z0-9_-]/g, '_') + '_progress_v1';
   }
   const STORAGE_KEY = storageKeyForCourse(upperCourse.startsWith('C_') ? rawCourse : upperCourse);
@@ -114,6 +115,40 @@
       if (!(selectedSet instanceof Set) || !Array.isArray(correctKeys)) return false;
       if (selectedSet.size !== correctKeys.length || correctKeys.length === 0) return false;
       return correctKeys.every((k) => selectedSet.has(k));
+    },
+    isCorrectAnswer(question, selected) {
+      if (!question.fillBlank) return utils.sameKeySet(selected, question.correctKeys);
+      const answer = String(selected.values().next().value ?? '').trim();
+      if (!answer) return false;
+      const { numericAnswer, acceptedAnswers } = question.fillBlank;
+      if (numericAnswer != null) {
+        if (!/^[+-]?(?:\d+(?:[.,]\d+)?|[.,]\d+)$/.test(answer)) return false;
+        return Math.abs(Number(answer.replace(',', '.')) - numericAnswer) <= 0.005 + 1e-12;
+      }
+      return acceptedAnswers.some((accepted) => utils.normalizeText(accepted) === utils.normalizeText(answer));
+    },
+    createFillAnswerForm(question, { value = '', disabled = false, onInput, onSubmit } = {}) {
+      const form = el('form', 'fill-answer-form');
+      const input = el('input', 'fill-answer-input');
+      input.type = 'text';
+      input.inputMode = question.fillBlank.numericAnswer == null ? 'text' : 'decimal';
+      input.setAttribute('aria-label', 'Đáp án điền khuyết');
+      input.autocomplete = 'off';
+      input.placeholder = 'Nhập đáp án';
+      input.value = value;
+      input.disabled = disabled;
+      form.appendChild(input);
+      if (onSubmit) {
+        const button = el('button', 'btn btn-primary', 'Kiểm tra');
+        button.type = 'submit';
+        form.appendChild(button);
+      }
+      input.addEventListener('input', () => onInput?.(input.value));
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        if (input.value.trim()) onSubmit?.(input.value);
+      });
+      return form;
     },
     formatClock(totalSeconds) {
       const safe = Math.max(0, Math.floor(Number(totalSeconds) || 0));

@@ -615,13 +615,25 @@
       starBtn.classList.toggle('is-active', rec.starred);
     }
     renderImages(byId('practice-images'), q.images);
-    getDisplayedOptions(q).forEach((opt) =>
-      optsEl.appendChild(createOptionBtn(opt, { selected: selectedKeys.has(opt.key), graded, isCorrectKey: correctSet.has(opt.key), disabled: graded }, () => selectOption(opt.key)))
-    );
+    if (q.fillBlank) {
+      optsEl.appendChild(SWTApp.utils.createFillAnswerForm(q, {
+        value: selectedKeys.values().next().value,
+        disabled: graded,
+        onInput: (value) => { selectedKeys = value.trim() ? new Set([value]) : new Set(); },
+        onSubmit: (value) => {
+          selectedKeys = new Set([value]);
+          gradeCurrent();
+        }
+      }));
+    } else {
+      getDisplayedOptions(q).forEach((opt) =>
+        optsEl.appendChild(createOptionBtn(opt, { selected: selectedKeys.has(opt.key), graded, isCorrectKey: correctSet.has(opt.key), disabled: graded }, () => selectOption(opt.key)))
+      );
+    }
     optsEl.hidden = false;
     const flipButton = byId('practice-flip-options-btn');
     if (flipButton) {
-      flipButton.hidden = graded;
+      flipButton.hidden = graded || Boolean(q.fillBlank);
     }
     if (byId('practice-reveal-btn')) byId('practice-reveal-btn').disabled = graded;
     updateQuickControls(q);
@@ -635,7 +647,7 @@
       fbEl.classList.toggle('is-correct', graded && !wasRevealed && lastCorrect);
       fbEl.classList.toggle('is-wrong', graded && (!lastCorrect || wasRevealed));
       if (graded) {
-        const ans = (q.correctKeys || []).join(', ');
+        const ans = q.fillBlank?.answer ?? q.correctKeys.join(', ');
         const msg = wasRevealed ? 'Đáp án đúng: ' + ans : lastCorrect ? 'Chính xác (' + ans + ')' : 'Chưa đúng — Đáp án đúng: ' + ans;
         fbEl.appendChild(el('strong', 'feedback-title', msg));
         const recall = recallFor(q.id);
@@ -687,7 +699,7 @@
     const wasClusterComplete = clusterIsComplete();
     graded = true;
     wasRevealed = false;
-    lastCorrect = SWTApp.utils.sameKeySet(selectedKeys, q.correctKeys);
+    lastCorrect = SWTApp.utils.isCorrectAnswer(q, selectedKeys);
     SWTApp.storage.recordAnswer(q.id, lastCorrect);
     const nextRecall = lastCorrect ? Math.min(REQUIRED_RECALLS, recallFor(q.id) + 1) : 0;
     recallStreaks[String(q.id)] = SWTApp.storage.setPracticeRecall(q.id, nextRecall);
@@ -891,7 +903,7 @@
       renderImages(images, q.images);
       const answer = el('div', 'cluster-review-answer');
       const correct = (q.options || []).filter((option) => (q.correctKeys || []).includes(option.key));
-      const answerText = correct.map((option) => option.key + '. ' + option.text).join(' · ') || (q.correctKeys || []).join(', ');
+      const answerText = q.fillBlank?.answer ?? (correct.map((option) => option.key + '. ' + option.text).join(' · ') || q.correctKeys.join(', '));
       renderRichText(answer, 'Đáp án: ' + answerText);
       item.append(heading, stem);
       if (!images.hidden) item.appendChild(images);
@@ -987,6 +999,7 @@
         ansBox.appendChild(correctLine);
       }
     });
+    if (q.fillBlank) ansBox.appendChild(el('div', 'fc-correct-line is-correct', q.fillBlank.answer));
     if (q.explanation) ansBox.appendChild(el('p', 'fc-explanation', q.explanation));
   }
 
@@ -1209,6 +1222,10 @@
     selectByLetter(ch) { const o = deck[index] && getDisplayedOptions(deck[index]).find((x) => x.key.toUpperCase() === ch); if (o) { selectOption(o.key); return true; } return false; },
     submitOrNext() {
       if (!deck[index]) return false;
+      if (!graded && deck[index].fillBlank) {
+        SWTApp.utils.byId('practice-options')?.querySelector('.fill-answer-input')?.focus();
+        return true;
+      }
       if (!graded && deck[index].isMulti && selectedKeys.size > 0) { gradeCurrent(); return true; }
       if (!graded) return flipPracticeCard();
       if (graded) { goPractice(1); return true; }

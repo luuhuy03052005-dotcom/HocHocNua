@@ -1,0 +1,3462 @@
+{
+  "schema_version": "1.0",
+  "title": "Dinh dưỡng thực phẩm — Bộ bổ sung 200 câu",
+  "language": "vi",
+  "question_count": 200,
+  "numbering": {
+    "first": 101,
+    "last": 300
+  },
+  "question_types": {
+    "multiple_choice": 120,
+    "fill_blank": 80
+  },
+  "chapter_distribution": {
+    "1": 20,
+    "2": 30,
+    "3": 40,
+    "4": 40,
+    "5": 30,
+    "6": 40
+  },
+  "instructions": [
+    "Trắc nghiệm chọn đúng một phương án A, B, C hoặc D.",
+    "Điền khuyết nhập phần còn thiếu, dùng đơn vị đã nêu trong câu hỏi.",
+    "Các số liệu giả định trong câu tính toán chỉ dùng cho bài tập.",
+    "Mỗi câu đúng được một điểm, điểm hệ 10 bằng số câu đúng chia 20."
+  ],
+  "data_notes": [
+    "Được biên soạn từ chủ đề của sáu chương, có câu vận dụng và kiến thức giải thích bổ sung.",
+    "Các nhầm lẫn thuật ngữ trong slide được chuẩn hóa, gồm pepsin ở dạ dày, vai trò của mật, hồi tràng và manh tràng, vitamin và enzyme.",
+    "Các phép tính dùng hệ số sinh năng lượng P=4, L=9, G=4 kcal/g. Mọi tỷ lệ mục tiêu dùng để đánh giá đều được nêu trong đề.",
+    "Đã đối chiếu với bộ 100 câu trong On_tap_dinh_duong.html. Không có nội dung đầy đủ của hai đề cũ hơn để đối chiếu toàn bộ.",
+    "Đây là dữ liệu JSON, cần giao diện hỗ trợ schema này để làm bài bằng cách bấm chọn."
+  ],
+  "grading": {
+    "multiple_choice": "So sánh lựa chọn với answer là một trong A, B, C, D.",
+    "fill_blank_text": "Loại khoảng trắng đầu cuối, gộp khoảng trắng liên tiếp, so sánh không phân biệt hoa thường và dấu tiếng Việt với accepted_answers. Chuẩn hóa đ thành d khi bỏ dấu.",
+    "fill_blank_numeric": "Khi numeric_answer khác null, chấp nhận dấu phẩy hoặc chấm thập phân, không dùng dấu phân nhóm hàng nghìn. Cho phép sai số tuyệt đối 0.005.",
+    "points_per_question": 1,
+    "maximum_points": 200
+  },
+  "sources": [
+    {
+      "id": "ch1",
+      "chapter": 1,
+      "title": "Dinh dưỡng người",
+      "file_name": "CHƯƠNG 1 -  DINH DƯỠNG NGƯỜI.pptx"
+    },
+    {
+      "id": "ch2",
+      "chapter": 2,
+      "title": "Nhu cầu năng lượng và cân bằng dinh dưỡng",
+      "file_name": "CHƯƠNG 2- NHU CẦU NĂNG LƯỢNG VÀ CÂN BẰNG DINH DƯỠNG.pptx"
+    },
+    {
+      "id": "ch3",
+      "chapter": 3,
+      "title": "Quá trình tiêu hóa và hấp thu thức ăn",
+      "file_name": "CHƯƠNG 3-QUÁ TRÌNH TIÊU HÓA VÀ HẤP THỤ THỨC ĂN.pptx"
+    },
+    {
+      "id": "ch4",
+      "chapter": 4,
+      "title": "Vitamin, chất khoáng và nguyên tố vi lượng",
+      "file_name": "CHƯƠNG 4 - CHỨC NĂNG DINH DƯỠNG CỦA VITAMIN, CHẤT KHOÁNG VÀ CÁC NGUYÊN TỐ VI LƯỢNG.pptx"
+    },
+    {
+      "id": "ch5",
+      "chapter": 5,
+      "title": "Chức năng dinh dưỡng của các chất sinh nhiệt",
+      "file_name": "CHƯƠNG 5- CHỨC NĂNG DINH DƯỠNG CỦA CÁC CHẤT SINH NHIỆT.pptx"
+    },
+    {
+      "id": "ch6",
+      "chapter": 6,
+      "title": "Dinh dưỡng cân đối",
+      "file_name": "CHƯƠNG 6 -  DINH DƯỠNG CÂN ĐỐI.pptx"
+    }
+  ],
+  "questions": [
+    {
+      "id": "DD101",
+      "number": 101,
+      "chapter": 1,
+      "type": "multiple_choice",
+      "question": "Một khách cho rằng thực phẩm đắt tiền luôn tạo khẩu phần tốt hơn. Nhận định nào hợp lý?",
+      "source_id": "ch1",
+      "explanation": "Giá bán không phản ánh đầy đủ giá trị và mức cân đối của khẩu phần.",
+      "options": {
+        "A": "Giá càng cao thì nhu cầu được đáp ứng càng đầy đủ",
+        "B": "Thực phẩm nhập khẩu luôn đủ vi chất hơn",
+        "C": "Có thể bỏ định lượng nếu dùng nguyên liệu cao cấp",
+        "D": "Cần xét thành phần, lượng ăn và nhu cầu của khách"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD102",
+      "number": 102,
+      "chapter": 1,
+      "type": "multiple_choice",
+      "question": "Nhà hàng chỉ ghi tên món, chưa ghi định lượng. Hạn chế lớn nhất khi phân tích dinh dưỡng là gì?",
+      "source_id": "ch1",
+      "explanation": "Hàm lượng chất dinh dưỡng cần được quy đổi theo lượng thực phẩm ăn được.",
+      "options": {
+        "A": "Không xác định được lượng chất thực tế trong suất ăn",
+        "B": "Không xác định được màu sắc món",
+        "C": "Không biết món thuộc vùng nào",
+        "D": "Không nhận diện được cách trình bày"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD103",
+      "number": 103,
+      "chapter": 1,
+      "type": "multiple_choice",
+      "question": "Một người đủ cân nặng vẫn có thể thiếu dinh dưỡng ở khía cạnh nào?",
+      "source_id": "ch1",
+      "explanation": "Cân nặng đơn độc không phản ánh đầy đủ tình trạng vi chất.",
+      "options": {
+        "A": "Chắc chắn không hấp thu protein",
+        "B": "Chắc chắn thiếu mọi chất đa lượng",
+        "C": "Không thể thiếu bất kỳ chất nào",
+        "D": "Thiếu một hoặc nhiều vi chất"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD104",
+      "number": 104,
+      "chapter": 1,
+      "type": "multiple_choice",
+      "question": "Điều gì thể hiện dinh dưỡng có tác động đến tái tạo mô?",
+      "source_id": "ch1",
+      "explanation": "Chất dinh dưỡng cung cấp vật liệu để duy trì và sửa chữa mô.",
+      "options": {
+        "A": "Cung cấp nguyên liệu thay thế các tế bào bị hao mòn",
+        "B": "Chỉ tăng khối lượng thức ăn trong dạ dày",
+        "C": "Chỉ tạo cảm giác no sau ăn",
+        "D": "Chỉ thay đổi mùi món ăn"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD105",
+      "number": 105,
+      "chapter": 1,
+      "type": "multiple_choice",
+      "question": "Khi đánh giá một món ăn, phát biểu nào tránh nhầm thực phẩm với chất dinh dưỡng?",
+      "source_id": "ch1",
+      "explanation": "Một thực phẩm có thể chứa nhiều chất dinh dưỡng.",
+      "options": {
+        "A": "Đậu phụ là một acid amin tinh khiết",
+        "B": "Dầu ăn là một vitamin",
+        "C": "Đậu phụ là thực phẩm chứa protein và nhiều thành phần khác",
+        "D": "Cơm chỉ gồm glucose tự do"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD106",
+      "number": 106,
+      "chapter": 1,
+      "type": "multiple_choice",
+      "question": "Hai khách cùng tuổi nhưng khác mức lao động có cần suất ăn giống hệt nhau không?",
+      "source_id": "ch1",
+      "explanation": "Nhu cầu phụ thuộc nhiều yếu tố, trong đó có hoạt động thể lực.",
+      "options": {
+        "A": "Cần xét thêm nhu cầu năng lượng và đặc điểm từng người",
+        "B": "Luôn giống nhau vì cùng tuổi",
+        "C": "Chỉ thay đổi loại bát đĩa",
+        "D": "Chỉ thay đổi màu món ăn"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD107",
+      "number": 107,
+      "chapter": 1,
+      "type": "multiple_choice",
+      "question": "Trong quan hệ giữa dinh dưỡng và sức khỏe, cách suy luận nào đúng?",
+      "source_id": "ch1",
+      "explanation": "Tính phù hợp với nhu cầu quan trọng hơn việc tăng lượng một chiều.",
+      "options": {
+        "A": "Càng nhiều dinh dưỡng càng tốt",
+        "B": "Chỉ thiếu chất mới gây vấn đề",
+        "C": "Mọi bệnh đều chỉ do khẩu phần",
+        "D": "Cả thiếu và thừa chất đều có thể gây bất lợi"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD108",
+      "number": 108,
+      "chapter": 1,
+      "type": "multiple_choice",
+      "question": "Món ăn đủ chất nhưng gây ngộ độc không đáp ứng yêu cầu nào?",
+      "source_id": "ch1",
+      "explanation": "Giá trị dinh dưỡng cần đi cùng vệ sinh và an toàn.",
+      "options": {
+        "A": "Mật độ năng lượng",
+        "B": "Phân loại chất sinh nhiệt",
+        "C": "Tỷ lệ khối lượng P–L–G",
+        "D": "An toàn thực phẩm"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD109",
+      "number": 109,
+      "chapter": 1,
+      "type": "multiple_choice",
+      "question": "Bếp giảm khẩu phần vì khách thường bỏ thừa. Dữ liệu nào cần xem trước?",
+      "source_id": "ch1",
+      "explanation": "Cần tránh giảm suất ăn đến mức không đáp ứng nhu cầu.",
+      "options": {
+        "A": "Lượng ăn thực tế và nhu cầu của nhóm khách",
+        "B": "Chỉ kích thước đĩa",
+        "C": "Chỉ màu phần thức ăn còn lại",
+        "D": "Chỉ số bàn đặt"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD110",
+      "number": 110,
+      "chapter": 1,
+      "type": "multiple_choice",
+      "question": "Đặc điểm nào làm nước khác lipid về chức năng dinh dưỡng?",
+      "source_id": "ch1",
+      "explanation": "Nước hỗ trợ chuyển hóa và vận chuyển mà không sinh năng lượng.",
+      "options": {
+        "A": "Nước thay thế mọi acid béo",
+        "B": "Nước là môi trường chuyển hóa nhưng không cung cấp kcal",
+        "C": "Nước chỉ có trong đồ uống",
+        "D": "Nước cung cấp 9 kcal/g"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD111",
+      "number": 111,
+      "chapter": 1,
+      "type": "multiple_choice",
+      "question": "Thực đơn nhiều món cùng một nguyên liệu có chắc đa dạng dinh dưỡng không?",
+      "source_id": "ch1",
+      "explanation": "Đa dạng tên gọi chưa bảo đảm đa dạng nguồn chất dinh dưỡng.",
+      "options": {
+        "A": "Có, chỉ cần khác tên món",
+        "B": "Có, chỉ cần khác dụng cụ phục vụ",
+        "C": "Không, cần xét cả các nhóm thực phẩm và thành phần",
+        "D": "Có, miễn mỗi món có màu khác"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD112",
+      "number": 112,
+      "chapter": 1,
+      "type": "multiple_choice",
+      "question": "Vì sao không thể suy ra dinh dưỡng cả ngày từ một món ăn riêng lẻ?",
+      "source_id": "ch1",
+      "explanation": "Đánh giá khẩu phần cần cộng tất cả thực phẩm và đồ uống có đóng góp dinh dưỡng.",
+      "options": {
+        "A": "Mọi món đều có thành phần giống nhau",
+        "B": "Cần tổng hợp lượng và thành phần của tất cả các bữa",
+        "C": "Gia vị không bao giờ chứa chất sinh năng lượng",
+        "D": "Bữa phụ không có năng lượng"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD113",
+      "number": 113,
+      "chapter": 1,
+      "type": "fill_blank",
+      "question": "Trong nghĩa của từ dinh dưỡng, “dưỡng” nhấn mạnh việc nuôi nấng, cung cấp và ___ hao mòn cơ thể.",
+      "source_id": "ch1",
+      "explanation": "Đây là ý nghĩa được mô tả trong phần khái niệm của chương 1.",
+      "options": null,
+      "answer": "bồi đắp",
+      "accepted_answers": [
+        "bồi đắp"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD114",
+      "number": 114,
+      "chapter": 1,
+      "type": "fill_blank",
+      "question": "Chức năng miễn dịch của protein được minh họa bằng vai trò cấu tạo ___ chống tác nhân gây bệnh.",
+      "source_id": "ch1",
+      "explanation": "Kháng thể là các protein tham gia đáp ứng miễn dịch.",
+      "options": null,
+      "answer": "kháng thể",
+      "accepted_answers": [
+        "kháng thể"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD115",
+      "number": 115,
+      "chapter": 1,
+      "type": "fill_blank",
+      "question": "Quá trình tăng kích thước và khối lượng cơ thể gọi là sự ___.",
+      "source_id": "ch1",
+      "explanation": "Sinh trưởng cần năng lượng và vật liệu từ chất dinh dưỡng.",
+      "options": null,
+      "answer": "sinh trưởng",
+      "accepted_answers": [
+        "sinh trưởng"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD116",
+      "number": 116,
+      "chapter": 1,
+      "type": "fill_blank",
+      "question": "Một chất được cơ thể sử dụng để duy trì chức năng sống được gọi là chất ___.",
+      "source_id": "ch1",
+      "explanation": "Tên gọi dựa vào chức năng của chất đối với cơ thể.",
+      "options": null,
+      "answer": "dinh dưỡng",
+      "accepted_answers": [
+        "dinh dưỡng"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD117",
+      "number": 117,
+      "chapter": 1,
+      "type": "fill_blank",
+      "question": "Bổ sung các chất đã tiêu hao giúp ___ hoạt động bình thường của cơ thể.",
+      "source_id": "ch1",
+      "explanation": "Dinh dưỡng phục vụ cả phát triển và duy trì chức năng.",
+      "options": null,
+      "answer": "duy trì",
+      "accepted_answers": [
+        "duy trì"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD118",
+      "number": 118,
+      "chapter": 1,
+      "type": "fill_blank",
+      "question": "Trong phân loại theo lượng cần, vitamin thuộc nhóm chất dinh dưỡng ___ lượng.",
+      "source_id": "ch1",
+      "explanation": "Nhu cầu nhỏ không có nghĩa là vai trò nhỏ.",
+      "options": null,
+      "answer": "vi",
+      "accepted_answers": [
+        "vi"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD119",
+      "number": 119,
+      "chapter": 1,
+      "type": "fill_blank",
+      "question": "Theo chương 1, chọn và chế biến thực phẩm hợp lý giúp tận dụng nguồn ___ có trong thực phẩm.",
+      "source_id": "ch1",
+      "explanation": "Giá trị thực phẩm phụ thuộc cả lựa chọn lẫn chế biến.",
+      "options": null,
+      "answer": "dinh dưỡng",
+      "accepted_answers": [
+        "dinh dưỡng"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD120",
+      "number": 120,
+      "chapter": 1,
+      "type": "fill_blank",
+      "question": "Khi đổi món, việc phối hợp đạm động vật với đạm ___ giúp đa dạng nguồn thực phẩm.",
+      "source_id": "ch1",
+      "explanation": "Đậu, đỗ là những nguồn đạm thực vật thông dụng.",
+      "options": null,
+      "answer": "thực vật",
+      "accepted_answers": [
+        "thực vật"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD121",
+      "number": 121,
+      "chapter": 2,
+      "type": "multiple_choice",
+      "question": "Một suất ăn có P = 25 g, L = 20 g, G = 80 g. Năng lượng là bao nhiêu?",
+      "source_id": "ch2",
+      "explanation": "25×4 + 20×9 + 80×4 = 600 kcal.",
+      "options": {
+        "A": "500 kcal",
+        "B": "580 kcal",
+        "C": "680 kcal",
+        "D": "600 kcal"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD122",
+      "number": 122,
+      "chapter": 2,
+      "type": "multiple_choice",
+      "question": "Trong suất ăn 600 kcal có 25 g protein, năng lượng từ P chiếm bao nhiêu?",
+      "source_id": "ch2",
+      "explanation": "25×4/600×100 = 16,67%.",
+      "options": {
+        "A": "4,17%",
+        "B": "20%",
+        "C": "25%",
+        "D": "16,67%"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD123",
+      "number": 123,
+      "chapter": 2,
+      "type": "multiple_choice",
+      "question": "Tỷ lệ khối lượng P:L:G là 1:1:5. Tỷ lệ năng lượng tương ứng là gì?",
+      "source_id": "ch2",
+      "explanation": "Nhân từng phần khối lượng với hệ số 4, 9, 4.",
+      "options": {
+        "A": "9:4:20",
+        "B": "1:1:5",
+        "C": "4:4:20",
+        "D": "4:9:20"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD124",
+      "number": 124,
+      "chapter": 2,
+      "type": "multiple_choice",
+      "question": "Một thực đơn có 90 g P, 60 g L, 300 g G. Tỷ lệ năng lượng L là bao nhiêu?",
+      "source_id": "ch2",
+      "explanation": "Tổng 2.100 kcal, lipid cung cấp 540 kcal, tức 25,71%.",
+      "options": {
+        "A": "28,57%",
+        "B": "40%",
+        "C": "25,71%",
+        "D": "13,33%"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD125",
+      "number": 125,
+      "chapter": 2,
+      "type": "multiple_choice",
+      "question": "Nếu thay 10 g chất béo bằng 10 g đường, năng lượng thay đổi thế nào?",
+      "source_id": "ch2",
+      "explanation": "Bớt 90 kcal và thêm 40 kcal nên giảm 50 kcal.",
+      "options": {
+        "A": "Giảm 90 kcal",
+        "B": "Tăng 50 kcal",
+        "C": "Giảm 50 kcal",
+        "D": "Không đổi"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD126",
+      "number": 126,
+      "chapter": 2,
+      "type": "multiple_choice",
+      "question": "Đề cho BMR = 1.400 kcal và hệ số hoạt động 1,5. Năng lượng ngày là bao nhiêu?",
+      "source_id": "ch2",
+      "explanation": "Nhân BMR với hệ số hoạt động được 2.100 kcal.",
+      "options": {
+        "A": "1.401,5 kcal",
+        "B": "933,33 kcal",
+        "C": "2.100 kcal",
+        "D": "2.800 kcal"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD127",
+      "number": 127,
+      "chapter": 2,
+      "type": "multiple_choice",
+      "question": "BMR là 1.300 kcal, tiêu hao do tiêu hóa 130 kcal và vận động 570 kcal. Tính theo phương pháp cộng từng phần được bao nhiêu?",
+      "source_id": "ch2",
+      "explanation": "Ba khoản được cho riêng cộng thành 2.000 kcal.",
+      "options": {
+        "A": "1.430 kcal",
+        "B": "2.130 kcal",
+        "C": "2.000 kcal",
+        "D": "1.870 kcal"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD128",
+      "number": 128,
+      "chapter": 2,
+      "type": "multiple_choice",
+      "question": "Một bảng đã dùng hệ số hoạt động bao gồm toàn bộ tiêu hao ngày. Cộng thêm tiêu hao vận động lần nữa gây lỗi gì?",
+      "source_id": "ch2",
+      "explanation": "Chỉ cộng riêng khi phương pháp tính chưa bao gồm khoản đó.",
+      "options": {
+        "A": "Bỏ sót năng lượng vận động",
+        "B": "Đổi sai gram sang kilogram",
+        "C": "Giảm hệ số hoạt động",
+        "D": "Tính trùng năng lượng vận động"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD129",
+      "number": 129,
+      "chapter": 2,
+      "type": "multiple_choice",
+      "question": "Ăn 1.850 kcal và tiêu hao 2.200 kcal trong ngày tạo cân bằng bao nhiêu?",
+      "source_id": "ch2",
+      "explanation": "Cân bằng bằng năng lượng ăn vào trừ năng lượng tiêu hao.",
+      "options": {
+        "A": "Âm 4.050 kcal",
+        "B": "Dương 4.050 kcal",
+        "C": "Dương 350 kcal",
+        "D": "Âm 350 kcal"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD130",
+      "number": 130,
+      "chapter": 2,
+      "type": "multiple_choice",
+      "question": "Thực vật sử dụng nguồn năng lượng nào để quang hợp?",
+      "source_id": "ch2",
+      "explanation": "Quang hợp chuyển năng lượng ánh sáng thành năng lượng hóa học.",
+      "options": {
+        "A": "Bức xạ ánh sáng",
+        "B": "Nhiệt từ cơ thể động vật",
+        "C": "Điện từ cơ co",
+        "D": "Năng lượng âm thanh"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD131",
+      "number": 131,
+      "chapter": 2,
+      "type": "multiple_choice",
+      "question": "Năng lượng dùng để co cơ khi đầu bếp nâng nồi thể hiện chủ yếu dạng nào?",
+      "source_id": "ch2",
+      "explanation": "Co cơ thực hiện công cơ học.",
+      "options": {
+        "A": "Bức xạ",
+        "B": "Hạt nhân",
+        "C": "Cơ năng",
+        "D": "Quang năng"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD132",
+      "number": 132,
+      "chapter": 2,
+      "type": "multiple_choice",
+      "question": "Đề cho 200 kcal protein và hiệu ứng nhiệt 25%. Khoản năng lượng tương ứng là bao nhiêu?",
+      "source_id": "ch2",
+      "explanation": "200×25% = 50 kcal.",
+      "options": {
+        "A": "50 kcal",
+        "B": "75 kcal",
+        "C": "150 kcal",
+        "D": "25 kcal"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD133",
+      "number": 133,
+      "chapter": 2,
+      "type": "multiple_choice",
+      "question": "Hai ca làm có cùng cường độ nhưng một ca dài hơn. Yếu tố nào giải thích mức tiêu hao vận động lớn hơn?",
+      "source_id": "ch2",
+      "explanation": "Khi các điều kiện khác như nhau, thời gian dài hơn làm tổng tiêu hao tăng.",
+      "options": {
+        "A": "Thời gian hoạt động",
+        "B": "Tên chức danh",
+        "C": "Nguồn vitamin",
+        "D": "Giới hạn ngân sách"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD134",
+      "number": 134,
+      "chapter": 2,
+      "type": "multiple_choice",
+      "question": "Vì sao glycogen được xem là nguồn dự trữ glucid?",
+      "source_id": "ch2",
+      "explanation": "Glycogen là polysaccharide dự trữ của cơ thể.",
+      "options": {
+        "A": "Đó là enzyme phân giải chất béo",
+        "B": "Đó là chất khoáng trong xương",
+        "C": "Đó là dạng dự trữ carbohydrate trong gan và cơ",
+        "D": "Đó là vitamin tan trong dầu"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD135",
+      "number": 135,
+      "chapter": 2,
+      "type": "multiple_choice",
+      "question": "Theo phương pháp dùng BMR và hệ số hoạt động, khi hệ số tăng mà BMR giữ nguyên thì nhu cầu năng lượng ra sao?",
+      "source_id": "ch2",
+      "explanation": "Nhu cầu là tích của BMR và hệ số hoạt động.",
+      "options": {
+        "A": "Tăng",
+        "B": "Luôn bằng 2.000 kcal",
+        "C": "Giảm",
+        "D": "Giữ nguyên"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD136",
+      "number": 136,
+      "chapter": 2,
+      "type": "multiple_choice",
+      "question": "Dùng 1,77 m để tính BMI nhưng nhập nhầm 1,70 m làm kết quả thế nào?",
+      "source_id": "ch2",
+      "explanation": "Mẫu số nhỏ hơn làm thương số lớn hơn.",
+      "options": {
+        "A": "Cao hơn giá trị đúng",
+        "B": "Thấp hơn giá trị đúng",
+        "C": "Luôn bằng 25",
+        "D": "Không đổi"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD137",
+      "number": 137,
+      "chapter": 2,
+      "type": "multiple_choice",
+      "question": "Một nhãn ghi năng lượng theo 100 g. Muốn tính phần ăn 150 g phải làm gì?",
+      "source_id": "ch2",
+      "explanation": "150/100 = 1,5 lần lượng chuẩn.",
+      "options": {
+        "A": "Nhân giá trị nhãn với 1,5",
+        "B": "Nhân với 150",
+        "C": "Giữ nguyên giá trị nhãn",
+        "D": "Chia giá trị nhãn cho 1,5"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD138",
+      "number": 138,
+      "chapter": 2,
+      "type": "multiple_choice",
+      "question": "Khẩu phần đang 2.300 kcal, mục tiêu bài tập là 2.100 kcal. Điều chỉnh nào giảm đúng 200 kcal?",
+      "source_id": "ch2",
+      "explanation": "50×4 = 200 kcal, các phương án còn lại không bằng mức giảm yêu cầu.",
+      "options": {
+        "A": "Bớt 50 g glucid",
+        "B": "Bớt 10 g lipid",
+        "C": "Bớt 20 g protein",
+        "D": "Bớt 50 g lipid"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD139",
+      "number": 139,
+      "chapter": 2,
+      "type": "fill_blank",
+      "question": "Đề cho 30 g protein. Phần năng lượng do protein cung cấp là ___ kcal.",
+      "source_id": "ch2",
+      "explanation": "30×4 = 120.",
+      "options": null,
+      "answer": "120",
+      "accepted_answers": [
+        "120"
+      ],
+      "numeric_answer": 120.0
+    },
+    {
+      "id": "DD140",
+      "number": 140,
+      "chapter": 2,
+      "type": "fill_blank",
+      "question": "Đề cho 15 g lipid. Phần năng lượng tương ứng là ___ kcal.",
+      "source_id": "ch2",
+      "explanation": "15×9 = 135.",
+      "options": null,
+      "answer": "135",
+      "accepted_answers": [
+        "135"
+      ],
+      "numeric_answer": 135.0
+    },
+    {
+      "id": "DD141",
+      "number": 141,
+      "chapter": 2,
+      "type": "fill_blank",
+      "question": "Một đồ uống cung cấp 28 g glucid và không có P, L. Năng lượng là ___ kcal.",
+      "source_id": "ch2",
+      "explanation": "28×4 = 112.",
+      "options": null,
+      "answer": "112",
+      "accepted_answers": [
+        "112"
+      ],
+      "numeric_answer": 112.0
+    },
+    {
+      "id": "DD142",
+      "number": 142,
+      "chapter": 2,
+      "type": "fill_blank",
+      "question": "Với BMR = 1.250 kcal và hệ số hoạt động 1,6, nhu cầu ngày là ___ kcal.",
+      "source_id": "ch2",
+      "explanation": "1.250×1,6 = 2.000.",
+      "options": null,
+      "answer": "2000",
+      "accepted_answers": [
+        "2000"
+      ],
+      "numeric_answer": 2000.0
+    },
+    {
+      "id": "DD143",
+      "number": 143,
+      "chapter": 2,
+      "type": "fill_blank",
+      "question": "Bữa sáng chiếm 28% của 2.250 kcal thì cung cấp ___ kcal.",
+      "source_id": "ch2",
+      "explanation": "2.250×0,28 = 630.",
+      "options": null,
+      "answer": "630",
+      "accepted_answers": [
+        "630"
+      ],
+      "numeric_answer": 630.0
+    },
+    {
+      "id": "DD144",
+      "number": 144,
+      "chapter": 2,
+      "type": "fill_blank",
+      "question": "Bữa phụ 180 kcal trong ngày 2.400 kcal chiếm ___% năng lượng.",
+      "source_id": "ch2",
+      "explanation": "180/2.400×100 = 7,5.",
+      "options": null,
+      "answer": "7,5",
+      "accepted_answers": [
+        "7,5"
+      ],
+      "numeric_answer": 7.5
+    },
+    {
+      "id": "DD145",
+      "number": 145,
+      "chapter": 2,
+      "type": "fill_blank",
+      "question": "Phần ăn 450 kcal với 30% năng lượng từ lipid có ___ g lipid.",
+      "source_id": "ch2",
+      "explanation": "450×0,30/9 = 15.",
+      "options": null,
+      "answer": "15",
+      "accepted_answers": [
+        "15"
+      ],
+      "numeric_answer": 15.0
+    },
+    {
+      "id": "DD146",
+      "number": 146,
+      "chapter": 2,
+      "type": "fill_blank",
+      "question": "Khẩu phần 2.000 kcal có 15% năng lượng từ protein cần ___ g protein.",
+      "source_id": "ch2",
+      "explanation": "2.000×0,15/4 = 75.",
+      "options": null,
+      "answer": "75",
+      "accepted_answers": [
+        "75"
+      ],
+      "numeric_answer": 75.0
+    },
+    {
+      "id": "DD147",
+      "number": 147,
+      "chapter": 2,
+      "type": "fill_blank",
+      "question": "Khẩu phần 2.400 kcal có 60% năng lượng từ glucid cần ___ g glucid.",
+      "source_id": "ch2",
+      "explanation": "2.400×0,60/4 = 360.",
+      "options": null,
+      "answer": "360",
+      "accepted_answers": [
+        "360"
+      ],
+      "numeric_answer": 360.0
+    },
+    {
+      "id": "DD148",
+      "number": 148,
+      "chapter": 2,
+      "type": "fill_blank",
+      "question": "Nếu năng lượng ăn vào bằng đúng tiêu hao, cân bằng năng lượng bằng ___ kcal.",
+      "source_id": "ch2",
+      "explanation": "Hiệu giữa hai đại lượng bằng nhau bằng 0.",
+      "options": null,
+      "answer": "0",
+      "accepted_answers": [
+        "0"
+      ],
+      "numeric_answer": 0.0
+    },
+    {
+      "id": "DD149",
+      "number": 149,
+      "chapter": 2,
+      "type": "fill_blank",
+      "question": "Theo công thức minh họa BMR nữ 18–30 tuổi = 14,7×W + 496, với W = 50 kg thì BMR là ___ kcal/ngày.",
+      "source_id": "ch2",
+      "explanation": "14,7×50 + 496 = 1.231.",
+      "options": null,
+      "answer": "1231",
+      "accepted_answers": [
+        "1231"
+      ],
+      "numeric_answer": 1231.0
+    },
+    {
+      "id": "DD150",
+      "number": 150,
+      "chapter": 2,
+      "type": "fill_blank",
+      "question": "Theo công thức Broca dùng trong bài tập, cao 165 cm cho cân nặng ước tính ___ kg.",
+      "source_id": "ch2",
+      "explanation": "165−100 = 65, đây là phép áp dụng công thức minh họa.",
+      "options": null,
+      "answer": "65",
+      "accepted_answers": [
+        "65"
+      ],
+      "numeric_answer": 65.0
+    },
+    {
+      "id": "DD151",
+      "number": 151,
+      "chapter": 3,
+      "type": "multiple_choice",
+      "question": "Khi nhai kỹ, tác dụng hỗ trợ enzyme chủ yếu là gì?",
+      "source_id": "ch3",
+      "explanation": "Thức ăn nhỏ hơn giúp enzyme tiếp cận cơ chất tốt hơn.",
+      "options": {
+        "A": "Tạo thêm mật trong miệng",
+        "B": "Ngừng co bóp dạ dày",
+        "C": "Biến toàn bộ protein thành glucose",
+        "D": "Tăng diện tích tiếp xúc của thức ăn với dịch tiêu hóa"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD152",
+      "number": 152,
+      "chapter": 3,
+      "type": "multiple_choice",
+      "question": "Maltase tác động trực tiếp lên chất nào?",
+      "source_id": "ch3",
+      "explanation": "Maltase thủy phân maltose thành glucose.",
+      "options": {
+        "A": "Lactose",
+        "B": "Cellulose",
+        "C": "Triglyceride",
+        "D": "Maltose"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD153",
+      "number": 153,
+      "chapter": 3,
+      "type": "multiple_choice",
+      "question": "Lactase tạo ra cặp sản phẩm nào từ lactose?",
+      "source_id": "ch3",
+      "explanation": "Lactose là đường đôi gồm glucose và galactose.",
+      "options": {
+        "A": "Glucose và galactose",
+        "B": "Hai phân tử fructose",
+        "C": "Glycerol và acid béo",
+        "D": "Glucose và fructose"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD154",
+      "number": 154,
+      "chapter": 3,
+      "type": "multiple_choice",
+      "question": "Sucrase phân giải đường ăn thành gì?",
+      "source_id": "ch3",
+      "explanation": "Saccharose gồm glucose và fructose.",
+      "options": {
+        "A": "Glycerol và glucose",
+        "B": "Glucose và galactose",
+        "C": "Hai acid amin",
+        "D": "Glucose và fructose"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD155",
+      "number": 155,
+      "chapter": 3,
+      "type": "multiple_choice",
+      "question": "Lipase tác động chủ yếu lên loại liên kết nào trong triglyceride?",
+      "source_id": "ch3",
+      "explanation": "Lipase thủy phân các liên kết ester của chất béo.",
+      "options": {
+        "A": "Liên kết giữa hai nguyên tử sắt",
+        "B": "Liên kết glycoside của tinh bột",
+        "C": "Liên kết peptide",
+        "D": "Liên kết ester"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD156",
+      "number": 156,
+      "chapter": 3,
+      "type": "multiple_choice",
+      "question": "Protease được gọi theo chức năng nào?",
+      "source_id": "ch3",
+      "explanation": "Protease xúc tác thủy phân liên kết peptide.",
+      "options": {
+        "A": "Tổng hợp glycogen",
+        "B": "Phân giải protein và peptide",
+        "C": "Hấp thu nước",
+        "D": "Vận chuyển natri"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD157",
+      "number": 157,
+      "chapter": 3,
+      "type": "multiple_choice",
+      "question": "Vì sao amylase nước bọt giảm hoạt động khi thức ăn vào môi trường dạ dày rất acid?",
+      "source_id": "ch3",
+      "explanation": "Hoạt tính enzyme phụ thuộc pH môi trường.",
+      "options": {
+        "A": "pH thấp không phù hợp với hoạt động của enzyme",
+        "B": "Nhiệt độ dạ dày bằng nhiệt độ sôi",
+        "C": "Nước bọt biến thành mật",
+        "D": "Tinh bột đổi thành protein"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD158",
+      "number": 158,
+      "chapter": 3,
+      "type": "multiple_choice",
+      "question": "Cặp enzyme và nơi hoạt động nào phù hợp?",
+      "source_id": "ch3",
+      "explanation": "Trypsin từ tụy tham gia tiêu hóa protein ở ruột non.",
+      "options": {
+        "A": "Amylase nước bọt — túi mật",
+        "B": "Pepsin — đại tràng",
+        "C": "Trypsin — ruột non",
+        "D": "Lactase — dạ dày"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD159",
+      "number": 159,
+      "chapter": 3,
+      "type": "multiple_choice",
+      "question": "Mật và enzyme tiêu hóa khác nhau ở điểm nào?",
+      "source_id": "ch3",
+      "explanation": "Nhũ tương hóa và thủy phân là hai tác động khác nhau.",
+      "options": {
+        "A": "Enzyme chỉ nghiền thức ăn cơ học",
+        "B": "Muối mật hỗ trợ nhũ tương hóa, enzyme xúc tác thủy phân",
+        "C": "Mật là một protease mạnh",
+        "D": "Mật tự phân giải mọi liên kết peptide"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD160",
+      "number": 160,
+      "chapter": 3,
+      "type": "multiple_choice",
+      "question": "Khi giọt mỡ lớn được chia thành giọt nhỏ, lợi ích chính là gì?",
+      "source_id": "ch3",
+      "explanation": "Diện tích tiếp xúc tăng hỗ trợ tiêu hóa lipid.",
+      "options": {
+        "A": "Tạo ngay glucose",
+        "B": "Chuyển lipid thành protein",
+        "C": "Làm mất toàn bộ năng lượng chất béo",
+        "D": "Tăng bề mặt cho lipase hoạt động"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD161",
+      "number": 161,
+      "chapter": 3,
+      "type": "multiple_choice",
+      "question": "Enzyme enteropeptidase ở ruột non có vai trò nào?",
+      "source_id": "ch3",
+      "explanation": "Enteropeptidase mở đầu quá trình hoạt hóa trypsinogen ở ruột non.",
+      "options": {
+        "A": "Biến glucose thành cellulose",
+        "B": "Nhũ tương hóa lipid",
+        "C": "Thủy phân lactose thành đường đơn",
+        "D": "Hoạt hóa trypsinogen thành trypsin"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD162",
+      "number": 162,
+      "chapter": 3,
+      "type": "multiple_choice",
+      "question": "Cơ quan nào dự trữ và cô đặc mật giữa các bữa?",
+      "source_id": "ch3",
+      "explanation": "Phân biệt nơi sản xuất và nơi dự trữ mật.",
+      "options": {
+        "A": "Hồi tràng",
+        "B": "Túi mật",
+        "C": "Tụy",
+        "D": "Thực quản"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD163",
+      "number": 163,
+      "chapter": 3,
+      "type": "multiple_choice",
+      "question": "Dịch từ dạ dày xuống tá tràng quá acid cần được xử lý thế nào để enzyme tụy hoạt động thuận lợi?",
+      "source_id": "ch3",
+      "explanation": "Bicarbonate giúp tạo môi trường thích hợp cho enzyme ở ruột non.",
+      "options": {
+        "A": "Được trộn thêm HCl",
+        "B": "Được trung hòa nhờ thành phần kiềm của dịch tiêu hóa",
+        "C": "Được biến toàn bộ thành mật",
+        "D": "Được đưa thẳng vào máu"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD164",
+      "number": 164,
+      "chapter": 3,
+      "type": "multiple_choice",
+      "question": "Cử động phân đoạn của ruột non có vai trò nổi bật nào?",
+      "source_id": "ch3",
+      "explanation": "Co thắt từng đoạn hỗ trợ trộn và tiếp xúc với niêm mạc.",
+      "options": {
+        "A": "Tạo enzyme trong máu",
+        "B": "Chuyển thức ăn trực tiếp vào gan",
+        "C": "Làm thức ăn đi ngược về miệng liên tục",
+        "D": "Nhào trộn thức ăn với dịch tiêu hóa"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD165",
+      "number": 165,
+      "chapter": 3,
+      "type": "multiple_choice",
+      "question": "Tổn thương nhiều lông nhung ruột non có thể ảnh hưởng gì?",
+      "source_id": "ch3",
+      "explanation": "Lông nhung góp phần mở rộng bề mặt hấp thu.",
+      "options": {
+        "A": "Chuyển hấp thu chủ yếu sang thực quản",
+        "B": "Tăng khả năng nghiền thức ăn ở răng",
+        "C": "Giảm diện tích hấp thu chất dinh dưỡng",
+        "D": "Tăng lượng mật dự trữ chắc chắn"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD166",
+      "number": 166,
+      "chapter": 3,
+      "type": "multiple_choice",
+      "question": "Khái niệm nào mô tả glucose đi từ lòng ruột qua niêm mạc vào máu?",
+      "source_id": "ch3",
+      "explanation": "Hấp thu là vận chuyển chất từ lòng ống tiêu hóa vào môi trường trong.",
+      "options": {
+        "A": "Nhai",
+        "B": "Hấp thu",
+        "C": "Bài tiết phân",
+        "D": "Nhũ tương hóa"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD167",
+      "number": 167,
+      "chapter": 3,
+      "type": "multiple_choice",
+      "question": "Vì sao tiêu hóa protein không đồng nghĩa với hấp thu protein nguyên vẹn?",
+      "source_id": "ch3",
+      "explanation": "Acid amin và peptide nhỏ là các dạng liên quan đến hấp thu protein.",
+      "options": {
+        "A": "Protein chỉ hấp thu qua phổi",
+        "B": "Protein phải biến thành vitamin trước",
+        "C": "Protein cần được phân giải thành dạng nhỏ phù hợp để hấp thu",
+        "D": "Protein không bao giờ được tiêu hóa"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD168",
+      "number": 168,
+      "chapter": 3,
+      "type": "multiple_choice",
+      "question": "Chức năng nào của ruột già góp phần làm phân bớt lỏng?",
+      "source_id": "ch3",
+      "explanation": "Ruột già thu hồi nước và các ion còn lại.",
+      "options": {
+        "A": "Tổng hợp mọi acid amin thiết yếu",
+        "B": "Tiết nhiều pepsin",
+        "C": "Hấp thu nước và điện giải",
+        "D": "Tiết acid mật"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD169",
+      "number": 169,
+      "chapter": 3,
+      "type": "multiple_choice",
+      "question": "Vì sao gọi hồi tràng là manh tràng là sai?",
+      "source_id": "ch3",
+      "explanation": "Hai cấu trúc khác nhau về vị trí và phân đoạn giải phẫu.",
+      "options": {
+        "A": "Hồi tràng thuộc ruột non, manh tràng thuộc ruột già",
+        "B": "Manh tràng thuộc dạ dày",
+        "C": "Cả hai đều là tuyến tụy",
+        "D": "Hồi tràng thuộc thực quản"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD170",
+      "number": 170,
+      "chapter": 3,
+      "type": "multiple_choice",
+      "question": "Khách ít dung nạp lactose dùng sữa đã xử lý lactase có lợi gì về mặt tiêu hóa?",
+      "source_id": "ch3",
+      "explanation": "Lactase xử lý đường lactose, không loại mọi thành phần khác.",
+      "options": {
+        "A": "Toàn bộ protein sữa đã bị loại",
+        "B": "Chất béo đã biến thành nước",
+        "C": "Sữa không còn năng lượng",
+        "D": "Lactose đã được thủy phân thành đường đơn"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD171",
+      "number": 171,
+      "chapter": 3,
+      "type": "multiple_choice",
+      "question": "Một enzyme hoạt động tốt ở pH xác định. Kết luận nào đúng?",
+      "source_id": "ch3",
+      "explanation": "Cấu trúc và hoạt tính enzyme chịu ảnh hưởng của môi trường.",
+      "options": {
+        "A": "Đổi pH mạnh có thể giảm hoạt tính",
+        "B": "Mọi enzyme đều chịu được đun sôi",
+        "C": "pH chỉ tác động đến màu thức ăn",
+        "D": "Mọi enzyme đều tối ưu ở pH 2"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD172",
+      "number": 172,
+      "chapter": 3,
+      "type": "multiple_choice",
+      "question": "Đun sôi dịch chứa enzyme thường gây giảm hoạt tính do đâu?",
+      "source_id": "ch3",
+      "explanation": "Nhiệt cao có thể phá vỡ cấu trúc cần cho xúc tác.",
+      "options": {
+        "A": "Làm enzyme tự sinh sản",
+        "B": "Chuyển enzyme thành khoáng chất",
+        "C": "Biến tính cấu trúc protein của enzyme",
+        "D": "Tăng số lượng acid amin thiết yếu"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD173",
+      "number": 173,
+      "chapter": 3,
+      "type": "multiple_choice",
+      "question": "Trong bữa ăn nhà hàng, món được cắt nhỏ vừa phải giúp khách nhai kém ở bước nào?",
+      "source_id": "ch3",
+      "explanation": "Cắt nhỏ hỗ trợ việc nghiền và hình thành viên thức ăn.",
+      "options": {
+        "A": "Tạo acid mật",
+        "B": "Xử lý cơ học thức ăn",
+        "C": "Tạo vitamin nội sinh",
+        "D": "Tăng chiều dài ruột"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD174",
+      "number": 174,
+      "chapter": 3,
+      "type": "multiple_choice",
+      "question": "Vì sao không nên đồng nhất món dễ nhai với món đã tiêu hóa hoàn toàn?",
+      "source_id": "ch3",
+      "explanation": "Các thành phần vẫn cần tiêu hóa hóa học tùy cấu trúc.",
+      "options": {
+        "A": "Mọi món mềm đều không có chất dinh dưỡng",
+        "B": "Thức ăn lỏng không thể hấp thu",
+        "C": "Dễ nhai chỉ phản ánh một phần xử lý cơ học",
+        "D": "Món mềm không cần enzyme"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD175",
+      "number": 175,
+      "chapter": 3,
+      "type": "fill_blank",
+      "question": "Đường đôi maltose khi thủy phân hoàn toàn tạo hai phân tử ___.",
+      "source_id": "ch3",
+      "explanation": "Hai đơn vị cấu tạo của maltose đều là glucose.",
+      "options": null,
+      "answer": "glucose",
+      "accepted_answers": [
+        "glucose"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD176",
+      "number": 176,
+      "chapter": 3,
+      "type": "fill_blank",
+      "question": "Tên enzyme phân giải lactose kết thúc bằng -ase là ___.",
+      "source_id": "ch3",
+      "explanation": "Lactase là enzyme bờ bàn chải của ruột non.",
+      "options": null,
+      "answer": "lactase",
+      "accepted_answers": [
+        "lactase"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD177",
+      "number": 177,
+      "chapter": 3,
+      "type": "fill_blank",
+      "question": "Tên enzyme phân giải saccharose là ___.",
+      "source_id": "ch3",
+      "explanation": "Hai tên này cùng chỉ enzyme thủy phân saccharose.",
+      "options": null,
+      "answer": "sucrase",
+      "accepted_answers": [
+        "sucrase",
+        "saccharase"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD178",
+      "number": 178,
+      "chapter": 3,
+      "type": "fill_blank",
+      "question": "Tiền enzyme của pepsin có tên là ___.",
+      "source_id": "ch3",
+      "explanation": "Pepsinogen được hoạt hóa trong môi trường acid dạ dày.",
+      "options": null,
+      "answer": "pepsinogen",
+      "accepted_answers": [
+        "pepsinogen"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD179",
+      "number": 179,
+      "chapter": 3,
+      "type": "fill_blank",
+      "question": "Tiền enzyme do tụy tiết ra để tạo trypsin là ___.",
+      "source_id": "ch3",
+      "explanation": "Trypsin được tiết dưới dạng tiền enzyme.",
+      "options": null,
+      "answer": "trypsinogen",
+      "accepted_answers": [
+        "trypsinogen"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD180",
+      "number": 180,
+      "chapter": 3,
+      "type": "fill_blank",
+      "question": "Liên kết nối các acid amin trong chuỗi protein gọi là liên kết ___.",
+      "source_id": "ch3",
+      "explanation": "Protease phân cắt liên kết này.",
+      "options": null,
+      "answer": "peptide",
+      "accepted_answers": [
+        "peptide",
+        "peptid"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD181",
+      "number": 181,
+      "chapter": 3,
+      "type": "fill_blank",
+      "question": "Dịch tụy đến ruột non qua ống ___.",
+      "source_id": "ch3",
+      "explanation": "Đây là đường dẫn dịch từ tụy vào tá tràng.",
+      "options": null,
+      "answer": "tụy",
+      "accepted_answers": [
+        "tụy"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD182",
+      "number": 182,
+      "chapter": 3,
+      "type": "fill_blank",
+      "question": "Đoạn nối họng với dạ dày là ___.",
+      "source_id": "ch3",
+      "explanation": "Thực quản vận chuyển viên thức ăn về dạ dày.",
+      "options": null,
+      "answer": "thực quản",
+      "accepted_answers": [
+        "thực quản"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD183",
+      "number": 183,
+      "chapter": 3,
+      "type": "fill_blank",
+      "question": "Phần cuối của ruột già lưu giữ phân trước đại tiện là ___.",
+      "source_id": "ch3",
+      "explanation": "Trực tràng nằm trước ống hậu môn.",
+      "options": null,
+      "answer": "trực tràng",
+      "accepted_answers": [
+        "trực tràng"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD184",
+      "number": 184,
+      "chapter": 3,
+      "type": "fill_blank",
+      "question": "Phân được thải ra ngoài qua ___, thuộc đường tiêu hóa.",
+      "source_id": "ch3",
+      "explanation": "Phân không được thải qua hệ tiết niệu.",
+      "options": null,
+      "answer": "hậu môn",
+      "accepted_answers": [
+        "hậu môn"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD185",
+      "number": 185,
+      "chapter": 3,
+      "type": "fill_blank",
+      "question": "Dịch thức ăn bán lỏng sau nhào trộn ở dạ dày được gọi là ___.",
+      "source_id": "ch3",
+      "explanation": "Phân biệt nhũ trấp với viên thức ăn ở miệng.",
+      "options": null,
+      "answer": "nhũ trấp",
+      "accepted_answers": [
+        "nhũ trấp"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD186",
+      "number": 186,
+      "chapter": 3,
+      "type": "fill_blank",
+      "question": "Những phần lồi rất nhỏ trên bề mặt tế bào hấp thu ruột non gọi là ___ nhung mao.",
+      "source_id": "ch3",
+      "explanation": "Vi nhung mao tiếp tục tăng diện tích bề mặt tế bào.",
+      "options": null,
+      "answer": "vi",
+      "accepted_answers": [
+        "vi"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD187",
+      "number": 187,
+      "chapter": 3,
+      "type": "fill_blank",
+      "question": "Sự phân cắt phân tử nhờ phản ứng có sự tham gia của nước gọi là ___.",
+      "source_id": "ch3",
+      "explanation": "Đây là kiểu phản ứng của nhiều enzyme tiêu hóa.",
+      "options": null,
+      "answer": "thủy phân",
+      "accepted_answers": [
+        "thủy phân"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD188",
+      "number": 188,
+      "chapter": 3,
+      "type": "fill_blank",
+      "question": "Enzyme có tính đặc hiệu đối với chất mà nó tác động, chất đó gọi là ___.",
+      "source_id": "ch3",
+      "explanation": "Cơ chất là phân tử tham gia phản ứng do enzyme xúc tác.",
+      "options": null,
+      "answer": "cơ chất",
+      "accepted_answers": [
+        "cơ chất"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD189",
+      "number": 189,
+      "chapter": 3,
+      "type": "fill_blank",
+      "question": "Lớp phủ trơn giúp thức ăn di chuyển và bảo vệ bề mặt ống tiêu hóa là chất ___.",
+      "source_id": "ch3",
+      "explanation": "Chất nhầy hỗ trợ bôi trơn và bảo vệ niêm mạc.",
+      "options": null,
+      "answer": "nhầy",
+      "accepted_answers": [
+        "nhầy"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD190",
+      "number": 190,
+      "chapter": 3,
+      "type": "fill_blank",
+      "question": "Để hỗ trợ hấp thu chất béo, muối mật giúp hình thành các hạt tập hợp nhỏ gọi là ___, còn gọi là micelle.",
+      "source_id": "ch3",
+      "explanation": "Mixen hỗ trợ đưa sản phẩm tiêu hóa lipid đến bề mặt hấp thu.",
+      "options": null,
+      "answer": "mixen",
+      "accepted_answers": [
+        "mixen",
+        "micelle"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD191",
+      "number": 191,
+      "chapter": 4,
+      "type": "multiple_choice",
+      "question": "Phân biệt vitamin với enzyme như thế nào cho đúng?",
+      "source_id": "ch4",
+      "explanation": "Vitamin có thể hỗ trợ hoạt động enzyme thông qua các dạng coenzyme.",
+      "options": {
+        "A": "Vitamin là tên khác của protease",
+        "B": "Một số vitamin là tiền chất coenzyme, không thể đồng nhất mọi vitamin với enzyme",
+        "C": "Mọi vitamin đều là enzyme tiêu hóa",
+        "D": "Enzyme luôn là vitamin tan trong dầu"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD192",
+      "number": 192,
+      "chapter": 4,
+      "type": "multiple_choice",
+      "question": "Khi rau đã cắt được ngâm lâu trong nhiều nước, nhóm chất nào dễ thất thoát theo nước?",
+      "source_id": "ch4",
+      "explanation": "Một số vitamin hòa tan và khuếch tán ra nước ngâm.",
+      "options": {
+        "A": "Toàn bộ tinh bột",
+        "B": "Cholesterol",
+        "C": "Vitamin tan trong nước",
+        "D": "Toàn bộ chất béo"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD193",
+      "number": 193,
+      "chapter": 4,
+      "type": "multiple_choice",
+      "question": "Vì sao nấu rau vừa chín rồi phục vụ sớm giúp giữ vitamin C?",
+      "source_id": "ch4",
+      "explanation": "Vitamin C dễ bị hao hụt do nhiệt và oxy hóa.",
+      "options": {
+        "A": "Chuyển chất xơ thành vitamin C",
+        "B": "Tạo mới vitamin C từ muối",
+        "C": "Làm vitamin C trở thành chất béo",
+        "D": "Giảm thời gian tiếp xúc với nhiệt và oxy"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD194",
+      "number": 194,
+      "chapter": 4,
+      "type": "multiple_choice",
+      "question": "Quy trình nào phù hợp hơn để hạn chế mất vitamin tan trong nước?",
+      "source_id": "ch4",
+      "explanation": "Rửa nguyên liệu trước khi cắt giúp giảm thất thoát qua bề mặt bị phá vỡ.",
+      "options": {
+        "A": "Cắt thật nhỏ rồi ngâm qua đêm",
+        "B": "Rửa rau trước khi cắt, tránh ngâm kéo dài sau cắt",
+        "C": "Luộc nhiều lần và bỏ mọi nước luộc",
+        "D": "Giữ nóng rau nhiều giờ"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD195",
+      "number": 195,
+      "chapter": 4,
+      "type": "multiple_choice",
+      "question": "Nếu dùng nước luộc rau trong món canh an toàn, có thể tận dụng phần nào?",
+      "source_id": "ch4",
+      "explanation": "Chất hòa tan còn trong nước khác với chất đã bị phân hủy.",
+      "options": {
+        "A": "Tất cả vitamin bị nhiệt phân",
+        "B": "Một phần vitamin tan trong nước và khoáng đã hòa vào nước",
+        "C": "Chất béo mới tổng hợp",
+        "D": "Toàn bộ vitamin đã bị phá hủy"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD196",
+      "number": 196,
+      "chapter": 4,
+      "type": "multiple_choice",
+      "question": "Một bếp dùng nước chanh đun sôi lâu để quảng bá giữ nguyên vitamin C. Nhận xét nào đúng?",
+      "source_id": "ch4",
+      "explanation": "Môi trường acid không loại bỏ hoàn toàn tác động nhiệt và oxy hóa.",
+      "options": {
+        "A": "Không thể bảo đảm giữ nguyên vì nhiệt và thời gian gây hao hụt",
+        "B": "Acid luôn ngăn được mọi mất vitamin",
+        "C": "Vitamin C tăng theo thời gian sôi",
+        "D": "Vitamin C không chịu tác động của nhiệt"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD197",
+      "number": 197,
+      "chapter": 4,
+      "type": "multiple_choice",
+      "question": "Nguồn nào trong thực đơn có thể cung cấp tiền vitamin A?",
+      "source_id": "ch4",
+      "explanation": "Carotenoid trong nhiều rau củ có thể chuyển thành vitamin A.",
+      "options": {
+        "A": "Bí đỏ và rau xanh đậm",
+        "B": "Nước lọc",
+        "C": "Muối ăn tinh khiết",
+        "D": "Đường tinh luyện"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD198",
+      "number": 198,
+      "chapter": 4,
+      "type": "multiple_choice",
+      "question": "Khác biệt chính giữa nguồn vitamin A từ gan và từ cà rốt là gì?",
+      "source_id": "ch4",
+      "explanation": "Cần phân biệt retinoid từ động vật và carotenoid từ thực vật.",
+      "options": {
+        "A": "Gan chỉ có vitamin C",
+        "B": "Gan có vitamin A tạo sẵn, cà rốt có carotenoid tiền vitamin A",
+        "C": "Hai loại chỉ chứa vitamin A dưới dạng khí",
+        "D": "Cà rốt chứa chủ yếu retinol tạo sẵn"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD199",
+      "number": 199,
+      "chapter": 4,
+      "type": "multiple_choice",
+      "question": "Bữa có rau giàu carotenoid kết hợp lượng chất béo phù hợp có lợi gì?",
+      "source_id": "ch4",
+      "explanation": "Carotenoid tan trong chất béo và hấp thu tốt hơn trong điều kiện thích hợp.",
+      "options": {
+        "A": "Hỗ trợ hấp thu carotenoid",
+        "B": "Phá hủy toàn bộ carotenoid",
+        "C": "Biến carotenoid thành protein",
+        "D": "Loại bỏ nhu cầu tiêu hóa"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD200",
+      "number": 200,
+      "chapter": 4,
+      "type": "multiple_choice",
+      "question": "Vai trò nào phù hợp với vitamin A ngoài thị giác?",
+      "source_id": "ch4",
+      "explanation": "Vitamin A có chức năng ở biểu mô, miễn dịch và phát triển.",
+      "options": {
+        "A": "Thay thế nước trong huyết tương",
+        "B": "Tạo trực tiếp muối natri",
+        "C": "Duy trì biểu mô và hỗ trợ miễn dịch",
+        "D": "Cung cấp 4 kcal/g như glucid"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD201",
+      "number": 201,
+      "chapter": 4,
+      "type": "multiple_choice",
+      "question": "Vitamin D liên quan trực tiếp đến hấp thu khoáng chất nào?",
+      "source_id": "ch4",
+      "explanation": "Vitamin D tham gia điều hòa chuyển hóa canxi và phospho.",
+      "options": {
+        "A": "Đồng và fluor",
+        "B": "Sắt và iốt",
+        "C": "Canxi và phospho",
+        "D": "Natri và clo"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD202",
+      "number": 202,
+      "chapter": 4,
+      "type": "multiple_choice",
+      "question": "Vitamin nào tham gia quá trình tạo các yếu tố đông máu?",
+      "source_id": "ch4",
+      "explanation": "Vitamin K cần cho hoạt hóa một số protein đông máu.",
+      "options": {
+        "A": "B2",
+        "B": "C",
+        "C": "B1",
+        "D": "K"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD203",
+      "number": 203,
+      "chapter": 4,
+      "type": "multiple_choice",
+      "question": "Vì sao tăng chất béo trong món không bảo đảm tăng mọi vitamin?",
+      "source_id": "ch4",
+      "explanation": "Chất béo hỗ trợ hấp thu một số vitamin nhưng không thay nguồn cung vitamin.",
+      "options": {
+        "A": "Mọi vitamin đều được tổng hợp từ dầu",
+        "B": "Mỗi thực phẩm có thành phần khác nhau và không chứa đủ mọi vitamin",
+        "C": "Dầu chứa tất cả vitamin nhóm B",
+        "D": "Chất béo thay được vitamin C"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD204",
+      "number": 204,
+      "chapter": 4,
+      "type": "multiple_choice",
+      "question": "Đâu là nguồn B1 phù hợp để đa dạng bữa ăn?",
+      "source_id": "ch4",
+      "explanation": "B1 có trong ngũ cốc, thịt nạc và nhiều loại đậu.",
+      "options": {
+        "A": "Nước lọc và dầu tinh luyện",
+        "B": "Nước đá và nước ngọt không đường",
+        "C": "Đường trắng và muối",
+        "D": "Ngũ cốc ít xay xát và thịt nạc"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD205",
+      "number": 205,
+      "chapter": 4,
+      "type": "multiple_choice",
+      "question": "Xay xát gạo quá kỹ dễ làm giảm vitamin nào ở lớp ngoài hạt?",
+      "source_id": "ch4",
+      "explanation": "B1 tập trung đáng kể ở phần cám và mầm.",
+      "options": {
+        "A": "D",
+        "B": "B1",
+        "C": "K",
+        "D": "A tạo sẵn"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD206",
+      "number": 206,
+      "chapter": 4,
+      "type": "multiple_choice",
+      "question": "Vitamin B2 tham gia loại phản ứng chuyển hóa nào thông qua coenzyme?",
+      "source_id": "ch4",
+      "explanation": "Coenzyme flavin tham gia chuyển electron.",
+      "options": {
+        "A": "Chỉ nhũ tương hóa",
+        "B": "Oxy hóa – khử",
+        "C": "Chỉ lọc nước ở thận",
+        "D": "Chỉ co cơ cơ học"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD207",
+      "number": 207,
+      "chapter": 4,
+      "type": "multiple_choice",
+      "question": "Dầu thực vật và hạt mè có thể góp phần cung cấp vitamin nào?",
+      "source_id": "ch4",
+      "explanation": "Nhiều dầu thực vật và hạt là nguồn vitamin E.",
+      "options": {
+        "A": "C là chính",
+        "B": "E",
+        "C": "B1 duy nhất",
+        "D": "B12 là chính"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD208",
+      "number": 208,
+      "chapter": 4,
+      "type": "multiple_choice",
+      "question": "Một món có khoáng chất sau đun nhưng đổ nước nấu đi. Vì sao khoáng trong phần ăn có thể giảm?",
+      "source_id": "ch4",
+      "explanation": "Khoáng không bị phá hủy như vitamin nhưng có thể bị thất thoát vật lý.",
+      "options": {
+        "A": "Tất cả nguyên tố biến thành khí ở nhiệt độ luộc",
+        "B": "Khoáng biến thành vitamin",
+        "C": "Khoáng có thể hòa tan và đi theo nước bị bỏ",
+        "D": "Khoáng bị tiêu diệt như vi khuẩn"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD209",
+      "number": 209,
+      "chapter": 4,
+      "type": "multiple_choice",
+      "question": "Nguồn natri nào dễ bị bỏ sót khi tính thực đơn nhà hàng?",
+      "source_id": "ch4",
+      "explanation": "Gia vị mặn đóng góp natri đáng kể.",
+      "options": {
+        "A": "Nước mắm, nước tương và nước sốt",
+        "B": "Chỉ nước lọc",
+        "C": "Chỉ phần rau chưa nêm",
+        "D": "Chỉ trái cây nguyên quả"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD210",
+      "number": 210,
+      "chapter": 4,
+      "type": "multiple_choice",
+      "question": "Một món giảm muối hạt nhưng tăng nhiều nước tương có chắc giảm natri không?",
+      "source_id": "ch4",
+      "explanation": "Giảm một nguyên liệu không đồng nghĩa giảm tổng natri.",
+      "options": {
+        "A": "Chắc chắn thấp hơn một nửa",
+        "B": "Chắc chắn giảm về 0",
+        "C": "Nước tương không có natri",
+        "D": "Cần tính natri từ cả hai nguồn"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD211",
+      "number": 211,
+      "chapter": 4,
+      "type": "multiple_choice",
+      "question": "Cặp nào minh họa vai trò khoáng trong nội tiết?",
+      "source_id": "ch4",
+      "explanation": "Iốt là thành phần của các hormone tuyến giáp.",
+      "options": {
+        "A": "Canxi — amylase nước bọt",
+        "B": "Iốt — hormone tuyến giáp",
+        "C": "Natri — pepsin",
+        "D": "Sắt — lactase"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD212",
+      "number": 212,
+      "chapter": 4,
+      "type": "multiple_choice",
+      "question": "Vì sao thiếu sắt có thể ảnh hưởng vận chuyển oxy?",
+      "source_id": "ch4",
+      "explanation": "Hemoglobin chứa sắt, đảm nhiệm vận chuyển oxy.",
+      "options": {
+        "A": "Sắt tham gia cấu trúc hemoglobin",
+        "B": "Sắt là đường đơn trong máu",
+        "C": "Sắt là chất béo dự trữ",
+        "D": "Sắt trực tiếp thay thế hồng cầu"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD213",
+      "number": 213,
+      "chapter": 4,
+      "type": "multiple_choice",
+      "question": "Khẳng định nào về nguyên tố vi lượng là đúng?",
+      "source_id": "ch4",
+      "explanation": "Lượng cần và tầm quan trọng là hai khái niệm khác nhau.",
+      "options": {
+        "A": "Đều cung cấp năng lượng cao",
+        "B": "Không cần cung cấp vì chữ vi nghĩa là không đáng kể",
+        "C": "Cần lượng nhỏ nhưng vẫn có vai trò thiết yếu",
+        "D": "Có thể thay thế nhau hoàn toàn"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD214",
+      "number": 214,
+      "chapter": 4,
+      "type": "multiple_choice",
+      "question": "Khi so sánh hai thực phẩm về canxi, cần đối chiếu dữ liệu nào?",
+      "source_id": "ch4",
+      "explanation": "So sánh phải cùng cơ sở và quy về phần ăn.",
+      "options": {
+        "A": "Hàm lượng trên cùng đơn vị khối lượng và lượng ăn thực tế",
+        "B": "Chỉ giá tiền trên thực đơn",
+        "C": "Chỉ độ giòn của nguyên liệu",
+        "D": "Chỉ độ trắng của món"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD215",
+      "number": 215,
+      "chapter": 4,
+      "type": "fill_blank",
+      "question": "Một tiền vitamin A phổ biến trong cà rốt là beta-___.",
+      "source_id": "ch4",
+      "explanation": "Beta-carotene có thể chuyển thành vitamin A trong cơ thể.",
+      "options": null,
+      "answer": "carotene",
+      "accepted_answers": [
+        "carotene",
+        "caroten"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD216",
+      "number": 216,
+      "chapter": 4,
+      "type": "fill_blank",
+      "question": "Dạng vitamin A tạo sẵn thuộc nhóm alcohol thường gọi là ___.",
+      "source_id": "ch4",
+      "explanation": "Retinol khác carotenoid tiền vitamin A.",
+      "options": null,
+      "answer": "retinol",
+      "accepted_answers": [
+        "retinol"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD217",
+      "number": 217,
+      "chapter": 4,
+      "type": "fill_blank",
+      "question": "Chất giúp tăng hấp thu canxi ở ruột thuộc nhóm vitamin ___.",
+      "source_id": "ch4",
+      "explanation": "Vitamin D góp phần điều hòa chuyển hóa khoáng xương.",
+      "options": null,
+      "answer": "D",
+      "accepted_answers": [
+        "D"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD218",
+      "number": 218,
+      "chapter": 4,
+      "type": "fill_blank",
+      "question": "Vitamin cần cho hoạt hóa một số yếu tố đông máu là vitamin ___.",
+      "source_id": "ch4",
+      "explanation": "Vitamin K liên quan đến biến đổi sau tổng hợp của các protein này.",
+      "options": null,
+      "answer": "K",
+      "accepted_answers": [
+        "K"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD219",
+      "number": 219,
+      "chapter": 4,
+      "type": "fill_blank",
+      "question": "Ký hiệu hóa học của canxi là ___.",
+      "source_id": "ch4",
+      "explanation": "Không nhầm Ca với ký hiệu C của carbon.",
+      "options": null,
+      "answer": "Ca",
+      "accepted_answers": [
+        "Ca"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD220",
+      "number": 220,
+      "chapter": 4,
+      "type": "fill_blank",
+      "question": "Ký hiệu hóa học của sắt là ___.",
+      "source_id": "ch4",
+      "explanation": "Fe được dùng khi ghi hàm lượng sắt trong bảng dinh dưỡng.",
+      "options": null,
+      "answer": "Fe",
+      "accepted_answers": [
+        "Fe"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD221",
+      "number": 221,
+      "chapter": 4,
+      "type": "fill_blank",
+      "question": "Ký hiệu hóa học của natri là ___.",
+      "source_id": "ch4",
+      "explanation": "Natri thường có trong gia vị mặn.",
+      "options": null,
+      "answer": "Na",
+      "accepted_answers": [
+        "Na"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD222",
+      "number": 222,
+      "chapter": 4,
+      "type": "fill_blank",
+      "question": "Ký hiệu hóa học của kali là ___.",
+      "source_id": "ch4",
+      "explanation": "Phân biệt nguyên tố K với tên vitamin K theo ngữ cảnh.",
+      "options": null,
+      "answer": "K",
+      "accepted_answers": [
+        "K"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD223",
+      "number": 223,
+      "chapter": 4,
+      "type": "fill_blank",
+      "question": "Nguyên tố có ký hiệu P khi nói về khoáng chất là ___.",
+      "source_id": "ch4",
+      "explanation": "Trong công thức năng lượng, P lại được dùng để chỉ protid.",
+      "options": null,
+      "answer": "phospho",
+      "accepted_answers": [
+        "phospho",
+        "photpho",
+        "phốt pho"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD224",
+      "number": 224,
+      "chapter": 4,
+      "type": "fill_blank",
+      "question": "Sắt gắn với nhóm hem trong hemoglobin và myoglobin của thực phẩm động vật được gọi là sắt ___.",
+      "source_id": "ch4",
+      "explanation": "Sắt heme khác dạng sắt không heme có trong nhiều thực phẩm thực vật.",
+      "options": null,
+      "answer": "heme",
+      "accepted_answers": [
+        "heme",
+        "hem"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD225",
+      "number": 225,
+      "chapter": 4,
+      "type": "fill_blank",
+      "question": "Vitamin C tham gia tổng hợp protein mô liên kết có tên ___.",
+      "source_id": "ch4",
+      "explanation": "Vai trò này liên quan đến độ bền mô và lành vết thương.",
+      "options": null,
+      "answer": "collagen",
+      "accepted_answers": [
+        "collagen"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD226",
+      "number": 226,
+      "chapter": 4,
+      "type": "fill_blank",
+      "question": "Mức độ acid hoặc kiềm của môi trường được biểu thị bằng chỉ số ___.",
+      "source_id": "ch4",
+      "explanation": "pH có thể ảnh hưởng độ bền vitamin và hoạt tính enzyme.",
+      "options": null,
+      "answer": "pH",
+      "accepted_answers": [
+        "pH"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD227",
+      "number": 227,
+      "chapter": 4,
+      "type": "fill_blank",
+      "question": "Bỏ lớp cám khi xay xát quá kỹ làm giảm nguồn vitamin nhóm ___ trong gạo.",
+      "source_id": "ch4",
+      "explanation": "Một số vitamin nhóm B hiện diện nhiều ở lớp ngoài và mầm.",
+      "options": null,
+      "answer": "B",
+      "accepted_answers": [
+        "B"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD228",
+      "number": 228,
+      "chapter": 4,
+      "type": "fill_blank",
+      "question": "Sữa ghi 120 mg canxi/100 ml. Uống 250 ml nhận ___ mg canxi.",
+      "source_id": "ch4",
+      "explanation": "120×250/100 = 300.",
+      "options": null,
+      "answer": "300",
+      "accepted_answers": [
+        "300"
+      ],
+      "numeric_answer": 300.0
+    },
+    {
+      "id": "DD229",
+      "number": 229,
+      "chapter": 4,
+      "type": "fill_blank",
+      "question": "Rau ghi 60 mg vitamin C/100 g. Có 150 g rau ăn được trước chế biến thì chứa ___ mg vitamin C.",
+      "source_id": "ch4",
+      "explanation": "60×150/100 = 90, chưa tính hao hụt chế biến.",
+      "options": null,
+      "answer": "90",
+      "accepted_answers": [
+        "90"
+      ],
+      "numeric_answer": 90.0
+    },
+    {
+      "id": "DD230",
+      "number": 230,
+      "chapter": 4,
+      "type": "fill_blank",
+      "question": "Một món ban đầu có 80 mg vitamin C, còn lại 75% sau chế biến. Lượng còn là ___ mg.",
+      "source_id": "ch4",
+      "explanation": "80×0,75 = 60.",
+      "options": null,
+      "answer": "60",
+      "accepted_answers": [
+        "60"
+      ],
+      "numeric_answer": 60.0
+    },
+    {
+      "id": "DD231",
+      "number": 231,
+      "chapter": 5,
+      "type": "multiple_choice",
+      "question": "Mô tả nào đúng về protein thực phẩm?",
+      "source_id": "ch5",
+      "explanation": "Protein là đại phân tử cấu tạo từ acid amin.",
+      "options": {
+        "A": "Chuỗi acid amin nối với nhau bằng liên kết peptide",
+        "B": "Chỉ gồm glucose",
+        "C": "Chuỗi acid béo nối bằng muối mật",
+        "D": "Chỉ gồm phospho và canxi"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD232",
+      "number": 232,
+      "chapter": 5,
+      "type": "multiple_choice",
+      "question": "Cân bằng nitơ dương nghĩa là gì?",
+      "source_id": "ch5",
+      "explanation": "Nitơ được giữ lại khi lượng vào vượt lượng ra.",
+      "options": {
+        "A": "Mọi protein đều bị thải",
+        "B": "Không có nitơ trong khẩu phần",
+        "C": "Nitơ đưa vào lớn hơn nitơ thải ra",
+        "D": "Nitơ thải ra lớn hơn đưa vào"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD233",
+      "number": 233,
+      "chapter": 5,
+      "type": "multiple_choice",
+      "question": "Tình huống nào phù hợp với nhu cầu tổng hợp mô tăng?",
+      "source_id": "ch5",
+      "explanation": "Sinh trưởng cần vật liệu để tạo mô mới.",
+      "options": {
+        "A": "Chỉ uống thêm nước",
+        "B": "Chỉ thay đổi màu món ăn",
+        "C": "Giai đoạn sinh trưởng",
+        "D": "Chỉ tăng kích thước bát"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD234",
+      "number": 234,
+      "chapter": 5,
+      "type": "multiple_choice",
+      "question": "Nếu một acid amin thiết yếu hạn chế, điều gì có thể xảy ra?",
+      "source_id": "ch5",
+      "explanation": "Tổng hợp protein bị giới hạn bởi acid amin thiếu tương đối.",
+      "options": {
+        "A": "Cơ thể không cần acid amin còn lại",
+        "B": "Mọi acid amin tự biến thành chất khoáng",
+        "C": "Toàn bộ protein hấp thu thành glycogen nguyên vẹn",
+        "D": "Giảm khả năng sử dụng các acid amin khác để tổng hợp protein"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD235",
+      "number": 235,
+      "chapter": 5,
+      "type": "multiple_choice",
+      "question": "Phối hợp ngũ cốc với đậu có ý nghĩa gì về protein?",
+      "source_id": "ch5",
+      "explanation": "Nguồn đạm khác nhau có thành phần acid amin khác nhau.",
+      "options": {
+        "A": "Biến toàn bộ lipid thành protein",
+        "B": "Loại bỏ mọi chất xơ",
+        "C": "Có thể bổ sung lẫn nhau về thành phần acid amin",
+        "D": "Tạo thêm vitamin D từ tinh bột"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD236",
+      "number": 236,
+      "chapter": 5,
+      "type": "multiple_choice",
+      "question": "Vì sao không đánh giá chất lượng protein chỉ bằng số gram?",
+      "source_id": "ch5",
+      "explanation": "Số lượng không phản ánh toàn bộ giá trị sử dụng.",
+      "options": {
+        "A": "Khối lượng protein không đo được",
+        "B": "Cần xét thành phần acid amin và khả năng tiêu hóa",
+        "C": "Mọi protein có cùng cấu trúc",
+        "D": "Protein chỉ có trong thịt đỏ"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD237",
+      "number": 237,
+      "chapter": 5,
+      "type": "multiple_choice",
+      "question": "Acid béo không no có đặc điểm cấu trúc nào?",
+      "source_id": "ch5",
+      "explanation": "Mức độ không no phụ thuộc số liên kết đôi.",
+      "options": {
+        "A": "Có ít nhất một liên kết đôi carbon–carbon",
+        "B": "Luôn chứa glucose",
+        "C": "Không chứa carbon",
+        "D": "Chỉ có liên kết peptide"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD238",
+      "number": 238,
+      "chapter": 5,
+      "type": "multiple_choice",
+      "question": "Acid béo no được phân biệt bởi đặc điểm nào?",
+      "source_id": "ch5",
+      "explanation": "No và không no được phân loại theo liên kết trong mạch carbon.",
+      "options": {
+        "A": "Không có liên kết đôi carbon–carbon trong mạch acid béo",
+        "B": "Chỉ gồm glycerol",
+        "C": "Chứa chuỗi acid amin",
+        "D": "Có ít nhất ba liên kết đôi"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD239",
+      "number": 239,
+      "chapter": 5,
+      "type": "multiple_choice",
+      "question": "Phospholipid đặc biệt phù hợp với vai trò nào?",
+      "source_id": "ch5",
+      "explanation": "Tính chất phân cực và không phân cực giúp tạo cấu trúc màng.",
+      "options": {
+        "A": "Tạo cellulose",
+        "B": "Cấu tạo màng tế bào",
+        "C": "Thay thế hemoglobin",
+        "D": "Phân giải lactose như enzyme"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD240",
+      "number": 240,
+      "chapter": 5,
+      "type": "multiple_choice",
+      "question": "Mô mỡ dưới da góp phần duy trì thân nhiệt bằng cách nào?",
+      "source_id": "ch5",
+      "explanation": "Mỡ có vai trò cách nhiệt và dự trữ năng lượng.",
+      "options": {
+        "A": "Tạo trực tiếp vitamin C",
+        "B": "Ngăn hoàn toàn đổ mồ hôi",
+        "C": "Thay hệ thần kinh",
+        "D": "Hạn chế thất thoát nhiệt"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD241",
+      "number": 241,
+      "chapter": 5,
+      "type": "multiple_choice",
+      "question": "Giữ dầu nóng lâu giữa các mẻ chiên gây vấn đề nào?",
+      "source_id": "ch5",
+      "explanation": "Nhiệt kéo dài thúc đẩy các phản ứng làm dầu xuống cấp.",
+      "options": {
+        "A": "Bảo đảm vitamin luôn tăng",
+        "B": "Tăng biến đổi bất lợi của dầu",
+        "C": "Tự loại hết sản phẩm oxy hóa",
+        "D": "Biến acid béo no thành protein"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD242",
+      "number": 242,
+      "chapter": 5,
+      "type": "multiple_choice",
+      "question": "Dầu bị oxy hóa thường liên quan tác động của yếu tố nào?",
+      "source_id": "ch5",
+      "explanation": "Điều kiện bảo quản và gia nhiệt ảnh hưởng độ bền lipid.",
+      "options": {
+        "A": "Chỉ màu tường bếp",
+        "B": "Chỉ khối lượng đĩa",
+        "C": "Chỉ tên món",
+        "D": "Oxy, nhiệt và thời gian"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD243",
+      "number": 243,
+      "chapter": 5,
+      "type": "multiple_choice",
+      "question": "Cellulose khác tinh bột ở khía cạnh tiêu hóa của người thế nào?",
+      "source_id": "ch5",
+      "explanation": "Cấu trúc liên kết khác nhau khiến enzyme tiêu hóa có tác động khác nhau.",
+      "options": {
+        "A": "Cellulose là protein",
+        "B": "Tinh bột là khoáng chất",
+        "C": "Người không có enzyme tiêu hóa cellulose nội sinh như đối với tinh bột",
+        "D": "Cả hai đều được amylase phân giải hoàn toàn"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD244",
+      "number": 244,
+      "chapter": 5,
+      "type": "multiple_choice",
+      "question": "Nhóm nào chỉ gồm đường đôi?",
+      "source_id": "ch5",
+      "explanation": "Đường đôi gồm hai đơn vị đường đơn.",
+      "options": {
+        "A": "Lactose, maltose, saccharose",
+        "B": "Tinh bột, cellulose, glycogen",
+        "C": "Glucose, fructose, galactose",
+        "D": "Glycerol, retinol, thiamin"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD245",
+      "number": 245,
+      "chapter": 5,
+      "type": "multiple_choice",
+      "question": "Lý do hợp lý để dùng thực phẩm chứa chất xơ là gì?",
+      "source_id": "ch5",
+      "explanation": "Chất xơ có vai trò với hoạt động đường ruột, cần phối hợp khẩu phần.",
+      "options": {
+        "A": "Bảo đảm cung cấp đủ B12",
+        "B": "Hỗ trợ chức năng đường ruột và tăng đa dạng khẩu phần",
+        "C": "Thay thế hoàn toàn protein",
+        "D": "Loại bỏ nhu cầu uống nước"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD246",
+      "number": 246,
+      "chapter": 5,
+      "type": "multiple_choice",
+      "question": "Glucid thừa so với nhu cầu năng lượng lâu dài có thể được chuyển thành gì để dự trữ?",
+      "source_id": "ch5",
+      "explanation": "Năng lượng dư có thể tích lũy dưới dạng mỡ.",
+      "options": {
+        "A": "Canxi",
+        "B": "Lipid",
+        "C": "Vitamin C bắt buộc",
+        "D": "Iốt"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD247",
+      "number": 247,
+      "chapter": 5,
+      "type": "multiple_choice",
+      "question": "Sự khác nhau về các acid béo kết hợp với glycerol ảnh hưởng gì?",
+      "source_id": "ch5",
+      "explanation": "Thành phần acid béo ảnh hưởng tính chất vật lý và dinh dưỡng của lipid.",
+      "options": {
+        "A": "Tính chất của chất béo",
+        "B": "Tên các đoạn ruột",
+        "C": "Số lượng răng",
+        "D": "Số nguyên tử sắt trong hemoglobin"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD248",
+      "number": 248,
+      "chapter": 5,
+      "type": "multiple_choice",
+      "question": "Bữa ăn cung cấp đủ glucid và lipid giúp protein được ưu tiên dùng thế nào?",
+      "source_id": "ch5",
+      "explanation": "Đủ năng lượng giúp hạn chế sử dụng protein làm nguồn năng lượng.",
+      "options": {
+        "A": "Ngừng tham gia enzyme",
+        "B": "Biến trực tiếp thành natri",
+        "C": "Xây dựng và sửa chữa mô",
+        "D": "Đào thải toàn bộ qua phân"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD249",
+      "number": 249,
+      "chapter": 5,
+      "type": "fill_blank",
+      "question": "Nhóm chức chứa nitơ đặc trưng trong acid amin là nhóm ___.",
+      "source_id": "ch5",
+      "explanation": "Acid amin có nhóm amin và nhóm carboxyl.",
+      "options": null,
+      "answer": "amin",
+      "accepted_answers": [
+        "amin",
+        "amino"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD250",
+      "number": 250,
+      "chapter": 5,
+      "type": "fill_blank",
+      "question": "Nhóm acid của acid amin có tên là nhóm ___.",
+      "source_id": "ch5",
+      "explanation": "Nhóm –COOH góp phần tạo tính acid.",
+      "options": null,
+      "answer": "carboxyl",
+      "accepted_answers": [
+        "carboxyl",
+        "cacboxyl"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD251",
+      "number": 251,
+      "chapter": 5,
+      "type": "fill_blank",
+      "question": "Protein giúp vận chuyển oxy trong hồng cầu có tên ___.",
+      "source_id": "ch5",
+      "explanation": "Hemoglobin là ví dụ về chức năng vận chuyển của protein.",
+      "options": null,
+      "answer": "hemoglobin",
+      "accepted_answers": [
+        "hemoglobin",
+        "hemoglobin huyết sắc tố"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD252",
+      "number": 252,
+      "chapter": 5,
+      "type": "fill_blank",
+      "question": "Protein trong huyết tương góp phần duy trì áp suất keo, có tên ___.",
+      "source_id": "ch5",
+      "explanation": "Albumin là protein huyết tương quan trọng.",
+      "options": null,
+      "answer": "albumin",
+      "accepted_answers": [
+        "albumin"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD253",
+      "number": 253,
+      "chapter": 5,
+      "type": "fill_blank",
+      "question": "Acid amin thiết yếu thiếu tương đối so với nhu cầu được gọi là acid amin ___.",
+      "source_id": "ch5",
+      "explanation": "Nó giới hạn hiệu quả tổng hợp protein từ nguồn đạm đó.",
+      "options": null,
+      "answer": "giới hạn",
+      "accepted_answers": [
+        "giới hạn"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD254",
+      "number": 254,
+      "chapter": 5,
+      "type": "fill_blank",
+      "question": "Dạng dự trữ năng lượng lipid chủ yếu trong mô mỡ là ___.",
+      "source_id": "ch5",
+      "explanation": "Đây là dạng lipid trung tính có ba gốc acid béo.",
+      "options": null,
+      "answer": "triglyceride",
+      "accepted_answers": [
+        "triglyceride",
+        "triglycerid",
+        "triacylglycerol"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD255",
+      "number": 255,
+      "chapter": 5,
+      "type": "fill_blank",
+      "question": "Acid béo có đúng một liên kết đôi được gọi là acid béo không no ___ nối đôi.",
+      "source_id": "ch5",
+      "explanation": "Phân biệt không no một nối đôi với nhiều nối đôi.",
+      "options": null,
+      "answer": "một",
+      "accepted_answers": [
+        "một",
+        "đơn",
+        "1"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD256",
+      "number": 256,
+      "chapter": 5,
+      "type": "fill_blank",
+      "question": "Acid béo có từ hai liên kết đôi trở lên được gọi là không no ___ nối đôi.",
+      "source_id": "ch5",
+      "explanation": "Đây là nhóm acid béo không no đa nối đôi.",
+      "options": null,
+      "answer": "nhiều",
+      "accepted_answers": [
+        "nhiều",
+        "đa"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD257",
+      "number": 257,
+      "chapter": 5,
+      "type": "fill_blank",
+      "question": "Đường thường gặp tự nhiên trong sữa có tên ___.",
+      "source_id": "ch5",
+      "explanation": "Lactose là một đường đôi.",
+      "options": null,
+      "answer": "lactose",
+      "accepted_answers": [
+        "lactose",
+        "lactozo"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD258",
+      "number": 258,
+      "chapter": 5,
+      "type": "fill_blank",
+      "question": "Đường ăn thông dụng còn gọi là ___.",
+      "source_id": "ch5",
+      "explanation": "Đường này được cấu tạo từ glucose và fructose.",
+      "options": null,
+      "answer": "saccharose",
+      "accepted_answers": [
+        "saccharose",
+        "sucrose",
+        "saccarozơ"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD259",
+      "number": 259,
+      "chapter": 5,
+      "type": "fill_blank",
+      "question": "Loại đường đơn còn gọi là đường trái cây là ___.",
+      "source_id": "ch5",
+      "explanation": "Fructose hiện diện trong nhiều loại quả.",
+      "options": null,
+      "answer": "fructose",
+      "accepted_answers": [
+        "fructose",
+        "fructozo",
+        "fructozơ"
+      ],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD260",
+      "number": 260,
+      "chapter": 5,
+      "type": "fill_blank",
+      "question": "Nếu mẫu có 2,4 g nitơ và dùng hệ số 6,25, lượng protein thô ước tính là ___ g.",
+      "source_id": "ch5",
+      "explanation": "2,4×6,25 = 15.",
+      "options": null,
+      "answer": "15",
+      "accepted_answers": [
+        "15"
+      ],
+      "numeric_answer": 15.0
+    },
+    {
+      "id": "DD261",
+      "number": 261,
+      "chapter": 6,
+      "type": "multiple_choice",
+      "question": "Đề cho mục tiêu P–L–G theo năng lượng là 15%–25%–60%. Với 2.400 kcal, lượng P–L–G tương ứng gần nhất là gì?",
+      "source_id": "ch6",
+      "explanation": "Lần lượt tính 2.400×tỷ lệ rồi chia 4, 9, 4.",
+      "options": {
+        "A": "60 g – 25 g – 15 g",
+        "B": "90 g – 150 g – 360 g",
+        "C": "360 g – 600 g – 1.440 g",
+        "D": "90 g – 66,67 g – 360 g"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD262",
+      "number": 262,
+      "chapter": 6,
+      "type": "multiple_choice",
+      "question": "Một suất có 20 g P, 10 g L, 60 g G. Tỷ lệ năng lượng P–L–G gần nhất là gì?",
+      "source_id": "ch6",
+      "explanation": "Tổng 410 kcal, các phần năng lượng là 80, 90 và 240 kcal.",
+      "options": {
+        "A": "25%–25%–50%",
+        "B": "19,51%–21,95%–58,54%",
+        "C": "22,22%–11,11%–66,67%",
+        "D": "20%–10%–60%"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD263",
+      "number": 263,
+      "chapter": 6,
+      "type": "multiple_choice",
+      "question": "Đề yêu cầu L không quá 30% năng lượng. Khẩu phần 2.000 kcal có 80 g L được đánh giá thế nào?",
+      "source_id": "ch6",
+      "explanation": "80×9/2.000 = 36%.",
+      "options": {
+        "A": "Vượt vì L cung cấp 36% năng lượng",
+        "B": "Đạt vì L chỉ chiếm 4%",
+        "C": "Không thể tính dù đã đủ dữ kiện",
+        "D": "Đạt vì 80 g nhỏ hơn 100 g"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD264",
+      "number": 264,
+      "chapter": 6,
+      "type": "multiple_choice",
+      "question": "Khẩu phần 2.100 kcal có 70 g P. Nếu mục tiêu P là 12–15% năng lượng thì kết luận nào đúng?",
+      "source_id": "ch6",
+      "explanation": "70×4/2.100×100 = 13,33%.",
+      "options": {
+        "A": "Thấp với 3,33%",
+        "B": "Đạt với 13,33%",
+        "C": "Không thể đánh giá",
+        "D": "Cao với 30%"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD265",
+      "number": 265,
+      "chapter": 6,
+      "type": "multiple_choice",
+      "question": "Một người ăn sáng 400, trưa 900, phụ 200 và tối 500 kcal. Nếu mục tiêu sáng 25–30%, bữa sáng thế nào?",
+      "source_id": "ch6",
+      "explanation": "Tổng 2.000 kcal, bữa sáng 400/2.000 = 20%.",
+      "options": {
+        "A": "Cao vì 40%",
+        "B": "Đạt vì 25%",
+        "C": "Thấp vì chỉ 20%",
+        "D": "Đạt vì số món nhiều"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD266",
+      "number": 266,
+      "chapter": 6,
+      "type": "multiple_choice",
+      "question": "Giữ tổng 2.000 kcal, muốn bữa sáng tăng từ 400 lên 500 kcal bằng chuyển năng lượng từ tối thì cần chuyển bao nhiêu?",
+      "source_id": "ch6",
+      "explanation": "Chuyển phần chênh lệch 500−400 mà không tăng tổng ngày.",
+      "options": {
+        "A": "900 kcal",
+        "B": "500 kcal",
+        "C": "100 kcal",
+        "D": "400 kcal"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD267",
+      "number": 267,
+      "chapter": 6,
+      "type": "multiple_choice",
+      "question": "Gạo sống có 350 kcal/100 g. Để lấy 525 kcal từ gạo cần bao nhiêu g gạo sống?",
+      "source_id": "ch6",
+      "explanation": "525/350×100 = 150 g.",
+      "options": {
+        "A": "150 g",
+        "B": "200 g",
+        "C": "75 g",
+        "D": "100 g"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD268",
+      "number": 268,
+      "chapter": 6,
+      "type": "multiple_choice",
+      "question": "Vì sao không được dùng số liệu 100 g gạo sống cho 100 g cơm chín?",
+      "source_id": "ch6",
+      "explanation": "Cần khớp trạng thái thực phẩm của bảng với lượng cân.",
+      "options": {
+        "A": "Gạo sống không có kcal",
+        "B": "Nấu làm mất mọi glucid",
+        "C": "Cơm chín chỉ còn protein",
+        "D": "Hàm lượng nước và khối lượng sau nấu khác nhau"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD269",
+      "number": 269,
+      "chapter": 6,
+      "type": "multiple_choice",
+      "question": "Mua 500 g rau, phần ăn được là 80%. Khối lượng dùng tính dinh dưỡng là bao nhiêu?",
+      "source_id": "ch6",
+      "explanation": "500×0,8 = 400 g phần ăn được.",
+      "options": {
+        "A": "400 g",
+        "B": "500 g",
+        "C": "100 g",
+        "D": "625 g"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD270",
+      "number": 270,
+      "chapter": 6,
+      "type": "multiple_choice",
+      "question": "Muốn có 600 g cá ăn được với tỷ lệ ăn được 75%, cần mua bao nhiêu?",
+      "source_id": "ch6",
+      "explanation": "600/0,75 = 800 g.",
+      "options": {
+        "A": "675 g",
+        "B": "800 g",
+        "C": "600 g",
+        "D": "450 g"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD271",
+      "number": 271,
+      "chapter": 6,
+      "type": "multiple_choice",
+      "question": "Một công thức 10 suất dùng 200 g dầu và toàn bộ dầu được ăn. Dầu mỗi suất là bao nhiêu?",
+      "source_id": "ch6",
+      "explanation": "200/10 = 20 g, tương đương 180 kcal từ dầu.",
+      "options": {
+        "A": "200 g",
+        "B": "20 g",
+        "C": "2 g",
+        "D": "10 g"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD272",
+      "number": 272,
+      "chapter": 6,
+      "type": "multiple_choice",
+      "question": "Khi chiên, vì sao không lấy toàn bộ lượng dầu đổ vào chảo làm dầu đã ăn?",
+      "source_id": "ch6",
+      "explanation": "Cần ước tính lượng dầu thực sự đi vào phần ăn.",
+      "options": {
+        "A": "Mọi món hấp thu dầu bằng nhau",
+        "B": "Dầu biến hết thành hơi nước",
+        "C": "Một phần dầu còn trong chảo hoặc bị loại bỏ",
+        "D": "Dầu không sinh năng lượng sau gia nhiệt"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD273",
+      "number": 273,
+      "chapter": 6,
+      "type": "multiple_choice",
+      "question": "Nhà hàng thay thịt bằng nấm theo cùng gram. Điều gì cần kiểm tra?",
+      "source_id": "ch6",
+      "explanation": "Thay nguyên liệu cùng khối lượng không bảo đảm tương đương chất dinh dưỡng.",
+      "options": {
+        "A": "Chỉ xem hai món có cùng đĩa",
+        "B": "Có thể mặc định dinh dưỡng bằng nhau",
+        "C": "Chỉ xem hai món có cùng màu",
+        "D": "Protein và năng lượng có còn đạt mục tiêu không"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD274",
+      "number": 274,
+      "chapter": 6,
+      "type": "multiple_choice",
+      "question": "Một suất nhiều món chiên có L cao. Phương án nào trực tiếp giảm dầu bổ sung?",
+      "source_id": "ch6",
+      "explanation": "Phương pháp nấu ảnh hưởng lượng chất béo thêm vào.",
+      "options": {
+        "A": "Thêm một món chiên khác",
+        "B": "Đổi một món chiên sang hấp và tính lại công thức",
+        "C": "Tăng dầu trộn rau",
+        "D": "Tăng sốt mayonnaise"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD275",
+      "number": 275,
+      "chapter": 6,
+      "type": "multiple_choice",
+      "question": "Suất ăn đủ kcal nhưng hầu như không có rau quả. Bổ sung nào sát hạn chế nhất?",
+      "source_id": "ch6",
+      "explanation": "Rau quả góp phần tăng chất xơ, vitamin và khoáng chất.",
+      "options": {
+        "A": "Thêm rau quả và điều chỉnh lại tổng khẩu phần",
+        "B": "Chỉ thêm mỡ",
+        "C": "Chỉ thêm đường",
+        "D": "Chỉ tăng cơm trắng"
+      },
+      "answer": "A",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD276",
+      "number": 276,
+      "chapter": 6,
+      "type": "multiple_choice",
+      "question": "Thực đơn dùng nước ngọt thay hoàn toàn trái cây có tương đương dinh dưỡng không?",
+      "source_id": "ch6",
+      "explanation": "Tương đương kcal không đồng nghĩa tương đương thành phần.",
+      "options": {
+        "A": "Có nếu cùng nhiệt độ phục vụ",
+        "B": "Có nếu cùng thể tích",
+        "C": "Có vì cùng vị ngọt",
+        "D": "Không, cần so sánh chất xơ và vi chất ngoài năng lượng"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD277",
+      "number": 277,
+      "chapter": 6,
+      "type": "multiple_choice",
+      "question": "Với khách ăn thuần chay, bước nào hợp lý khi thay món đạm?",
+      "source_id": "ch6",
+      "explanation": "Cần xây dựng lại thành phần khẩu phần khi loại nguồn đạm cũ.",
+      "options": {
+        "A": "Thay thịt bằng nước lọc",
+        "B": "Chỉ bỏ thịt mà giữ mọi lượng khác",
+        "C": "Tăng đường đến khi đủ khối lượng",
+        "D": "Tính lượng đạm từ đậu, đỗ và phối hợp các nguồn phù hợp"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD278",
+      "number": 278,
+      "chapter": 6,
+      "type": "multiple_choice",
+      "question": "Nhà hàng muốn so sánh hai suất có phần ăn khác nhau về mật độ năng lượng. Chỉ số phù hợp là gì?",
+      "source_id": "ch6",
+      "explanation": "Mật độ năng lượng biểu thị năng lượng trên đơn vị khối lượng.",
+      "options": {
+        "A": "Số lượng món",
+        "B": "Tổng giá tiền",
+        "C": "Kcal trên 100 g phần ăn",
+        "D": "Thời gian bày bàn"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD279",
+      "number": 279,
+      "chapter": 6,
+      "type": "multiple_choice",
+      "question": "Một món 300 kcal nặng 200 g có mật độ năng lượng bao nhiêu?",
+      "source_id": "ch6",
+      "explanation": "300/200×100 = 150.",
+      "options": {
+        "A": "600 kcal/100 g",
+        "B": "150 kcal/100 g",
+        "C": "200 kcal/100 g",
+        "D": "100 kcal/100 g"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD280",
+      "number": 280,
+      "chapter": 6,
+      "type": "multiple_choice",
+      "question": "Trong bảng thực đơn, gia vị đường và dầu nên xử lý thế nào?",
+      "source_id": "ch6",
+      "explanation": "Các gia vị này đóng góp năng lượng đáng kể.",
+      "options": {
+        "A": "Bỏ qua vì là gia vị",
+        "B": "Chỉ tính nếu khách yêu cầu",
+        "C": "Ghi cùng một lượng cho mọi món",
+        "D": "Tính theo lượng thực tế dùng và ăn được"
+      },
+      "answer": "D",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD281",
+      "number": 281,
+      "chapter": 6,
+      "type": "multiple_choice",
+      "question": "Hai thực đơn đạt tỷ lệ P–L–G nhưng một thực đơn vượt ngân sách. Điều chỉnh hợp lý là gì?",
+      "source_id": "ch6",
+      "explanation": "Khẩu phần hợp lý còn phải khả thi về kinh tế.",
+      "options": {
+        "A": "Bỏ tất cả đạm",
+        "B": "Thay nguồn nguyên liệu phù hợp rồi tính lại định lượng và chi phí",
+        "C": "Bỏ toàn bộ nhóm rau",
+        "D": "Giữ nguyên vì tỷ lệ P–L–G là tiêu chí duy nhất"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD282",
+      "number": 282,
+      "chapter": 6,
+      "type": "multiple_choice",
+      "question": "Vì sao không đánh giá tình trạng dinh dưỡng chỉ từ một lần tính BMI?",
+      "source_id": "ch6",
+      "explanation": "BMI là một chỉ số, cần đặt trong bối cảnh và kết hợp thông tin khác.",
+      "options": {
+        "A": "BMI đo trực tiếp tất cả vitamin",
+        "B": "BMI không mô tả đầy đủ thành phần cơ thể và vi chất",
+        "C": "BMI xác định chính xác mọi bệnh",
+        "D": "BMI là lượng kcal ngày"
+      },
+      "answer": "B",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD283",
+      "number": 283,
+      "chapter": 6,
+      "type": "multiple_choice",
+      "question": "Một công thức tính tỷ lệ P, L, G bằng gram chia tổng gram đang đo điều gì?",
+      "source_id": "ch6",
+      "explanation": "Để tính năng lượng phải nhân từng chất với hệ số sinh nhiệt.",
+      "options": {
+        "A": "Tỷ lệ năng lượng chính xác",
+        "B": "Nhu cầu vi chất",
+        "C": "Tỷ lệ khối lượng, chưa phải tỷ lệ năng lượng",
+        "D": "Cân bằng nước"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD284",
+      "number": 284,
+      "chapter": 6,
+      "type": "multiple_choice",
+      "question": "Khi tổng phần trăm P–L–G tính được là 130% dù chỉ xét ba chất, cần làm gì?",
+      "source_id": "ch6",
+      "explanation": "Ba phần năng lượng cùng mẫu số phải cộng gần 100%, sai số làm tròn nhỏ.",
+      "options": {
+        "A": "Giảm mọi tỷ lệ ngẫu nhiên",
+        "B": "Chấp nhận vì có ba chất",
+        "C": "Kiểm tra mẫu số, đơn vị và cách tính",
+        "D": "Bỏ lipid khỏi phép tính"
+      },
+      "answer": "C",
+      "accepted_answers": [],
+      "numeric_answer": null
+    },
+    {
+      "id": "DD285",
+      "number": 285,
+      "chapter": 6,
+      "type": "fill_blank",
+      "question": "Người 54 kg cao 1,50 m có BMI bằng ___ kg/m².",
+      "source_id": "ch6",
+      "explanation": "54/(1,5×1,5) = 24, câu hỏi chỉ yêu cầu tính chỉ số.",
+      "options": null,
+      "answer": "24",
+      "accepted_answers": [
+        "24"
+      ],
+      "numeric_answer": 24.0
+    },
+    {
+      "id": "DD286",
+      "number": 286,
+      "chapter": 6,
+      "type": "fill_blank",
+      "question": "Người cao 1,60 m với BMI mục tiêu bài tập là 22 thì cân nặng tương ứng ___ kg.",
+      "source_id": "ch6",
+      "explanation": "22×1,6² = 56,32.",
+      "options": null,
+      "answer": "56,32",
+      "accepted_answers": [
+        "56,32"
+      ],
+      "numeric_answer": 56.32
+    },
+    {
+      "id": "DD287",
+      "number": 287,
+      "chapter": 6,
+      "type": "fill_blank",
+      "question": "Món ăn 250 g cung cấp 400 kcal có mật độ ___ kcal/100 g.",
+      "source_id": "ch6",
+      "explanation": "400/250×100 = 160.",
+      "options": null,
+      "answer": "160",
+      "accepted_answers": [
+        "160"
+      ],
+      "numeric_answer": 160.0
+    },
+    {
+      "id": "DD288",
+      "number": 288,
+      "chapter": 6,
+      "type": "fill_blank",
+      "question": "Thực phẩm có 12 g protein/100 g. Phần ăn 75 g cung cấp ___ g protein.",
+      "source_id": "ch6",
+      "explanation": "12×75/100 = 9.",
+      "options": null,
+      "answer": "9",
+      "accepted_answers": [
+        "9"
+      ],
+      "numeric_answer": 9.0
+    },
+    {
+      "id": "DD289",
+      "number": 289,
+      "chapter": 6,
+      "type": "fill_blank",
+      "question": "Một phần 180 g có 3 g lipid/100 g thì cung cấp ___ g lipid.",
+      "source_id": "ch6",
+      "explanation": "3×180/100 = 5,4.",
+      "options": null,
+      "answer": "5,4",
+      "accepted_answers": [
+        "5,4"
+      ],
+      "numeric_answer": 5.4
+    },
+    {
+      "id": "DD290",
+      "number": 290,
+      "chapter": 6,
+      "type": "fill_blank",
+      "question": "Thực phẩm có 22 g glucid/100 g. Phần 250 g cung cấp ___ g glucid.",
+      "source_id": "ch6",
+      "explanation": "22×250/100 = 55.",
+      "options": null,
+      "answer": "55",
+      "accepted_answers": [
+        "55"
+      ],
+      "numeric_answer": 55.0
+    },
+    {
+      "id": "DD291",
+      "number": 291,
+      "chapter": 6,
+      "type": "fill_blank",
+      "question": "Món canh 8 suất chứa tổng 24 g protein, chia đều mỗi suất có ___ g.",
+      "source_id": "ch6",
+      "explanation": "24/8 = 3.",
+      "options": null,
+      "answer": "3",
+      "accepted_answers": [
+        "3"
+      ],
+      "numeric_answer": 3.0
+    },
+    {
+      "id": "DD292",
+      "number": 292,
+      "chapter": 6,
+      "type": "fill_blank",
+      "question": "Công thức 12 suất dùng 900 g nguyên liệu ăn được, làm 20 suất cùng định lượng cần ___ g.",
+      "source_id": "ch6",
+      "explanation": "900/12×20 = 1.500.",
+      "options": null,
+      "answer": "1500",
+      "accepted_answers": [
+        "1500"
+      ],
+      "numeric_answer": 1500.0
+    },
+    {
+      "id": "DD293",
+      "number": 293,
+      "chapter": 6,
+      "type": "fill_blank",
+      "question": "Một suất cần 120 g rau ăn được, tỷ lệ ăn được 75%, lượng mua là ___ g.",
+      "source_id": "ch6",
+      "explanation": "120/0,75 = 160.",
+      "options": null,
+      "answer": "160",
+      "accepted_answers": [
+        "160"
+      ],
+      "numeric_answer": 160.0
+    },
+    {
+      "id": "DD294",
+      "number": 294,
+      "chapter": 6,
+      "type": "fill_blank",
+      "question": "Một ngày 2.200 kcal có bữa trưa 770 kcal, tỷ lệ bữa trưa là ___%.",
+      "source_id": "ch6",
+      "explanation": "770/2.200×100 = 35.",
+      "options": null,
+      "answer": "35",
+      "accepted_answers": [
+        "35"
+      ],
+      "numeric_answer": 35.0
+    },
+    {
+      "id": "DD295",
+      "number": 295,
+      "chapter": 6,
+      "type": "fill_blank",
+      "question": "Khẩu phần có 300 kcal từ P, 450 kcal từ L và 1.250 kcal từ G. Tỷ lệ năng lượng G là ___%.",
+      "source_id": "ch6",
+      "explanation": "1.250/(300+450+1.250)×100 = 62,5.",
+      "options": null,
+      "answer": "62,5",
+      "accepted_answers": [
+        "62,5"
+      ],
+      "numeric_answer": 62.5
+    },
+    {
+      "id": "DD296",
+      "number": 296,
+      "chapter": 6,
+      "type": "fill_blank",
+      "question": "Giảm 8 g dầu thực sự ăn vào làm giảm ___ kcal của món.",
+      "source_id": "ch6",
+      "explanation": "8×9 = 72.",
+      "options": null,
+      "answer": "72",
+      "accepted_answers": [
+        "72"
+      ],
+      "numeric_answer": 72.0
+    },
+    {
+      "id": "DD297",
+      "number": 297,
+      "chapter": 6,
+      "type": "fill_blank",
+      "question": "Để thay đúng 180 kcal từ chất béo bằng lượng glucid tương đương năng lượng, cần ___ g glucid.",
+      "source_id": "ch6",
+      "explanation": "180/4 = 45, đây chỉ là quy đổi năng lượng.",
+      "options": null,
+      "answer": "45",
+      "accepted_answers": [
+        "45"
+      ],
+      "numeric_answer": 45.0
+    },
+    {
+      "id": "DD298",
+      "number": 298,
+      "chapter": 6,
+      "type": "fill_blank",
+      "question": "Ngân sách nguyên liệu 1.200.000 đồng cho 40 suất tương ứng ___ đồng/suất.",
+      "source_id": "ch6",
+      "explanation": "1.200.000/40 = 30.000.",
+      "options": null,
+      "answer": "30000",
+      "accepted_answers": [
+        "30000"
+      ],
+      "numeric_answer": 30000.0
+    },
+    {
+      "id": "DD299",
+      "number": 299,
+      "chapter": 6,
+      "type": "fill_blank",
+      "question": "Khẩu phần 2.000 kcal, P = 75 g và L = 60 g. Nếu năng lượng còn lại từ G, cần ___ g G.",
+      "source_id": "ch6",
+      "explanation": "(2.000−75×4−60×9)/4 = 290.",
+      "options": null,
+      "answer": "290",
+      "accepted_answers": [
+        "290"
+      ],
+      "numeric_answer": 290.0
+    },
+    {
+      "id": "DD300",
+      "number": 300,
+      "chapter": 6,
+      "type": "fill_blank",
+      "question": "Một món có 18 g P, 12 g L và 45 g G thì tổng năng lượng là ___ kcal.",
+      "source_id": "ch6",
+      "explanation": "18×4 + 12×9 + 45×4 = 360.",
+      "options": null,
+      "answer": "360",
+      "accepted_answers": [
+        "360"
+      ],
+      "numeric_answer": 360.0
+    }
+  ]
+}

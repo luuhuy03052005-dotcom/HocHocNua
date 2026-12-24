@@ -6,6 +6,7 @@
   let examQs = [];
   let currentIdx = 0;
   let answers = new Map();
+  let checkedFillAnswers = new Set();
   let flagged = new Set();
   let timerId = null;
   let startedAt = 0;
@@ -38,6 +39,7 @@
 
   function isQuestionGradedInActiveExam(q, sel) {
     if (!isInstantAnswerEnabled() || !q || !(sel instanceof Set) || sel.size === 0) return false;
+    if (q.fillBlank) return checkedFillAnswers.has(q.id);
     return q.isMulti ? sel.size >= Math.max(1, (q.correctKeys || []).length) : true;
   }
 
@@ -143,7 +145,9 @@
     const selectedCount = Math.max(0, rangeEnd - rangeStart + 1);
     const eligibleCount = getEligibleQuestions(rangeStart, rangeEnd).length;
     const limit = getRequestedQuestionCount();
-    setText('exam-range-summary', 'Câu ' + rangeStart + ' – ' + rangeEnd);
+    const first = allQuestions[rangeStart - 1]?.sourceNumber ?? rangeStart;
+    const last = allQuestions[rangeEnd - 1]?.sourceNumber ?? rangeEnd;
+    setText('exam-range-summary', 'Câu ' + first + ' – ' + last);
     if (limit > 0 && eligibleCount > 0) {
       const actual = Math.min(limit, eligibleCount);
       setText('exam-range-count', 'Thi random ' + actual + ' / ' + eligibleCount + ' câu');
@@ -186,8 +190,8 @@
     const endFrag = document.createDocumentFragment();
     allQuestions.forEach((q, index) => {
       const number = index + 1;
-      startFrag.appendChild(el('option', '', 'Câu ' + number));
-      endFrag.appendChild(el('option', '', 'Câu ' + number));
+      startFrag.appendChild(el('option', '', 'Câu ' + (q.sourceNumber ?? number)));
+      endFrag.appendChild(el('option', '', 'Câu ' + (q.sourceNumber ?? number)));
       startFrag.lastChild.value = String(number);
       endFrag.lastChild.value = String(number);
     });
@@ -219,6 +223,7 @@
     examQs = isRandomEnabled() ? SWTApp.utils.shuffle(orderedPool) : orderedPool.slice();
     currentIdx = 0;
     answers = new Map();
+    checkedFillAnswers = new Set();
     flagged = new Set();
     lastExamQId = null;
     SWTApp.conceptHelper?.resetConceptBox(SWTApp.utils.byId('exam-concept-btn'), SWTApp.utils.byId('exam-concept-box'));
@@ -268,6 +273,19 @@
     renderExamActive();
   }
 
+  function updateExamProgress() {
+    SWTApp.utils.setText('exam-progress-text', 'Đã trả lời ' + answers.size + ' / ' + examQs.length);
+  }
+
+  function updatePaletteAnswer(button, question) {
+    const selected = answers.get(question.id);
+    const graded = isQuestionGradedInActiveExam(question, selected);
+    const correct = graded && SWTApp.utils.isCorrectAnswer(question, selected);
+    button.classList.toggle('is-answered', Boolean(selected?.size) && !graded);
+    button.classList.toggle('is-correct', graded && correct);
+    button.classList.toggle('is-wrong', graded && !correct);
+  }
+
   function renderExamActive() {
     const { byId, el, setText, setRichText, renderImages, createOptionBtn } = SWTApp.utils;
     const q = examQs[currentIdx];
@@ -275,9 +293,7 @@
     const palEl = byId('exam-palette');
     if (!q || !optsEl || !palEl) return;
 
-    let answered = 0;
-    answers.forEach((s) => { if (s.size > 0) answered += 1; });
-    setText('exam-progress-text', 'Đã chọn ' + answered + ' / ' + examQs.length);
+    updateExamProgress();
     const hint = q.isMulti ? ' [Chọn ' + q.correctKeys.length + ' đáp án]' : '';
     setRichText('exam-stem', 'Câu ' + (currentIdx + 1) + '/' + examQs.length + hint + ': ' + q.question);
     renderImages(byId('exam-images'), q.images);
@@ -297,25 +313,49 @@
       });
     }
     optsEl.replaceChildren();
-    (q.options || []).forEach((opt) =>
-      optsEl.appendChild(
-        createOptionBtn(
-          opt,
-          { selected: sel.has(opt.key), graded, isCorrectKey: correctSet.has(opt.key) },
-          () => selectExamOption(opt.key)
+    if (q.fillBlank) {
+      const saveAnswer = (value) => {
+        if (value.trim()) answers.set(q.id, new Set([value]));
+        else answers.delete(q.id);
+        checkedFillAnswers.delete(q.id);
+      };
+      optsEl.appendChild(SWTApp.utils.createFillAnswerForm(q, {
+        value: sel.values().next().value,
+        onInput: (value) => {
+          saveAnswer(value);
+          const feedback = byId('exam-feedback');
+          if (feedback) feedback.hidden = true;
+          updateExamProgress();
+          const currentButton = palEl.children[currentIdx];
+          if (currentButton) updatePaletteAnswer(currentButton, q);
+        },
+        onSubmit: isInstantAnswerEnabled() ? (value) => {
+          saveAnswer(value);
+          checkedFillAnswers.add(q.id);
+          renderExamActive();
+        } : undefined
+      }));
+    } else {
+      (q.options || []).forEach((opt) =>
+        optsEl.appendChild(
+          createOptionBtn(
+            opt,
+            { selected: sel.has(opt.key), graded, isCorrectKey: correctSet.has(opt.key) },
+            () => selectExamOption(opt.key)
+          )
         )
-      )
-    );
+      );
+    }
 
     const fbEl = byId('exam-feedback');
     if (fbEl) {
       fbEl.replaceChildren();
       fbEl.hidden = !graded;
-      const isRight = graded && SWTApp.utils.sameKeySet(sel, q.correctKeys);
+      const isRight = graded && SWTApp.utils.isCorrectAnswer(q, sel);
       fbEl.classList.toggle('is-correct', isRight);
       fbEl.classList.toggle('is-wrong', graded && !isRight);
       if (graded) {
-        const ans = (q.correctKeys || []).join(', ');
+        const ans = q.fillBlank?.answer ?? q.correctKeys.join(', ');
         const msg = isRight ? 'Chính xác (' + ans + ')' : 'Chưa đúng — Đáp án đúng: ' + ans;
         fbEl.appendChild(el('strong', 'feedback-title', msg));
         if (q.explanation) fbEl.appendChild(el('p', 'feedback-explanation', q.explanation));
@@ -333,14 +373,8 @@
       const b = el('button', 'palette-btn', String(idx + 1));
       b.type = 'button';
       b.dataset.index = String(idx);
-      const itemAns = answers.get(item.id);
-      const hasAns = Boolean(itemAns && itemAns.size > 0);
-      const itemGraded = isQuestionGradedInActiveExam(item, itemAns);
-      const itemRight = itemGraded && SWTApp.utils.sameKeySet(itemAns, item.correctKeys);
       b.classList.toggle('is-current', idx === currentIdx);
-      b.classList.toggle('is-answered', hasAns && !itemGraded);
-      b.classList.toggle('is-correct', itemGraded && itemRight);
-      b.classList.toggle('is-wrong', itemGraded && !itemRight);
+      updatePaletteAnswer(b, item);
       b.classList.toggle('is-flagged', flagged.has(item.id));
       b.addEventListener('click', () => { currentIdx = idx; renderExamActive(); });
       palEl.appendChild(b);
@@ -350,7 +384,7 @@
   function submitExam() {
     stopTimer();
     if (examQs.length === 0) return;
-    const { byId, el, setHidden, sameKeySet, formatClock, createOptionBtn } = SWTApp.utils;
+    const { byId, el, setHidden, isCorrectAnswer, formatClock, createOptionBtn } = SWTApp.utils;
     const elapsed = Math.max(1, Math.round((Date.now() - startedAt) / 1000));
     let correctCount = 0;
     lastWrongIds = [];
@@ -361,7 +395,7 @@
     examQs.forEach((q, idx) => {
       const sel = answers.get(q.id) || new Set();
       const hasAnswered = sel.size > 0;
-      const ok = hasAnswered && sameKeySet(sel, q.correctKeys);
+      const ok = hasAnswered && isCorrectAnswer(q, sel);
       if (hasAnswered) {
         SWTApp.storage.recordAnswer(q.id, ok);
       }
@@ -398,6 +432,10 @@
         const optsWrap = el('div', 'options-list');
         const rightSet = new Set(q.correctKeys || []);
         (q.options || []).forEach((opt) => optsWrap.appendChild(createOptionBtn(opt, { selected: sel.has(opt.key), graded: true, isCorrectKey: rightSet.has(opt.key), disabled: true })));
+        if (q.fillBlank) {
+          if (hasAnswered) optsWrap.appendChild(el('p', '', 'Bạn nhập ' + sel.values().next().value));
+          optsWrap.appendChild(el('p', 'feedback-box is-correct', 'Đáp án đúng là ' + q.fillBlank.answer));
+        }
         const stemEl = el('div', 'question-stem');
         SWTApp.utils.renderRichText(stemEl, q.question);
         card.append(head, stemEl, cBox, optsWrap);
@@ -486,6 +524,10 @@
         SWTApp.utils.renderRichText(li, opt.key + '. ' + opt.text);
         ul.appendChild(li);
       });
+      if (q.fillBlank) {
+        ul.appendChild(el('li', 'bank-option', 'Điền khuyết'));
+        if (showAns) ul.appendChild(el('li', 'bank-option is-correct', q.fillBlank.answer));
+      }
       tdContent.appendChild(ul);
       if (showAns && q.explanation) tdContent.appendChild(el('p', 'bank-explanation', 'Giải thích: ' + q.explanation));
 

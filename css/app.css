@@ -205,6 +205,8 @@ input[type="checkbox"][switch]:focus-visible { outline: 3px solid var(--color-ac
 .question-images img { max-inline-size: 100%; block-size: auto; max-block-size: 22rem; border: 1px solid var(--border-hairline); border-radius: var(--radius-sm); background: var(--bg-surface-light); }
 
 .options-list { display: grid; gap: var(--space-2); min-inline-size: 0; max-inline-size: 100%; }
+.fill-answer-form { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
+.fill-answer-form .fill-answer-input { flex: 1 1 12rem; max-inline-size: 100%; min-inline-size: 0; }
 :is(.option-item, .option-btn) {
   display: flex; align-items: flex-start; gap: var(--space-3); inline-size: 100%; min-inline-size: 0; max-inline-size: 100%; min-block-size: 2.75rem;
   padding: var(--space-3) var(--space-4); text-align: start; font: inherit; font-size: var(--text-base);

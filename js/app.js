@@ -7,7 +7,8 @@
     SWT301: { id: 'SWT301', code: 'SWT301', subtitle: 'SWT301 — Software Testing — Semester 5', dataKey: 'SWT301_DATA', isCustom: false },
     SSG105: { id: 'SSG105', code: 'SSG105', subtitle: 'SSG105 — Communication & Teamwork Skills — Semester 4', dataKey: 'SSG105_DATA', isCustom: false },
     PRJ301: { id: 'PRJ301', code: 'PRJ301', subtitle: 'PRJ301 — Java Web Application Development — Semester 4', dataKey: 'PRJ301_DATA', isCustom: false },
-    WDU203C: { id: 'WDU203c', code: 'WDU203c', subtitle: 'WDU203c — User Experience Design — Semester 5', dataKey: 'WDU203C_DATA', isCustom: false }
+    WDU203C: { id: 'WDU203c', code: 'WDU203c', subtitle: 'WDU203c — User Experience Design — Semester 5', dataKey: 'WDU203C_DATA', isCustom: false },
+    DINHDUONG: { id: 'DINHDUONG', code: 'DINHDUONG', subtitle: 'Dinh dưỡng thực phẩm', isCustom: false }
   };
   let questions = [];
   let activeTabId = 'tab-practice';
@@ -41,7 +42,7 @@
       const correctKeys = Array.isArray(q.correctKeys) ? q.correctKeys : [];
       const optBlob = options.map((o) => o.key + ' ' + o.text).join(' ');
       const searchNorm = normalizeText(
-        [id, 'slide ' + (q.slideNumber || ''), q.topic || '', q.question || '', optBlob, q.explanation || ''].join(' ')
+        [id, 'slide ' + (q.slideNumber || ''), q.topic || '', q.question || '', optBlob, q.fillBlank?.answer, q.explanation || ''].join(' ')
       );
       return {
         id,
@@ -49,6 +50,8 @@
         question: String(q.question || ''),
         options,
         correctKeys,
+        fillBlank: q.fillBlank,
+        sourceNumber: q.sourceNumber,
         isMulti: Boolean(q.isMulti || correctKeys.length > 1),
         explanation: String(q.explanation || ''),
         topic: String(q.topic || currentCourse.code),
@@ -64,6 +67,33 @@
       seenStems.add(stem);
       return true;
     });
+  }
+
+  async function loadNutritionQuestions() {
+    const response = await fetch('data/Bo_de_dinh_duong_200_cau_101_300.json');
+    if (!response.ok) throw new Error('HTTP ' + response.status);
+    const data = await response.json();
+    const chapters = new Map(data.sources.map((chapter) => [chapter.chapter, 'Chương ' + chapter.chapter + ' — ' + chapter.title]));
+    return {
+      meta: { title: data.title, topics: Array.from(chapters.values()) },
+      questions: data.questions.map((question) => {
+        const isFillBlank = question.type === 'fill_blank';
+        return {
+          id: question.number,
+          sourceNumber: question.number,
+          topic: chapters.get(question.chapter),
+          question: question.question,
+          explanation: question.explanation,
+          options: isFillBlank ? [] : Object.entries(question.options).map(([key, text]) => ({ key, text })),
+          correctKeys: isFillBlank ? [] : [question.answer],
+          fillBlank: isFillBlank ? {
+            answer: question.answer,
+            acceptedAnswers: question.accepted_answers,
+            numericAnswer: question.numeric_answer
+          } : undefined
+        };
+      })
+    };
   }
 
   function populateTopicSelects(rawData) {
@@ -267,7 +297,8 @@
       ['SWT301', 'SWT301'],
       ['PRJ301', 'PRJ301'],
       ['SSG105', 'SSG105'],
-      ['WDU203c', 'WDU203c']
+      ['WDU203c', 'WDU203c'],
+      ['DINHDUONG', 'Dinh dưỡng thực phẩm']
     ].forEach(([val, label]) => {
       const opt = el('option', '', label);
       opt.value = val;
@@ -318,14 +349,15 @@
     });
     const subtitle = raw?.meta?.title || currentCourse.subtitle;
     setText('app-subtitle', subtitle);
-    setText('exam-setup-title', 'Cấu hình đề thi thử — ' + currentCourse.code);
-    document.title = 'Học tập 123 — ' + currentCourse.code;
+    const courseName = currentCourse === COURSE_CONFIG.DINHDUONG ? currentCourse.subtitle : currentCourse.code;
+    setText('exam-setup-title', 'Cấu hình đề thi thử — ' + courseName);
+    document.title = 'Học tập 123 — ' + courseName;
     document.querySelector('.tabs-bar')?.setAttribute('aria-label', 'Chế độ học ' + currentCourse.code);
   }
 
-  function boot() {
+  async function boot() {
     currentCourse = requestedCourse();
-    const raw = currentCourse.isCustom && currentCourse.customSet
+    let raw = currentCourse.isCustom && currentCourse.customSet
       ? {
           meta: {
             title: (currentCourse.customSet.code ? currentCourse.customSet.code + ' — ' : '') + currentCourse.customSet.title,
@@ -334,6 +366,17 @@
           questions: currentCourse.customSet.questions || []
         }
       : (window[currentCourse.dataKey] || { meta: {}, questions: [] });
+    let loadError = '';
+    if (currentCourse === COURSE_CONFIG.DINHDUONG) {
+      try {
+        raw = await loadNutritionQuestions();
+      } catch (error) {
+        console.error('Không tải được bộ đề Dinh dưỡng', error);
+        loadError = window.location.protocol === 'file:'
+          ? 'Hãy mở trang qua máy chủ HTTP để tải bộ đề Dinh dưỡng từ file JSON.'
+          : 'Không tải được bộ đề Dinh dưỡng. Hãy tải lại trang để thử lại.';
+      }
+    }
     questions = prepareQuestions(raw);
 
     applyTheme(SWTApp.storage.getPrefs().theme);
@@ -365,8 +408,9 @@
     }
 
     if (questions.length === 0) {
-      SWTApp.utils.setText('practice-stem', 'Chưa tìm thấy dữ liệu câu hỏi ' + currentCourse.code + '.');
-      SWTApp.utils.setText('fc-stem', 'Chưa tìm thấy dữ liệu câu hỏi ' + currentCourse.code + '.');
+      const message = loadError || 'Chưa tìm thấy dữ liệu câu hỏi ' + currentCourse.code + '.';
+      SWTApp.utils.setText('practice-stem', message);
+      SWTApp.utils.setText('fc-stem', message);
     }
   }
 
