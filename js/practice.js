@@ -482,6 +482,14 @@
       return;
     }
 
+    if (mode === 'fill-blank') {
+      filteredQuestions = allQuestions.filter((q) =>
+        Boolean(q.fillBlank) && (topic === 'all' || q.topic === topic)
+      );
+      updateCustomBanner();
+      return;
+    }
+
     if (mode === 'same-options' || mode === 'similar-questions' || mode === 'confusing-all' || mode === 'roman-combos') {
       const orderedIds = conceptHelper?.getConfusingQuestionIds?.(mode) || [];
       filteredQuestions = orderedIds
@@ -1084,6 +1092,7 @@
       const quickConfusingBtn = byId('practice-confusing-quick-btn');
       if (quickConfusingBtn) quickConfusingBtn.hidden = !hasConfusingPool;
       const hasRomanPool = (SWTApp.conceptHelper?.getConfusingQuestionIds?.('roman-combos') || []).length > 0;
+      const hasFillBlank = allQuestions.some((q) => Boolean(q.fillBlank));
       ['practice-filter-mode', 'exam-source-select'].forEach((selId) => {
         const sel = byId(selId);
         if (!sel) return;
@@ -1093,7 +1102,9 @@
         });
         const rOpt = sel.querySelector('option[value="roman-combos"]');
         if (rOpt) rOpt.hidden = !hasRomanPool;
-        if ((!hasConfusingPool && ['same-options', 'similar-questions', 'confusing-all'].includes(sel.value)) || (!hasRomanPool && sel.value === 'roman-combos')) {
+        const fbOpt = sel.querySelector('option[value="fill-blank"]');
+        if (fbOpt) fbOpt.hidden = !hasFillBlank;
+        if ((!hasConfusingPool && ['same-options', 'similar-questions', 'confusing-all'].includes(sel.value)) || (!hasRomanPool && sel.value === 'roman-combos') || (!hasFillBlank && sel.value === 'fill-blank')) {
           sel.value = 'all';
         }
       });

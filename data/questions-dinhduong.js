@@ -1,8 +1,8 @@
 window.DINHDUONG_DATA = {
   "meta": {
     "course": "DINHDUONG",
-    "title": "Dinh dưỡng thực phẩm — Bộ 200 câu (7 chương)",
-    "questionCount": 200,
+    "title": "Dinh dưỡng thực phẩm — Bộ 240 câu (200 trắc nghiệm + 40 điền khuyết)",
+    "questionCount": 240,
     "topics": [
       "1. Dinh dưỡng người",
       "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
@@ -16,6 +16,7 @@ window.DINHDUONG_DATA = {
   },
   "questions": [
     {
+      "id": 1,
       "topic": "1. Dinh dưỡng người",
       "question": "Theo nghĩa Hán–Việt trong bài giảng, cặp từ 'Dinh' và 'Dưỡng' được hiểu lần lượt là gì?",
       "options": [
@@ -42,10 +43,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Dinh: xây dựng, cấu tạo từ cái không đến cái có; Dưỡng: nuôi nấng, cung cấp, bồi đắp những hao mòn cho cơ thể.",
       "images": [],
-      "id": 1,
       "slideNumber": null
     },
     {
+      "id": 2,
       "topic": "1. Dinh dưỡng người",
       "question": "Theo định nghĩa của WHO được trích trong Chương 1, 'sức khỏe tốt' là gì?",
       "options": [
@@ -72,10 +73,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "WHO định nghĩa sức khỏe tốt là trạng thái hưng thịnh toàn diện về cả 3 mặt: thể lực, tinh thần và xã hội.",
       "images": [],
-      "id": 2,
       "slideNumber": null
     },
     {
+      "id": 3,
       "topic": "1. Dinh dưỡng người",
       "question": "Theo số liệu WHO nêu trong Chương 1, tỷ lệ dân số thuộc nhóm 'vừa khỏe vừa bệnh' chiếm khoảng bao nhiêu?",
       "options": [
@@ -102,10 +103,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Theo WHO: chỉ khoảng 10% dân số thực sự khỏe mạnh, 10–15% mắc bệnh cần can thiệp y tế, còn lại khoảng 75% thuộc diện 'vừa khỏe vừa bệnh'.",
       "images": [],
-      "id": 3,
       "slideNumber": null
     },
     {
+      "id": 4,
       "topic": "1. Dinh dưỡng người",
       "question": "Câu nói 'Thức ăn sẽ thay thế thuốc chứ không phải thuốc thay thế thức ăn' là của ai?",
       "options": [
@@ -132,10 +133,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Danh y Hippocrates (460–370 TCN) nhấn mạnh vai trò nền tảng của thực phẩm trong phòng và hỗ trợ điều trị bệnh.",
       "images": [],
-      "id": 4,
       "slideNumber": null
     },
     {
+      "id": 5,
       "topic": "1. Dinh dưỡng người",
       "question": "Hải Thượng Lãn Ông Lê Hữu Trác đã đúc kết câu nói nổi tiếng nào về mối liên hệ giữa ăn uống và bệnh tật?",
       "options": [
@@ -162,10 +163,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Hải Thượng Lãn Ông nhấn mạnh ăn uống thiếu khoa học hoặc mất vệ sinh là nguồn gốc nhiều bệnh tật ('Vạn bệnh vào từ miệng').",
       "images": [],
-      "id": 5,
       "slideNumber": null
     },
     {
+      "id": 6,
       "topic": "1. Dinh dưỡng người",
       "question": "Nhận định 'Hầu hết những cái chết tự nhiên của con người và động vật là do thiếu dinh dưỡng' là của ai?",
       "options": [
@@ -192,10 +193,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Theo tài liệu Chương 1 (slide 16), Tiến sĩ Walloc đưa ra nhận định về hậu quả nghiêm trọng của tình trạng thiếu hụt dinh dưỡng.",
       "images": [],
-      "id": 6,
       "slideNumber": null
     },
     {
+      "id": 7,
       "topic": "1. Dinh dưỡng người",
       "question": "Danh y Việt Nam nào ở thế kỷ XIV phân loại thức ăn theo tính hàn – nhiệt và nêu quan điểm 'thức ăn là thuốc, thuốc là thức ăn'?",
       "options": [
@@ -222,10 +223,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Tuệ Tĩnh (thế kỷ XIV) chia thức ăn thành hàn và nhiệt, gắn chặt ẩm thực với trị bệnh.",
       "images": [],
-      "id": 7,
       "slideNumber": null
     },
     {
+      "id": 8,
       "topic": "1. Dinh dưỡng người",
       "question": "Nhà khoa học nào cuối thế kỷ XVIII đầu tiên chứng minh thức ăn vào cơ thể bị đốt cháy, giải phóng CO2 và sinh nhiệt?",
       "options": [
@@ -252,10 +253,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Lavoisier (1743–1794) đặt cơ sở cho nghiên cứu tiêu hao năng lượng sinh học.",
       "images": [],
-      "id": 8,
       "slideNumber": null
     },
     {
+      "id": 9,
       "topic": "1. Dinh dưỡng người",
       "question": "Nhà bác học Đức nào cuối thế kỷ XIX chứng minh thức ăn chứa 3 nhóm chất hữu cơ cơ bản: Protein, Lipid, Carbohydrate?",
       "options": [
@@ -282,10 +283,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Liebig xác định ba nhóm chất hữu cơ chính là Protein, Lipid và Carbohydrate cùng các chất vô cơ khác.",
       "images": [],
-      "id": 9,
       "slideNumber": null
     },
     {
+      "id": 10,
       "topic": "1. Dinh dưỡng người",
       "question": "Ai là nhà bác học người Nga có công phát hiện ra các vitamin vào cuối thế kỷ XIX – đầu thế kỷ XX?",
       "options": [
@@ -312,10 +313,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Trong tài liệu Chương 1, Lunin là nhà bác học người Nga phát hiện ra vitamin.",
       "images": [],
-      "id": 10,
       "slideNumber": null
     },
     {
+      "id": 11,
       "topic": "1. Dinh dưỡng người",
       "question": "Khoa học dinh dưỡng chính thức tự khẳng định là một môn khoa học độc lập từ thế kỷ nào?",
       "options": [
@@ -342,10 +343,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Đến thế kỷ XVIII, dinh dưỡng học mới trở thành một môn khoa học độc lập.",
       "images": [],
-      "id": 11,
       "slideNumber": null
     },
     {
+      "id": 12,
       "topic": "1. Dinh dưỡng người",
       "question": "Nhóm chất dinh dưỡng đa lượng (Macro-nutrients) được liệt kê trong Chương 1 gồm những chất nào?",
       "options": [
@@ -372,10 +373,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Macro-nutrients gồm chất bột đường, đạm, chất béo và nước; còn vitamin và chất khoáng thuộc Micro-nutrients.",
       "images": [],
-      "id": 12,
       "slideNumber": null
     },
     {
+      "id": 13,
       "topic": "1. Dinh dưỡng người",
       "question": "Theo bảng 'Six Major Nutrients' trong Chương 1, nhóm chất nào có chức năng chính là hòa tan, vận chuyển chất dinh dưỡng, thải chất cặn và điều hòa thân nhiệt?",
       "options": [
@@ -402,10 +403,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Nước (Water) không sinh năng lượng nhưng chiếm khoảng 55–65% cơ thể, làm dung môi vận chuyển, thải độc qua nước tiểu/mồ hôi và điều hòa thân nhiệt.",
       "images": [],
-      "id": 13,
       "slideNumber": null
     },
     {
+      "id": 14,
       "topic": "1. Dinh dưỡng người",
       "question": "Theo biểu đồ thành phần cơ thể (Body Composition) trong Chương 1, nhận xét nào đúng khi so sánh Nam và Nữ trưởng thành?",
       "options": [
@@ -432,10 +433,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Biểu đồ Chương 1: Nam có Nước 55–65%, Mỡ 15–20%, Khoáng 5,8–6,0%, Protein 16–18%; Nữ có Nước 55–65%, Mỡ 20–30%, Khoáng 5,5–6,0%, Protein 14–16%.",
       "images": [],
-      "id": 14,
       "slideNumber": null
     },
     {
+      "id": 15,
       "topic": "1. Dinh dưỡng người",
       "question": "Phân loại các chất dinh dưỡng theo bản chất hóa học (hữu cơ vs vô cơ), nhóm nào gồm toàn chất HỮU CƠ?",
       "options": [
@@ -462,10 +463,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "4 chất hữu cơ gồm Carbohydrate, Fats/Lipid, Protein và Vitamin (trong đó 3 chất đầu sinh năng lượng); Khoáng và Nước là chất vô cơ.",
       "images": [],
-      "id": 15,
       "slideNumber": null
     },
     {
+      "id": 16,
       "topic": "1. Dinh dưỡng người",
       "question": "Trong 6 nhóm chất dinh dưỡng thiết yếu, nhóm chất nào ĐỒNG THỜI vừa cung cấp năng lượng gấp đôi đạm/đường, vừa làm dung môi hòa tan vitamin A, D, E, K?",
       "options": [
@@ -492,10 +493,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "1 g lipid cung cấp 9 kcal (gấp hơn 2 lần so với 4 kcal của P và G) và hòa tan, vận chuyển các vitamin A, D, E, K.",
       "images": [],
-      "id": 16,
       "slideNumber": null
     },
     {
+      "id": 17,
       "topic": "1. Dinh dưỡng người",
       "question": "Một học sinh cho rằng 'chỉ cần ăn thật nhiều vitamin và khoáng để khỏi phải ăn chất béo vì chất béo gây béo'. Vận dụng kiến thức Chương 1, nhận định nào đúng?",
       "options": [
@@ -522,10 +523,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Lipid là dung môi bắt buộc giúp cơ thể hấp thu vitamin A, D, E, K; kiêng tuyệt đối chất béo dễ gây thiếu hụt vi chất tan trong dầu.",
       "images": [],
-      "id": 17,
       "slideNumber": null
     },
     {
+      "id": 18,
       "topic": "1. Dinh dưỡng người",
       "question": "Phát biểu nào phản ánh ĐÚNG mối quan hệ qua lại giữa các chất dinh dưỡng trong cơ thể?",
       "options": [
@@ -552,10 +553,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Các chất dinh dưỡng phối hợp chặt chẽ (protein tiết kiệm L và G, B1 chuyển hóa G, tương quan Fe–vitamin C, P–Ca, Na–K).",
       "images": [],
-      "id": 18,
       "slideNumber": null
     },
     {
+      "id": 19,
       "topic": "1. Dinh dưỡng người",
       "question": "Một bệnh nhân thiếu máu thiếu sắt được khuyên uống nước cam cùng bữa ăn giàu sắt. Vì sao theo nguyên lý phối hợp chất dinh dưỡng?",
       "options": [
@@ -582,10 +583,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Mối quan hệ Fe / vitamin C là cặp tương trợ kinh điển giúp cải thiện hấp thu sắt từ thực phẩm.",
       "images": [],
-      "id": 19,
       "slideNumber": null
     },
     {
+      "id": 20,
       "topic": "1. Dinh dưỡng người",
       "question": "Cặp liên hệ 'Thiếu chất dinh dưỡng → Bệnh đặc hiệu' nào dưới đây là ĐÚNG theo Chương 1?",
       "options": [
@@ -612,10 +613,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 42 Chương 1: thiếu protein gây thiếu năng lượng, thiếu iod gây bướu cổ, thiếu sắt gây thiếu máu, thiếu vitamin A gây khô mắt.",
       "images": [],
-      "id": 20,
       "slideNumber": null
     },
     {
+      "id": 21,
       "topic": "1. Dinh dưỡng người",
       "question": "Trong 10 lời khuyên dinh dưỡng hợp lý của Viện Dinh dưỡng Quốc gia Việt Nam, trẻ em nên được bú mẹ hoàn toàn trong bao lâu và tiếp tục bú mẹ đến khi nào?",
       "options": [
@@ -642,10 +643,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Lời khuyên số 8: cho trẻ bú mẹ ngay sau sinh, bú mẹ hoàn toàn trong 6 tháng đầu, ăn bổ sung hợp lý và tiếp tục bú mẹ đến 24 tháng.",
       "images": [],
-      "id": 21,
       "slideNumber": null
     },
     {
+      "id": 22,
       "topic": "1. Dinh dưỡng người",
       "question": "Theo lời khuyên số 2 và số 3 trong 10 lời khuyên dinh dưỡng hợp lý, nên phối hợp nguồn đạm và nguồn chất béo như thế nào?",
       "options": [
@@ -672,10 +673,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Đa dạng và phối hợp hài hòa cả nguồn động vật và thực vật cho cả chất đạm lẫn chất béo.",
       "images": [],
-      "id": 22,
       "slideNumber": null
     },
     {
+      "id": 23,
       "topic": "1. Dinh dưỡng người",
       "question": "Một hộ gia đình hay nấu canh rất mặn bằng muối thường (không có iốt) và ít ăn rau quả. Họ đang vi phạm trực tiếp lời khuyên dinh dưỡng số mấy?",
       "options": [
@@ -702,10 +703,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Lời khuyên số 4 khuyến cáo dùng muối iốt, không ăn mặn; lời khuyên số 5 khuyên ăn rau quả hàng ngày.",
       "images": [],
-      "id": 23,
       "slideNumber": null
     },
     {
+      "id": 24,
       "topic": "1. Dinh dưỡng người",
       "question": "Một khách hàng cho rằng thực phẩm nhập khẩu đắt tiền luôn tạo khẩu phần tốt hơn món ăn bình dân theo mùa. Nhận định nào phù hợp nhất?",
       "options": [
@@ -732,10 +733,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Ăn uống khoa học phải tận dụng dưỡng chất, ăn theo mùa, đa dạng thực phẩm và phù hợp điều kiện kinh tế.",
       "images": [],
-      "id": 24,
       "slideNumber": null
     },
     {
+      "id": 25,
       "topic": "1. Dinh dưỡng người",
       "question": "Ý nghĩa về mặt KINH TẾ – XÃ HỘI của việc ăn uống có khoa học KHÔNG bao gồm nội dung nào?",
       "options": [
@@ -762,10 +763,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Ăn uống khoa học giúp tiết kiệm, nâng cao hiệu quả lao động và giảm chi phí y tế, nhưng không thể thay thế vận động thể lực.",
       "images": [],
-      "id": 25,
       "slideNumber": null
     },
     {
+      "id": 26,
       "topic": "1. Dinh dưỡng người",
       "question": "Thành phần nào trong bảng 6 nhóm chất dinh dưỡng thuộc nhóm 'Micro-nutrients' (vi chất dinh dưỡng)?",
       "options": [
@@ -792,10 +793,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Vitamin và chất khoáng chỉ cần lượng nhỏ nhưng thiết yếu cho điều hòa hoạt động sống; thiếu gây bệnh lý đặc hiệu.",
       "images": [],
-      "id": 26,
       "slideNumber": null
     },
     {
+      "id": 27,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Theo định luật thứ nhất nhiệt động học áp dụng trong sinh học, điều gì xảy ra với năng lượng?",
       "options": [
@@ -822,10 +823,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Thực vật dùng NL bức xạ tổng hợp chất hữu cơ; động vật lấy NL hóa học từ thức ăn; sự chuyển hóa không hoàn toàn hiệu quả (~75% có thể bị tiêu hao).",
       "images": [],
-      "id": 27,
       "slideNumber": null
     },
     {
+      "id": 28,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Theo Chương 2, khoảng bao nhiêu phần trăm năng lượng thực phẩm có thể bị tiêu hao trong quá trình chuyển hóa do hiệu suất không hoàn toàn?",
       "options": [
@@ -852,10 +853,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 6 Chương 2 nêu: sự chuyển hóa năng lượng thực phẩm không hiệu quả hoàn toàn, khoảng 75% năng lượng thực phẩm có thể bị tiêu hao.",
       "images": [],
-      "id": 28,
       "slideNumber": null
     },
     {
+      "id": 29,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Trong dinh dưỡng học, 1 kcal (kilocalo) bằng bao nhiêu calo nhỏ?",
       "options": [
@@ -882,10 +883,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Đơn vị năng lượng dinh dưỡng thường dùng là kcal với quy đổi 1 kcal = 1000 calo.",
       "images": [],
-      "id": 29,
       "slideNumber": null
     },
     {
+      "id": 30,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Một bữa ăn cung cấp 20 g Protein, 10 g Lipid và 60 g Glucid. Tổng năng lượng bữa ăn là bao nhiêu kcal?",
       "options": [
@@ -912,10 +913,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Tính theo hệ số P=4, L=9, G=4 kcal/g: 20×4 + 10×9 + 60×4 = 80 + 90 + 240 = 410 kcal.",
       "images": [],
-      "id": 30,
       "slideNumber": null
     },
     {
+      "id": 31,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Hóa năng từ thức ăn khi vào cơ thể người sẽ chuyển thành 3 dạng năng lượng chính nào trước khi tỏa ra dưới dạng nhiệt?",
       "options": [
@@ -942,10 +943,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 9 Chương 2: hóa năng chuyển thành nhiệt năng, cơ năng và điện năng; cuối cùng đều chuyển thành nhiệt năng tỏa ra ngoài.",
       "images": [],
-      "id": 31,
       "slideNumber": null
     },
     {
+      "id": 32,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Chuyển hóa cơ bản (CHCB) được đo chuẩn trong điều kiện nào?",
       "options": [
@@ -972,10 +973,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "CHCB là năng lượng tối thiểu duy trì sự sống trong trạng thái nghỉ ngơi hoàn toàn lúc sáng sớm, sau ăn 12–18 giờ.",
       "images": [],
-      "id": 32,
       "slideNumber": null
     },
     {
+      "id": 33,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Khi một người nhịn đói hoặc thiếu ăn kéo dài, chuyển hóa cơ bản (CHCB) có xu hướng thay đổi thế nào?",
       "options": [
@@ -1002,10 +1003,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Theo slide 11 Chương 2, nhịn đói hoặc thiếu ăn kéo dài làm CHCB giảm khoảng 50% do cơ thể tiết kiệm năng lượng.",
       "images": [],
-      "id": 33,
       "slideNumber": null
     },
     {
+      "id": 34,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "So sánh mức chuyển hóa cơ bản (CHCB) giữa các nhóm đối tượng theo bài giảng Chương 2:",
       "options": [
@@ -1032,10 +1033,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Lưu ý đúng thông tin tài liệu Chương 2: CHCB ở trẻ em cao hơn người lớn, càng nhỏ tuổi CHCB càng cao, và ở người già thấp nhất (tài liệu cũng ghi chú 'nữ cao hơn nam' ở slide 11; thực tế lâm sàng theo khối cơ nam thường cao hơn).",
       "images": [],
-      "id": 34,
       "slideNumber": null
     },
     {
+      "id": 35,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Theo biểu đồ phân bổ tiêu hao năng lượng trong ngày (slide 13 Chương 2), thành phần nào chiếm tỷ trọng lớn nhất?",
       "options": [
@@ -1062,10 +1063,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Biểu đồ: RMR/CHCB chiếm 60–70%, hoạt động thể lực 20–30%, tiêu hóa thức ăn khoảng 10%.",
       "images": [],
-      "id": 35,
       "slideNumber": null
     },
     {
+      "id": 36,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Áp dụng bảng WHO (Chương 2), tính CHCB của một phụ nữ 24 tuổi (nhóm 18–30 tuổi), nặng 48 kg?",
       "options": [
@@ -1092,10 +1093,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Công thức WHO cho nữ 18–30 tuổi: 14,7 × W + 496 = 14,7 × 48 + 496 = 705,6 + 496 = 1201,6 kcal/ngày.",
       "images": [],
-      "id": 36,
       "slideNumber": null
     },
     {
+      "id": 37,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Áp dụng bảng WHO (Chương 2), tính CHCB của một nam giới 40 tuổi (nhóm 30–60 tuổi), nặng 55 kg?",
       "options": [
@@ -1122,10 +1123,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Công thức WHO cho nam 30–60 tuổi: 11,6 × W + 879 = 11,6 × 55 + 879 = 638 + 879 = 1517,0 kcal/ngày.",
       "images": [],
-      "id": 37,
       "slideNumber": null
     },
     {
+      "id": 38,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Theo ví dụ trong Chương 2, một nam giới 18–30 tuổi nặng 50 kg lao động vừa (hệ số 1,78) có nhu cầu năng lượng cả ngày xấp xỉ bao nhiêu?",
       "options": [
@@ -1152,10 +1153,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "CHCB = 15,3 × 50 + 679 = 1444 kcal. Nhân hệ số lao động vừa 1,78 → 1444 × 1,78 ≈ 2570 kcal/ngày.",
       "images": [],
-      "id": 38,
       "slideNumber": null
     },
     {
+      "id": 39,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Công thức tính CHCB theo WHO cho bé trai 0–3 tuổi là gì?",
       "options": [
@@ -1182,10 +1183,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Bảng WHO slide 14: Nam 0–3 tuổi = 60,9 W – 54; Nữ 0–3 tuổi = 61,0 W – 51.",
       "images": [],
-      "id": 39,
       "slideNumber": null
     },
     {
+      "id": 40,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Trong phương trình Harris–Benedict (slide 16 Chương 2), hệ số đi kèm cân nặng (kg) đối với NAM là bao nhiêu?",
       "options": [
@@ -1212,10 +1213,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Harris–Benedict Nam: 66,5 + (13,75 × kg) + (5,003 × cm) – (6,775 × tuổi). Nữ: 655,1 + (9,563 × kg) + (1,850 × cm) – (4,676 × tuổi).",
       "images": [],
-      "id": 40,
       "slideNumber": null
     },
     {
+      "id": 41,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Hormon cơ quan nào ảnh hưởng trực tiếp và mạnh mẽ nhất đến chuyển hóa cơ bản (CHCB)? (Bệnh nhân cường giáp thường sụt cân nhanh do CHCB tăng)",
       "options": [
@@ -1242,10 +1243,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Hormon tuyến giáp điều tốc chuyển hóa cơ bản; cường giáp làm tăng CHCB, suy giáp làm giảm CHCB và dễ tăng cân.",
       "images": [],
-      "id": 41,
       "slideNumber": null
     },
     {
+      "id": 42,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Tiêu hao năng lượng do tiêu hóa thức ăn (SDA/TEF) đối với chất nào là CAO NHẤT?",
       "options": [
@@ -1272,10 +1273,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 17 Chương 2: Protein tiêu tốn 20–30% năng lượng để tiêu hóa và chuyển hóa, cao nhất so với Alcohol (15–20%), Carbohydrate (5–10%) và Fat (0–5%).",
       "images": [],
-      "id": 42,
       "slideNumber": null
     },
     {
+      "id": 43,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Một nhân viên văn phòng đang ăn kiêng chuyển từ bữa ăn giàu mỡ sang bữa giàu đạm nạc cùng mức kcal. Năng lượng tiêu hao cho tiêu hóa thức ăn sẽ thế nào?",
       "options": [
@@ -1302,10 +1303,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Hiệu ứng nhiệt của protein (20–30%) cao hơn nhiều so với lipid (0–5%), giúp tăng nhẹ tổng năng lượng tiêu hao và tạo cảm giác no lâu.",
       "images": [],
-      "id": 43,
       "slideNumber": null
     },
     {
+      "id": 44,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Theo phân loại nghề nghiệp Chương 2, nhóm 'công nhân ngành mỏ, bốc vác, vận động viên' thuộc nhóm lao động nào?",
       "options": [
@@ -1332,10 +1333,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "LĐ nhẹ: giáo viên/NVVP/trí óc; LĐ trung bình: sinh viên/nông dân/nghề cá; LĐ nặng: cơ khí/công nghiệp/quân nhân luyện tập; LĐ rất nặng: mỏ/bốc vác/VĐV.",
       "images": [],
-      "id": 44,
       "slideNumber": null
     },
     {
+      "id": 45,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Theo slide 20 Chương 2, mức nhu cầu năng lượng tương ứng với nhóm 'Lao động nhẹ' và 'Lao động nặng đặc biệt' lần lượt là bao nhiêu?",
       "options": [
@@ -1362,10 +1363,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 20: Nhẹ 2200–2400; Nặng vừa 2600–2800; Nặng loại B 3000–3200; Nặng loại A 3400–3600; Nặng đặc biệt 3800–4000 kcal.",
       "images": [],
-      "id": 45,
       "slideNumber": null
     },
     {
+      "id": 46,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Theo Chương 2, phụ nữ mang thai 6 tháng cuối và phụ nữ đang cho con bú cần bổ sung thêm năng lượng mỗi ngày lần lượt là bao nhiêu?",
       "options": [
@@ -1392,10 +1393,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 23 Chương 2: mang thai 6 tháng cuối thêm 300–500 kcal/ngày (Chương 5 nêu cụ thể +350 kcal & +15 g P); cho con bú thêm 500–550 kcal/ngày.",
       "images": [],
-      "id": 46,
       "slideNumber": null
     },
     {
+      "id": 47,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Áp dụng công thức của cơ quan bảo hiểm Mỹ trong Chương 2, cân nặng lý tưởng của một người cao 170 cm là bao nhiêu?",
       "options": [
@@ -1422,10 +1423,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Công thức: P = 50 + 0,75 × (170 – 150) = 50 + 0,75 × 20 = 50 + 15 = 65 kg.",
       "images": [],
-      "id": 47,
       "slideNumber": null
     },
     {
+      "id": 48,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Áp dụng công thức P = 50 + 0,75 × (chiều cao cm – 150), một người cao 160 cm hiện nặng 70 kg đang dư bao nhiêu kg so với cân nặng lý tưởng?",
       "options": [
@@ -1452,10 +1453,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Cân nặng lý tưởng = 50 + 0,75 × (160 – 150) = 57,5 kg. Đang dư 70 – 57,5 = 12,5 kg.",
       "images": [],
-      "id": 48,
       "slideNumber": null
     },
     {
+      "id": 49,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Theo Chương 2, lượng glycogen dự trữ ở gan và cơ đủ cung cấp năng lượng cho cơ thể trong khoảng bao lâu?",
       "options": [
@@ -1482,10 +1483,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 29: Glycogen ở gan và cơ khoảng 100–200 g, chỉ đủ nuôi cơ thể khoảng 1 ngày; protein cơ động (~300 g ở gan) dùng được 4–6 ngày.",
       "images": [],
-      "id": 49,
       "slideNumber": null
     },
     {
+      "id": 50,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Khi cơ thể bị đói kéo dài, nguồn năng lượng dự trữ dạng lipid (chiếm ~10% trọng lượng ở nam, ~25% ở nữ) có thể được huy động khoảng bao nhiêu mỗi ngày?",
       "options": [
@@ -1512,10 +1513,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 29 Chương 2 nêu: khi đói cơ thể có thể sử dụng khoảng 150 g mỡ dự trữ mỗi ngày.",
       "images": [],
-      "id": 50,
       "slideNumber": null
     },
     {
+      "id": 51,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Cơ chế điều hòa nào lý giải hiện tượng 'vào mùa lạnh con người thường ăn ngon miệng hơn'?",
       "options": [
@@ -1542,10 +1543,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 30 Chương 2: điều hòa thần kinh (co thắt dạ dày rỗng), điều hòa nhiệt (mùa lạnh ăn ngon hơn) và điều hòa hóa học (tiêm liều nhỏ insulin gây thèm ăn).",
       "images": [],
-      "id": 51,
       "slideNumber": null
     },
     {
+      "id": 52,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Bệnh nhân đái tháo đường được tiêm liều insulin nhỏ trước bữa ăn thường thấy cảm giác gì theo cơ chế điều hòa hóa học năng lượng?",
       "options": [
@@ -1572,10 +1573,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Khi tiêm liều nhỏ insulin, đường huyết giảm nhẹ kích thích trung tâm ăn uống làm người ta thấy thèm ăn.",
       "images": [],
-      "id": 52,
       "slideNumber": null
     },
     {
+      "id": 53,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Theo sơ đồ Cân bằng năng lượng (slide 31 Chương 2), khi 'Năng lượng ăn vào > Năng lượng tiêu hao' kéo dài, điều gì xảy ra?",
       "options": [
@@ -1602,10 +1603,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Năng lượng dư thừa được tích thành mỡ dự trữ gây tăng cân, béo phì và các bệnh chuyển hóa.",
       "images": [],
-      "id": 53,
       "slideNumber": null
     },
     {
+      "id": 54,
       "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
       "question": "Quy tắc sắp xếp bữa ăn hợp lý trong Chương 2 gồm khuyến nghị nào?",
       "options": [
@@ -1632,10 +1633,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 35–36: ăn sáng trước khi làm việc, các bữa cách nhau ≤ 4,5 giờ, ăn tối trước giờ ngủ 2–3 giờ và ít nhất 1/3 chất béo từ thực vật.",
       "images": [],
-      "id": 54,
       "slideNumber": null
     },
     {
+      "id": 55,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Bộ máy tiêu hóa gồm hai phần chính nào?",
       "options": [
@@ -1662,10 +1663,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Bộ máy tiêu hóa gồm ống tiêu hóa (từ miệng đến hậu môn, cấu tạo cơ trơn/cơ vòng không xương) và tuyến tiêu hóa (nước bọt, gan, tụy...).",
       "images": [],
-      "id": 55,
       "slideNumber": null
     },
     {
+      "id": 56,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Đặc điểm cấu tạo nào giúp ống tiêu hóa đẩy thức ăn di chuyển theo một hướng xác định từ miệng xuống hậu môn?",
       "options": [
@@ -1692,10 +1693,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Ống tiêu hóa không có xương bên trong mà cấu tạo bởi cơ trơn và cơ vòng co bóp theo nhu động một chiều.",
       "images": [],
-      "id": 56,
       "slideNumber": null
     },
     {
+      "id": 57,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Nhận định lưu ý chuẩn hóa nào đúng về đường thải bỏ phần thức ăn không tiêu hóa được (phân)?",
       "options": [
@@ -1722,10 +1723,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Lưu ý chuẩn hóa slide 7 Chương 3: slide có ghi nhầm 'hệ tiết niệu', thực tế chất thải rắn (phân) được tống ra ngoài qua ruột già – trực tràng – hậu môn (hệ tiêu hóa).",
       "images": [],
-      "id": 57,
       "slideNumber": null
     },
     {
+      "id": 58,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Trong các cơ quan sau, cơ quan nào đóng vai trò tuyến tiêu hóa quan trọng tiết dịch/men hỗ trợ phân rã thức ăn?",
       "options": [
@@ -1752,10 +1753,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Gan tiết dịch mật (dự trữ ở túi mật) và tụy tiết dịch tụy giàu enzyme tiêu hóa P, L, G xuống tá tràng.",
       "images": [],
-      "id": 58,
       "slideNumber": null
     },
     {
+      "id": 59,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Thời gian trung bình thức ăn lưu lại trong khoang miệng để nhai và trộn nước bọt là bao lâu?",
       "options": [
@@ -1782,10 +1783,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 11 Chương 3: thức ăn ở khoang miệng khoảng 15–18 giây, sau đó xuống dạ dày mất khoảng 7 giây.",
       "images": [],
-      "id": 59,
       "slideNumber": null
     },
     {
+      "id": 60,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Mỗi ngày tuyến nước bọt tiết ra khoảng bao nhiêu lít dịch và độ pH của nước bọt là bao nhiêu?",
       "options": [
@@ -1812,10 +1813,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 12 Chương 3: mỗi ngày tiết 0,8–1 lít nước bọt, pH 6,5 (có slide ghi tính kiềm nhẹ, thực tế hơi acid nhẹ quanh trung tính 6,5–7,0).",
       "images": [],
-      "id": 60,
       "slideNumber": null
     },
     {
+      "id": 61,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Enzyme nào trong nước bọt bắt đầu phân cắt tinh bột (carbohydrate) ngay từ khi nhai ở miệng?",
       "options": [
@@ -1842,10 +1843,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Nước bọt gồm chất nhầy, amylase (cắt tinh bột), lysozyme (diệt khuẩn/phòng vệ) và lượng nhỏ maltase.",
       "images": [],
-      "id": 61,
       "slideNumber": null
     },
     {
+      "id": 62,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Một người nhai kỹ cơm trắng trong miệng vài phút sẽ thấy vị ngọt nhẹ. Vì sao?",
       "options": [
@@ -1872,10 +1873,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Khi nhai kỹ, tinh bột có đủ thời gian tiếp xúc với amylase nước bọt tạo ra đường maltose có vị ngọt.",
       "images": [],
-      "id": 62,
       "slideNumber": null
     },
     {
+      "id": 63,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Thành phần nào trong nước bọt có vai trò phòng vệ, diệt khuẩn và bảo vệ khoang miệng?",
       "options": [
@@ -1902,10 +1903,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Lysozyme trong nước bọt có khả năng sát khuẩn, bảo vệ cơ thể trước vi sinh vật xâm nhập qua đường ăn uống.",
       "images": [],
-      "id": 63,
       "slideNumber": null
     },
     {
+      "id": 64,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Thể tích trung bình của dạ dày và thời gian thức ăn đi từ miệng xuống dạ dày lần lượt là bao nhiêu?",
       "options": [
@@ -1932,10 +1933,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 15–16: thể tích dạ dày ~1200 ml; thức ăn đi qua thực quản xuống dạ dày mất khoảng 7 giây.",
       "images": [],
-      "id": 64,
       "slideNumber": null
     },
     {
+      "id": 65,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Thứ tự thời gian lưu lại trong dạ dày từ NHANH nhất đến LÂU nhất của 3 nhóm chất là:",
       "options": [
@@ -1962,10 +1963,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 16 Chương 3: glucid lưu 4h, protein lưu 6h, lipid lưu 8h — vì vậy ăn nhiều chất béo gây cảm giác no lâu hơn.",
       "images": [],
-      "id": 65,
       "slideNumber": null
     },
     {
+      "id": 66,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Một bệnh nhân hay ăn khuya nhiều đồ chiên rán nhiều dầu mỡ nên sáng dậy vẫn thấy đầy bụng, ợ chua. Nguyên nhân sinh lý trực tiếp là gì?",
       "options": [
@@ -1992,10 +1993,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Do lipid cần tới ~8 giờ lưu tại dạ dày (lâu gấp đôi glucid), ăn khuya nhiều dầu mỡ làm quá tải dạ dày ban đêm.",
       "images": [],
-      "id": 66,
       "slideNumber": null
     },
     {
+      "id": 67,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Mỗi ngày dạ dày có thể sản xuất khoảng bao nhiêu dịch vị/HCl, và lớp tế bào niêm mạc dạ dày được thay mới hoàn toàn sau bao lâu?",
       "options": [
@@ -2022,10 +2023,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 16: dạ dày có thể sản xuất ~2 lít dịch acid/ngày; niêm mạc dạ dày tự tái tạo hoàn toàn mỗi 5–10 ngày.",
       "images": [],
-      "id": 67,
       "slideNumber": null
     },
     {
+      "id": 68,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Lưu ý chuẩn hóa quan trọng về enzyme tiêu hóa protein: HCl ở DẠ DÀY hoạt hóa enzyme nào, còn trypsin hoạt động ở đâu?",
       "options": [
@@ -2052,10 +2053,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Chuẩn hóa thuật ngữ slide 17: slide ghi nhầm trypsin ở dạ dày; thực tế ở dạ dày là pepsin (cần môi trường acid HCl), còn trypsin thuộc dịch tụy ở ruột non.",
       "images": [],
-      "id": 68,
       "slideNumber": null
     },
     {
+      "id": 69,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Tác dụng nào KHÔNG PHẢI là vai trò của acid HCl trong dịch vị dạ dày?",
       "options": [
@@ -2082,10 +2083,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Nhũ tương hóa chất béo là chức năng của dịch mật (từ gan/túi mật) đổ xuống tá tràng, không phải của HCl.",
       "images": [],
-      "id": 69,
       "slideNumber": null
     },
     {
+      "id": 70,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Ruột non gồm 3 đoạn theo đúng thứ tự từ dạ dày đi xuống là:",
       "options": [
@@ -2112,10 +2113,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Lưu ý chuẩn hóa slide 18: ruột non gồm tá tràng (ngắn nhất), hỗng tràng (dài nhất, hấp thu chính) và hồi tràng (hấp thu vitamin B12). Manh tràng là đoạn ĐẦU của ruột già, không phải tên khác của hồi tràng.",
       "images": [],
-      "id": 70,
       "slideNumber": null
     },
     {
+      "id": 71,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Một bệnh nhân phải cắt bỏ đoạn hồi tràng do bệnh lý đường ruột cần đặc biệt theo dõi thiếu hụt vitamin nào?",
       "options": [
@@ -2142,10 +2143,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Đoạn hồi tràng đảm nhiệm hấp thu vitamin B12 (và muối mật); cắt hồi tràng dễ dẫn tới thiếu máu do thiếu B12.",
       "images": [],
-      "id": 71,
       "slideNumber": null
     },
     {
+      "id": 72,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Nếu duỗi thẳng, ruột non dài khoảng bao nhiêu, đường kính bao nhiêu và diện tích bề mặt (chưa tính lông nhung) là bao nhiêu?",
       "options": [
@@ -2172,10 +2173,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 20 Chương 3: ruột non dài ~7,5 m, đường kính ~2,5 cm, diện tích chưa tính nhung mao là ~0,6 m².",
       "images": [],
-      "id": 72,
       "slideNumber": null
     },
     {
+      "id": 73,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Bên trong mỗi lông nhung của niêm mạc ruột non có những thành phần cấu trúc nào giúp hấp thu tối đa chất dinh dưỡng?",
       "options": [
@@ -2202,10 +2203,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Lông nhung và vi lông nhung tăng diện tích hấp thu gấp nhiều lần; đường đơn/acid amin vào mao mạch máu, lipid đi theo mạch bạch huyết.",
       "images": [],
-      "id": 73,
       "slideNumber": null
     },
     {
+      "id": 74,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Sự khác nhau giữa cử động lắc lư / co thắt từng đoạn và nhu động ruột ở ruột non là gì?",
       "options": [
@@ -2232,10 +2233,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 22–23: lắc lư và co thắt từng đoạn để nhào trộn dịch tiêu hóa; nhu động đẩy thức ăn đi xuống theo một chiều.",
       "images": [],
-      "id": 74,
       "slideNumber": null
     },
     {
+      "id": 75,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Độ pH của dịch ruột non nằm trong khoảng nào để trung hòa acid dư từ dạ dày xuống?",
       "options": [
@@ -2262,10 +2263,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 24: dịch ruột có tính bazơ pH 7,8–8,2 giúp trung hòa acid dạ dày và tối ưu cho enzyme lipase, maltase, saccharase, lactase, proteinase.",
       "images": [],
-      "id": 75,
       "slideNumber": null
     },
     {
+      "id": 76,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Vai trò chính của dịch mật (acid mật + sắc tố mật) đối với tiêu hóa lipid là gì?",
       "options": [
@@ -2292,10 +2293,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Lưu ý quan trọng: dịch mật KHÔNG chứa enzyme tiêu hóa, nó nhũ tương hóa lipid để tăng diện tích tiếp xúc cho lipase cắt chất béo và tăng hấp thu A, D, E, K.",
       "images": [],
-      "id": 76,
       "slideNumber": null
     },
     {
+      "id": 77,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Một người vừa phẫu thuật cắt túi mật ăn bữa lẩu nhiều mỡ bò rất dễ bị đầy bụng, đi ngoài phân lỏng có váng mỡ. Lý do nào đúng nhất?",
       "options": [
@@ -2322,10 +2323,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Bệnh lý sau cắt túi mật làm dịch mật không được cô đặc và phóng thích theo bữa ăn giàu béo, giảm nhũ tương hóa lipid gây rối loạn tiêu hóa.",
       "images": [],
-      "id": 77,
       "slideNumber": null
     },
     {
+      "id": 78,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Sản phẩm thủy phân cuối cùng được hấp thu ở ruột non của Protid, Lipid và Glucid lần lượt là gì?",
       "options": [
@@ -2352,10 +2353,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 26: protid → acid amin; lipid → acid béo, glycerol...; glucid (>90%) → đường đơn glucose, galactose, fructose; chất xơ xuống ruột già.",
       "images": [],
-      "id": 78,
       "slideNumber": null
     },
     {
+      "id": 79,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Chức năng chính của ruột già (manh tràng, đại tràng, trực tràng) là gì?",
       "options": [
@@ -2382,10 +2383,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 27–28, 35: ruột già nhận ~1 L nước/ngày, hấp thu nước, điện giải, NH3, histamin, tyramine và một số thuốc (an thần, hạ nhiệt, giảm đau).",
       "images": [],
-      "id": 79,
       "slideNumber": null
     },
     {
+      "id": 80,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Chất đặc biệt nào có thể được hấp thu xuyên suốt toàn bộ tuyến tiêu hóa (ngay cả qua niêm mạc miệng và dạ dày)?",
       "options": [
@@ -2412,10 +2413,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 31–32: miệng không hấp thu thức ăn nhưng hấp thu một số thuốc (risordan, nifedipine) và cồn; dạ dày thấm trực tiếp muối, đường và cồn.",
       "images": [],
-      "id": 80,
       "slideNumber": null
     },
     {
+      "id": 81,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Bệnh nhân đau thắt ngực đặt thuốc risordan hoặc nifedipine dưới lưỡi để tác dụng nhanh dựa vào đặc điểm nào?",
       "options": [
@@ -2442,10 +2443,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Niêm mạc dưới lưỡi giàu mao mạch cho phép một số thuốc tim mạch đi thẳng vào tuần hoàn nhanh chóng.",
       "images": [],
-      "id": 81,
       "slideNumber": null
     },
     {
+      "id": 82,
       "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
       "question": "Nhóm yếu tố kỹ thuật chế biến món ăn nào (Chương 3) giúp kích thích tiêu hóa và hấp thu thức ăn tốt hơn?",
       "options": [
@@ -2472,10 +2473,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 37–38: cả yếu tố vệ sinh (tồn trữ, không gian, chế biến) lẫn cảm quan/kỹ thuật chế biến (màu sắc, mùi, cắt thái, trình bày, phối hợp món) đều tăng tiết dịch tiêu hóa và hiệu quả hấp thu.",
       "images": [],
-      "id": 82,
       "slideNumber": null
     },
     {
+      "id": 83,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Phát biểu CHUẨN XÁC về bản chất sinh học của vitamin (đã chuẩn hóa so với câu nói khái quát trong slide)?",
       "options": [
@@ -2502,10 +2503,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Chuẩn hóa slide 5 Chương 4: vitamin KHÔNG phải bản thân enzyme protein mà là chất hữu cơ thiết yếu (nhiều loại làm coenzyme hỗ trợ enzyme xúc tác biến dưỡng).",
       "images": [],
-      "id": 83,
       "slideNumber": null
     },
     {
+      "id": 84,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Nhóm vitamin TAN TRONG NƯỚC và nhóm vitamin TAN TRONG DẦU lần lượt gồm:",
       "options": [
@@ -2532,10 +2533,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 7 Chương 4: tan trong nước (B, C, PP, U) ít tích trữ nên cần cung cấp hàng ngày; tan trong dầu (A, D, E, K) hấp thu ở ruột non và dự trữ tại gan.",
       "images": [],
-      "id": 84,
       "slideNumber": null
     },
     {
+      "id": 85,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Vì sao người bị tắc mật kéo dài hoặc ăn chế độ quá ít chất béo dễ xuất hiện bệnh lý thiếu vitamin A, D, E, K dù vẫn ăn đủ rau củ?",
       "options": [
@@ -2562,10 +2563,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Tắc mật hoặc kiêng mỡ quá mức cản trở nhũ tương hóa và hấp thu nhóm vitamin tan trong dầu (A, D, E, K).",
       "images": [],
-      "id": 85,
       "slideNumber": null
     },
     {
+      "id": 86,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Bệnh hoại huyết (Scurvy) với triệu chứng chảy máu chân răng, sưng nướu, lung lay răng, vết thương lâu lành là do thiếu vitamin nào?",
       "options": [
@@ -2592,10 +2593,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Thiếu vitamin C gây bệnh hoại huyết (scurvy), suy giảm tổng hợp collagen, sưng nướu, chảy máu dưới da và chậm liền sẹo.",
       "images": [],
-      "id": 86,
       "slideNumber": null
     },
     {
+      "id": 87,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Bệnh Beriberi (tê phù, yếu cơ nặng, rối loạn dẫn truyền thần kinh) là bệnh đặc hiệu do thiếu vitamin nào?",
       "options": [
@@ -2622,10 +2623,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Vitamin B1 (thiamin) điều hòa dẫn truyền xung thần kinh và khử carboxyl acid pyruvic; thiếu gây bệnh Beriberi (tê phù).",
       "images": [],
-      "id": 87,
       "slideNumber": null
     },
     {
+      "id": 88,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Một vùng dân cư có thói quen vo gạo rất kỹ, nấu cơm đổ bỏ nước cơm và ít ăn thịt nạc/đậu. Nguy cơ bùng phát bệnh lý nào cao nhất?",
       "options": [
@@ -2652,10 +2653,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Vitamin B1 nằm nhiều ở lớp vỏ cám ngũ cốc, tan trong nước và dễ hỏng khi nấu nhiệt cao/môi trường kiềm; vo gạo kỹ & chắt bỏ nước cơm làm mất B1.",
       "images": [],
-      "id": 88,
       "slideNumber": null
     },
     {
+      "id": 89,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Bệnh Pellagra (viêm da đối xứng, tiêu chảy, sa sút trí tuệ) liên quan đến tình trạng thiếu hụt vitamin nào?",
       "options": [
@@ -2682,10 +2683,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 6 Chương 4 liệt kê Pellagra trong nhóm bệnh thiếu vitamin; nguyên nhân do thiếu vitamin PP (niacin/B3).",
       "images": [],
-      "id": 89,
       "slideNumber": null
     },
     {
+      "id": 90,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Trẻ nhỏ có dấu hiệu nhìn kém vào ban đêm (quáng gà), khô mắt, tổn thương giác mạc là biểu hiện thiếu vitamin nào?",
       "options": [
@@ -2712,10 +2713,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Vitamin A duy trì thị giác (đặc biệt nhìn trong ánh sáng yếu) và toàn vẹn biểu mô; thiếu gây khô mắt, quáng gà, dễ nhiễm trùng.",
       "images": [],
-      "id": 90,
       "slideNumber": null
     },
     {
+      "id": 91,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Trẻ em còi xương, xương giòn dễ cong/gãy; người lớn loãng xương liên quan trực tiếp đến thiếu vitamin và khoáng chất nào?",
       "options": [
@@ -2742,10 +2743,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Vitamin D giúp cơ thể hấp thu canxi, giữ xương và răng chắc khỏe; thiếu gây còi xương ở trẻ (rickets) và loãng xương ở người lớn.",
       "images": [],
-      "id": 91,
       "slideNumber": null
     },
     {
+      "id": 92,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Một người bị chấn thương nhỏ nhưng chảy máu kéo dài rất khó đông. Nguyên nhân dinh dưỡng điển hình là thiếu vitamin nào?",
       "options": [
@@ -2772,10 +2773,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Vitamin K thiết yếu cho quá trình đông máu; thiếu gây xuất huyết khó cầm khi tổn thương.",
       "images": [],
-      "id": 92,
       "slideNumber": null
     },
     {
+      "id": 93,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Phụ nữ mang thai thiếu Acid Folic (vitamin B9) ở giai đoạn đầu thai kỳ làm tăng nguy cơ dị tật bẩm sinh nào ở thai nhi?",
       "options": [
@@ -2802,10 +2803,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Bảng Vitamin slide 37 Chương 1: Folic acid giúp tạo hồng cầu khỏe và giảm nguy cơ khuyết tật ống thần kinh (spina bifida) ở thai nhi.",
       "images": [],
-      "id": 93,
       "slideNumber": null
     },
     {
+      "id": 94,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Người ăn chay trường hoàn toàn không dùng thịt, cá, trứng, sữa trong nhiều năm có nguy cơ cao thiếu máu do thiếu vitamin nào?",
       "options": [
@@ -2832,10 +2833,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Bảng slide 38 Chương 1: Vitamin B12 chủ yếu có trong thực phẩm nguồn gốc động vật; thiếu gây thiếu máu (anaemia).",
       "images": [],
-      "id": 94,
       "slideNumber": null
     },
     {
+      "id": 95,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Vì sao bệnh nhân tự ý uống vitamin C liều rất cao kéo dài có thể gặp rủi ro bệnh lý nào nêu trong Chương 4?",
       "options": [
@@ -2862,10 +2863,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 6 Chương 4 nêu bệnh sỏi thận oxalate; bổ sung quá liều vitamin C làm tăng chuyển hóa tạo oxalate bài xuất qua thận.",
       "images": [],
-      "id": 95,
       "slideNumber": null
     },
     {
+      "id": 96,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Khi lạm dụng thừa quá mức các vitamin TAN TRONG DẦU (A, D, E, K), cơ thể dễ bị ngộ độc hơn nhóm tan trong nước vì sao?",
       "options": [
@@ -2892,10 +2893,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Vitamin tan trong dầu tích trữ trong gan nên dùng thừa kéo dài dễ gây độc; vitamin C/B dư thừa dễ thải qua nước tiểu.",
       "images": [],
-      "id": 96,
       "slideNumber": null
     },
     {
+      "id": 97,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Vitamin C (Ascorbic acid) có đặc tính dự trữ và nguồn thực phẩm giàu nhất là gì?",
       "options": [
@@ -2922,10 +2923,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 9 Chương 4: vitamin C phát hiện năm 1920, tìm thấy trong chanh 1928; ở rau tập trung ở lá nhiều hơn thân; cần nạp mỗi ngày.",
       "images": [],
-      "id": 97,
       "slideNumber": null
     },
     {
+      "id": 98,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Tác dụng nào KHÔNG ĐÚNG với Vitamin C?",
       "options": [
@@ -2952,10 +2953,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Vitamin C giúp tạo mô, liền sẹo, chống oxy hóa, tăng hấp thu sắt; kết hợp vitamin E giúp tăng hiệu quả chống oxy hóa/ngừa ung thư.",
       "images": [],
-      "id": 98,
       "slideNumber": null
     },
     {
+      "id": 99,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Vitamin B1 (Thiamin) dễ bị phá hủy nhất trong điều kiện nào khi chế biến thực phẩm?",
       "options": [
@@ -2982,10 +2983,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 11 Chương 4: B1 (tìm thấy 1910) bền trong môi trường acid nhưng dễ hỏng khi gặp nhiệt độ cao, ánh sáng, hơi nước và môi trường kiềm.",
       "images": [],
-      "id": 99,
       "slideNumber": null
     },
     {
+      "id": 100,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Tên hóa học của Vitamin B2 là gì và yếu tố nào dễ phá hủy nó nhất?",
       "options": [
@@ -3012,10 +3013,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 13 Chương 4: Vitamin B2 (Riboflavin, 1920) ở dạng khô bền với nhiệt và acid nhưng rất nhạy cảm với tia tử ngoại/ánh sáng.",
       "images": [],
-      "id": 100,
       "slideNumber": null
     },
     {
+      "id": 101,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Chai sữa tươi đựng trong chai thủy tinh trong suốt đặt ngoài nắng gắt suốt buổi trưa sẽ làm hao hụt mạnh nhất vitamin nào?",
       "options": [
@@ -3042,10 +3043,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Sữa giàu vitamin B2 và Riboflavin cực dễ bị phân hủy bởi ánh sáng và tia UV; đó là lý do sữa thường đóng hộp kín cản sáng.",
       "images": [],
-      "id": 101,
       "slideNumber": null
     },
     {
+      "id": 102,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Người thiếu hụt Vitamin B2 (Riboflavin) có thể gặp các rối loạn nào theo slide 14 và bảng bệnh Chương 1?",
       "options": [
@@ -3072,10 +3073,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "B2 hỗ trợ phản ứng oxy hóa khử, chuyển hóa protein, bảo vệ thị giác và biểu bì da/niêm mạc ruột.",
       "images": [],
-      "id": 102,
       "slideNumber": null
     },
     {
+      "id": 103,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Tên hóa học của Vitamin E là gì và tính chất bền vững của nó ra sao?",
       "options": [
@@ -3102,10 +3103,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 15 Chương 4: Vitamin E (Tocopherol, 1922) tan trong dầu, bền với acid & kiềm; giàu trong dầu thực vật, đậu, mè, rau dền, khoai lang.",
       "images": [],
-      "id": 103,
       "slideNumber": null
     },
     {
+      "id": 104,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Vai trò nổi bật của Vitamin E đối với sức khỏe tim mạch, lão hóa và sinh sản là gì?",
       "options": [
@@ -3132,10 +3133,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Vitamin E giúp bảo vệ màng tế bào khỏi oxy hóa, ngăn lão hóa, giảm nguy cơ tim mạch, hỗ trợ sinh sản và tái tạo da/tóc.",
       "images": [],
-      "id": 104,
       "slideNumber": null
     },
     {
+      "id": 105,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Vitamin A được phát hiện năm nào và thực phẩm thực vật nào giàu tiền chất vitamin A?",
       "options": [
@@ -3162,10 +3163,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 17 Chương 4: Vitamin A phát hiện 1913, tổng hợp 1948; không tan trong nước, bền với kiềm và nhiệt trung bình.",
       "images": [],
-      "id": 105,
       "slideNumber": null
     },
     {
+      "id": 106,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Một đầu bếp xào bí đỏ và cà rốt với một ít dầu thực vật vừa lửa giúp cơ thể hấp thu tiền chất vitamin A tốt hơn luộc suông vì sao?",
       "options": [
@@ -3192,10 +3193,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Kết hợp chất béo khi chế biến rau củ giàu beta-carotene giúp hòa tan và tăng hấp thu vitamin A.",
       "images": [],
-      "id": 106,
       "slideNumber": null
     },
     {
+      "id": 107,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Phát biểu nào đúng về vai trò chung của nhóm CHẤT KHOÁNG (Minerals)?",
       "options": [
@@ -3222,10 +3223,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 20 Chương 4: chất khoáng không sinh năng lượng nhưng tham gia cấu trúc, tạo hình, cân bằng nội môi và nội tiết.",
       "images": [],
-      "id": 107,
       "slideNumber": null
     },
     {
+      "id": 108,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Khoáng chất nào dồi dào nhất trong cơ thể, vừa tạo xương răng chắc khỏe vừa giúp đông máu và điều hòa nhịp tim, cơ bắp?",
       "options": [
@@ -3252,10 +3253,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Canxi là khoáng chất nhiều nhất trong cơ thể; thiếu gây xương giòn, rối loạn co cơ và chảy máu kéo dài.",
       "images": [],
-      "id": 108,
       "slideNumber": null
     },
     {
+      "id": 109,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Theo bảng Mineral Cheat Sheet (Chương 1) và Chương 4, khoáng chất nào tham gia chuyển hóa canxi, cấu tạo não/cơ, duy trì pH và thiếu gây hỏng răng xương?",
       "options": [
@@ -3282,10 +3283,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Photpho là thành phần nhiều men chuyển hóa P, L, G, phối hợp chuyển hóa canxi, tạo mô não/cơ và duy trì pH.",
       "images": [],
-      "id": 109,
       "slideNumber": null
     },
     {
+      "id": 110,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Khoáng chất nào tạo cảm giác ngon miệng, giữ áp suất thẩm thấu, cân bằng kiềm và nâng cao tính hưng phấn thần kinh — nhưng ăn thừa dễ gây tăng huyết áp?",
       "options": [
@@ -3312,10 +3313,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Natri (có nhiều trong muối ăn) cần thiết cho thẩm thấu, cân bằng dịch và thần kinh, nhưng khuyến cáo không ăn mặn.",
       "images": [],
-      "id": 110,
       "slideNumber": null
     },
     {
+      "id": 111,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Cặp ion điện giải nào phối hợp giữ cân bằng nước trong – ngoài tế bào và điều hòa nhịp tim bình thường?",
       "options": [
@@ -3342,10 +3343,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Kali tham gia cấu tạo hệ cơ, đảm bảo nhịp tim bình thường, dẫn truyền thần kinh và cân bằng dịch nội – ngoại bào đối trọng với Natri.",
       "images": [],
-      "id": 111,
       "slideNumber": null
     },
     {
+      "id": 112,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Khoảng 2/3 lượng SẮT (Fe) trong cơ thể nằm ở đâu và phần còn lại được dự trữ ở đâu?",
       "options": [
@@ -3372,10 +3373,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 25 Chương 4: 2/3 sắt nằm ở hemoglobin vận chuyển oxy trong máu, phần còn lại dự trữ ở gan.",
       "images": [],
-      "id": 112,
       "slideNumber": null
     },
     {
+      "id": 113,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Một sinh viên hay hoa mắt chóng mặt, da xanh xao, dễ mệt khi leo cầu thang. Xét nghiệm nghi ngờ thiếu máu thiếu sắt — lời khuyên ăn uống & dùng thuốc nào ĐÚNG theo Chương 4?",
       "options": [
@@ -3402,10 +3403,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 25 lưu ý: sắt tự nhiên trong thực phẩm khó hấp thu, và bổ sung viên sắt cần theo chỉ dẫn bác sĩ để tránh quá liều gây hại.",
       "images": [],
-      "id": 113,
       "slideNumber": null
     },
     {
+      "id": 114,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Thiếu nguyên tố vi lượng IỐT (I) gây bệnh bướu cổ (phì đại tuyến giáp) do Iốt là thành phần bắt buộc để tạo ra cặp hormone nào?",
       "options": [
@@ -3432,10 +3433,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 26 Chương 4: Iốt tạo hormone tuyến giáp thyroxine và triiodothyronine, điều hòa chuyển hóa và tăng trưởng.",
       "images": [],
-      "id": 114,
       "slideNumber": null
     },
     {
+      "id": 115,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Một bệnh nhân sống ở vùng núi cao xa biển, gia đình không dùng muối iốt, gần đây cổ to lên rõ rệt và mệt mỏi. Bệnh lý nghi ngờ nhất là gì?",
       "options": [
@@ -3462,10 +3463,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Bảng bệnh Chương 1 & slide 26 Chương 4: thiếu Iốt gây bướu cổ (goitre/enlarged thyroid gland); phòng ngừa bằng sử dụng muối iốt hợp lý.",
       "images": [],
-      "id": 115,
       "slideNumber": null
     },
     {
+      "id": 116,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Theo bảng Mineral Cheat Sheet (Chương 1), vi lượng nào hỗ trợ miễn dịch và giúp vết thương mau lành (có nhiều trong hàu/hải sản có vỏ, các loại hạt, thịt)?",
       "options": [
@@ -3492,10 +3493,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Zinc hỗ trợ hệ miễn dịch và quá trình lành vết thương; nguồn tốt gồm shellfish (hàu/sò), hạt, sữa, thịt.",
       "images": [],
-      "id": 116,
       "slideNumber": null
     },
     {
+      "id": 117,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Theo bảng khoáng chất Chương 1, nguyên tố vi lượng nào giúp hấp thu và chuyển hóa SẮT, nếu thiếu gây chán ăn và chậm phát triển?",
       "options": [
@@ -3522,10 +3523,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Bảng slide 36 & 38 Chương 1: Copper giúp hấp thu/chuyển hóa sắt; thiếu gây kém ăn (low appetite) và chậm phát triển (retarded growth).",
       "images": [],
-      "id": 117,
       "slideNumber": null
     },
     {
+      "id": 118,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Theo bảng Mineral Cheat Sheet Chương 1, khoáng chất nào giúp duy trì chức năng thần kinh – cơ bình thường và tăng cường miễn dịch (nhiều trong các loại hạt, rau bina, bơ, ngũ cốc nguyên hạt)?",
       "options": [
@@ -3552,10 +3553,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Magnesium hỗ trợ thần kinh, cơ bắp và hệ miễn dịch khỏe mạnh.",
       "images": [],
-      "id": 118,
       "slideNumber": null
     },
     {
+      "id": 119,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Khoáng chất nào đóng vai trò chất điện giải hỗ trợ tiêu hóa và điều hòa pH máu (có nhiều trong muối ăn, ô liu, cà chua, rong biển)?",
       "options": [
@@ -3582,10 +3583,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Chloride là điện giải chính đi cùng Natri (NaCl), hỗ trợ tạo HCl tiêu hóa và cân bằng pH.",
       "images": [],
-      "id": 119,
       "slideNumber": null
     },
     {
+      "id": 120,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Phát biểu nào giúp phân biệt nhanh 'Macro minerals' (đa lượng) và 'Trace / Micro minerals' (vi lượng)?",
       "options": [
@@ -3612,10 +3613,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Theo bảng Mineral Cheat Sheet (slide 36 Chương 1): đa lượng (Ca, Mg, P, K, Na, Cl, S); vi lượng (Fe, Cu, Zn, Mn, I, Cr, Co, Se, F).",
       "images": [],
-      "id": 120,
       "slideNumber": null
     },
     {
+      "id": 121,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Một bệnh nhân cao tuổi ăn uống đơn điệu, ít ra nắng, xét nghiệm thấy mật độ xương giảm mạnh. Giải pháp phòng ngừa loãng xương đúng theo tài liệu là gì?",
       "options": [
@@ -3642,10 +3643,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Vitamin D (tổng hợp qua da dưới ánh nắng + thực phẩm) giúp hấp thu Canxi tạo xương chắc khỏe, ngăn còi xương/loãng xương.",
       "images": [],
-      "id": 121,
       "slideNumber": null
     },
     {
+      "id": 122,
       "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
       "question": "Trường hợp nào dưới đây nối SAI giữa bệnh lý thiếu hụt và chất dinh dưỡng?",
       "options": [
@@ -3672,10 +3673,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Bướu cổ là do thiếu Iốt (không phải vitamin E). Các cặp A, B, C đều hoàn toàn chính xác.",
       "images": [],
-      "id": 122,
       "slideNumber": null
     },
     {
+      "id": 123,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Từ 'Protein' bắt nguồn từ tiếng Hy Lạp 'protios' mang ý nghĩa gì?",
       "options": [
@@ -3702,10 +3703,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Protein (protid) có nguồn gốc từ 'protios' (trước nhất/quan trọng nhất), là thành phần chủ yếu của nguyên sinh chất tế bào.",
       "images": [],
-      "id": 123,
       "slideNumber": null
     },
     {
+      "id": 124,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Bốn nguyên tố hóa học chính cấu tạo nên protein với tỷ lệ theo bài giảng Chương 5 là gì?",
       "options": [
@@ -3732,10 +3733,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 6 Chương 5: C 50%, H 7%, O 23%, N 16%. Do tỷ lệ Nitơ ổn định nên người ta có thể định lượng protein qua hàm lượng Nitơ.",
       "images": [],
-      "id": 124,
       "slideNumber": null
     },
     {
+      "id": 125,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Có tổng cộng bao nhiêu loại acid amin thường gặp cấu tạo nên protein người, và trong đó có bao nhiêu acid amin THIẾT YẾU?",
       "options": [
@@ -3762,10 +3763,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 12 Chương 5: có 20 loại acid amin khác nhau và 9 loại thiết yếu (cơ thể không tự tổng hợp được, phải nạp từ thức ăn).",
       "images": [],
-      "id": 125,
       "slideNumber": null
     },
     {
+      "id": 126,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Cấu tạo của một phân tử acid amin gồm 4 phần nào và phần nào tạo nên sự khác biệt giữa từng loại acid amin?",
       "options": [
@@ -3792,10 +3793,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 12 Chương 5: mỗi acid amin gồm -NH2, -COOH, -H và gốc -R (quyết định tính chất và chức năng riêng của từng acid amin).",
       "images": [],
-      "id": 126,
       "slideNumber": null
     },
     {
+      "id": 127,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Theo hình minh họa cấu trúc protein (slide 13 Chương 5), phân tử hemoglobin trong hồng cầu minh họa cho cấu trúc protein bậc mấy?",
       "options": [
@@ -3822,10 +3823,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Hình 18 (slide 13 Chương 5): hemoglobin gồm nhiều chuỗi polypeptid cuộn xoắn kết hợp lại minh họa cấu trúc bậc 4.",
       "images": [],
-      "id": 127,
       "slideNumber": null
     },
     {
+      "id": 128,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Vai trò nào KHÔNG PHẢI là chức năng của Protein trong cơ thể người?",
       "options": [
@@ -3852,10 +3853,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Dung môi hòa tan vitamin A, D, E, K là chức năng của LIPID, không phải protein.",
       "images": [],
-      "id": 128,
       "slideNumber": null
     },
     {
+      "id": 129,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Theo Chương 5, nhu cầu Protein an toàn do WHO/FAO đề nghị, nhu cầu tối thiểu thống nhất và mức thực tế khẩu phần người Việt lần lượt là:",
       "options": [
@@ -3882,10 +3883,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 9 Chương 5: WHO/FAO đề nghị 0,75 g/kg thể trọng; mức thống nhất tối thiểu 1 g/kg/ngày; thực tế khẩu phần VN khoảng 1,25 g/kg/ngày.",
       "images": [],
-      "id": 129,
       "slideNumber": null
     },
     {
+      "id": 130,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Một người trưởng thành nặng 60 kg tính theo mức nhu cầu protein tối thiểu thống nhất (1 g/kg/ngày) cần ít nhất bao nhiêu gam protein mỗi ngày?",
       "options": [
@@ -3912,10 +3913,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "60 kg × 1 g/kg/ngày = 60 g protein/ngày (nếu tính theo mức an toàn WHO/FAO 0,75 g/kg thì là 45 g/ngày).",
       "images": [],
-      "id": 130,
       "slideNumber": null
     },
     {
+      "id": 131,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Năng lượng do Protein cung cấp trong khẩu phần chuẩn chiếm khoảng bao nhiêu % tổng năng lượng, và đạm động vật nên chiếm bao nhiêu % tổng protein?",
       "options": [
@@ -3942,10 +3943,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 10 Chương 5: P cung cấp 10–15% (tốt nhất 13–14%), P động vật chiếm 30–35% tổng protein.",
       "images": [],
-      "id": 131,
       "slideNumber": null
     },
     {
+      "id": 132,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Theo Chương 5, phụ nữ có thai 6 tháng cuối cần bổ sung thêm bao nhiêu năng lượng và protein mỗi ngày?",
       "options": [
@@ -3972,10 +3973,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 10 Chương 5: phụ nữ mang thai 6 tháng cuối cần bổ sung thêm 350 kcal và 15 g protein/ngày.",
       "images": [],
-      "id": 132,
       "slideNumber": null
     },
     {
+      "id": 133,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Một trẻ nhỏ ở vùng khó khăn ăn rất thiếu thịt, cá, trứng, đậu kéo dài có biểu hiện gầy mòn, chậm lớn, dễ nhiễm bệnh, xét nghiệm giảm đạm máu và siêu âm gan nhiễm mỡ. Đó là hậu quả của:",
       "options": [
@@ -4002,10 +4003,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 10 Chương 5: thiếu P gây gầy, ngừng lớn, chậm phát triển thể lực/trí lực, mỡ hóa gan, rối loạn nội tiết, giảm protein máu và suy giảm miễn dịch.",
       "images": [],
-      "id": 133,
       "slideNumber": null
     },
     {
+      "id": 134,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Ngược lại, chế độ ăn DƯ THỪA PROTEIN kéo dài (nhất là nhiều thịt đỏ, ít rau) có thể gây ra loạt bệnh lý nào?",
       "options": [
@@ -4032,10 +4033,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 10 Chương 5: thừa P chuyển thành lipid dự trữ gây thừa cân béo phì, tăng nguy cơ tim mạch, ung thư đại tràng, bệnh gout và làm tăng đào thải canxi.",
       "images": [],
-      "id": 134,
       "slideNumber": null
     },
     {
+      "id": 135,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Một bệnh nhân nam bị bệnh GOUT và loãng xương vẫn duy trì ăn 1 kg thịt bò/ngày để 'tăng cơ'. Cần tư vấn giảm bớt vì lý do nào sát nhất?",
       "options": [
@@ -4062,10 +4063,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Thừa đạm (nhất là đạm động vật) làm tăng acid uric (bệnh gout) và tăng bài xuất canxi qua thận.",
       "images": [],
-      "id": 135,
       "slideNumber": null
     },
     {
+      "id": 136,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Theo bảng nhu cầu tối thiểu acid amin thiết yếu (slide 14 Chương 5), ở trẻ em loại acid amin nào có nhu cầu cao nhất (150 mg/kg) và loại nào thấp nhất (22 mg/kg)?",
       "options": [
@@ -4092,10 +4093,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 14: Trẻ em cần Leucine 150, Isoleucine 126, Valine 105, Lysine 103, Phenylalanine 90, Threonine 87, Methionine 45, Tryptophan 22 mg/kg.",
       "images": [],
-      "id": 136,
       "slideNumber": null
     },
     {
+      "id": 137,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Phân tử đơn giản nhất cấu tạo nên chất béo (lipid trung tính) gồm hai thành phần nào?",
       "options": [
@@ -4122,10 +4123,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 17 Chương 5: lipid là este/chất chuyển hóa của acid béo, tan trong dung môi hữu cơ, cấu tạo từ glycerol và acid béo (no hoặc chưa no).",
       "images": [],
-      "id": 137,
       "slideNumber": null
     },
     {
+      "id": 138,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Theo Chương 5, nhu cầu năng lượng do LIPID cung cấp đối với các lứa tuổi (sơ sinh, trẻ 1–6 tuổi, người lớn, người cao tuổi, phụ nữ mang thai/cho con bú) là:",
       "options": [
@@ -4152,10 +4153,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 21 Chương 5: càng nhỏ tuổi tỷ lệ năng lượng từ lipid càng cao (sơ sinh 50%), giảm dần ở người cao tuổi (12–15%).",
       "images": [],
-      "id": 138,
       "slideNumber": null
     },
     {
+      "id": 139,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Theo khuyến nghị của Bộ Y tế nêu ở slide 20 Chương 5, năng lượng do lipid cung cấp chiếm khoảng bao nhiêu %, trong đó tỷ lệ lipid thực vật, acid béo no và không no như thế nào?",
       "options": [
@@ -4182,10 +4183,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 20 Chương 5: đảm bảo cân đối acid béo no (≤10% NL) để phòng bệnh tim mạch và xơ vữa động mạch.",
       "images": [],
-      "id": 139,
       "slideNumber": null
     },
     {
+      "id": 140,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Nhận định nào đúng về giá trị dinh dưỡng và tỷ lệ tiêu hóa hấp thu của LIPID thực vật so với lipid động vật?",
       "options": [
@@ -4212,10 +4213,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 22 Chương 5: giá trị dinh dưỡng của lipid phụ thuộc tỷ lệ tiêu hóa hấp thu, hàm lượng acid béo không no và hàm lượng vitamin tan trong béo.",
       "images": [],
-      "id": 140,
       "slideNumber": null
     },
     {
+      "id": 141,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Trong quá trình chiên rán thực phẩm, biện pháp nào KHÔNG ĐÚNG để hạn chế sự biến đổi xấu của dầu mỡ (giảm chất độc hại)?",
       "options": [
@@ -4242,10 +4243,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 25–26 Chương 5: tuyệt đối KHÔNG dùng lẫn chất béo đã qua sử dụng với chất béo mới; cũng không nên làm chín tinh bột trước khi rán.",
       "images": [],
-      "id": 141,
       "slideNumber": null
     },
     {
+      "id": 142,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Một quán ăn thường để chảo dầu ngập nóng suốt cả ngày, châm thêm dầu mới vào dầu cũ đen sẫm để chiên gà. Rủi ro dinh dưỡng – sức khỏe chính là gì?",
       "options": [
@@ -4272,10 +4273,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Đun lâu ở nhiệt độ cao, tiếp xúc oxy và trộn lẫn dầu cũ – mới làm lipid biến tính, tạo gốc tự do và hợp chất gây hại.",
       "images": [],
-      "id": 142,
       "slideNumber": null
     },
     {
+      "id": 143,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Ba yếu tố chính ảnh hưởng đến sự dự trữ lipid trong cơ thể (slide 24 Chương 5) gồm:",
       "options": [
@@ -4302,10 +4303,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Di truyền, trạng thái sinh lý (tuổi, giới, nội tiết) và chế độ ăn quyết định mức độ tích trữ mỡ của cơ thể.",
       "images": [],
-      "id": 143,
       "slideNumber": null
     },
     {
+      "id": 144,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Công thức cấu tạo chung của Glucid (carbohydrate / saccharide) là gì và chiếm bao nhiêu trọng lượng khô của thực vật vs động vật?",
       "options": [
@@ -4332,10 +4333,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 29 Chương 5: glucid là nguồn dự trữ cấu trúc chủ yếu ở thực vật (80–90% khô), ở động vật chỉ ~2%.",
       "images": [],
-      "id": 144,
       "slideNumber": null
     },
     {
+      "id": 145,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Phân loại nhóm Glucid nào sau đây ĐÚNG?",
       "options": [
@@ -4362,10 +4363,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 30 Chương 5 phân chia rất rõ 3 nhóm: đường đơn (mono), đường đôi (di) và glucid phức tạp (poly).",
       "images": [],
-      "id": 145,
       "slideNumber": null
     },
     {
+      "id": 146,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Ngoài chức năng cung cấp năng lượng, Glucid còn có vai trò quan trọng nào sau đây?",
       "options": [
@@ -4392,10 +4393,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 31 Chương 5: glucid tiết kiệm protein, hỗ trợ chuyển hóa lipid (ngừa toan ceton), cung cấp chất xơ và tăng cảm quan món ăn.",
       "images": [],
-      "id": 146,
       "slideNumber": null
     },
     {
+      "id": 147,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Theo Bộ Y tế (slide 33 Chương 5), năng lượng do Glucid cung cấp hằng ngày ở người trưởng thành Việt Nam và ở trẻ em lần lượt nên chiếm khoảng:",
       "options": [
@@ -4422,10 +4423,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 33: Bộ Y tế khuyến nghị glucid chiếm 56–70% tổng NL (trẻ em 60–65%; slide 32 ghi khoảng chung 65–75% tùy lao động).",
       "images": [],
-      "id": 147,
       "slideNumber": null
     },
     {
+      "id": 148,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Lượng glucid nên hấp thụ mỗi ngày theo lưu ý tại slide 34 Chương 5 là bao nhiêu?",
       "options": [
@@ -4452,10 +4453,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 34 Chương 5: chỉ nên hấp thụ khoảng 300–350 g G/ngày, ưu tiên thực phẩm tự nhiên, hạn chế bánh kẹo và nước ngọt có ga.",
       "images": [],
-      "id": 148,
       "slideNumber": null
     },
     {
+      "id": 149,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Một người ăn kiêng cắt sạch toàn bộ tinh bột và đường suốt nhiều ngày xuất hiện run tay, vã mồ hôi, chóng mặt, mệt mỏi và sụt cân. Đây là biểu hiện của:",
       "options": [
@@ -4482,10 +4483,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 33 Chương 5: thiếu glucid gây giảm cân, mệt mỏi và hạ đường huyết (não phụ thuộc mạnh vào glucose).",
       "images": [],
-      "id": 149,
       "slideNumber": null
     },
     {
+      "id": 150,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Một bạn trẻ ít vận động nhưng ngày nào cũng uống 2 ly trà sữa và ăn nhiều bánh ngọt. Dư thừa glucid đơn sẽ dẫn đến hệ quả nào?",
       "options": [
@@ -4512,10 +4513,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 33 Chương 5: thừa glucid sẽ chuyển thành lipid dự trữ gây thừa cân béo phì.",
       "images": [],
-      "id": 150,
       "slideNumber": null
     },
     {
+      "id": 151,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "Khi muốn tăng cường sức khỏe từ nguồn glucid, nên ưu tiên lựa chọn nào theo slide 34?",
       "options": [
@@ -4542,10 +4543,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Thực phẩm giàu glucid tự nhiên (ngũ cốc nguyên hạt, khoai củ, rau quả) cung cấp năng lượng bền vững cùng vitamin, khoáng và chất xơ.",
       "images": [],
-      "id": 151,
       "slideNumber": null
     },
     {
+      "id": 152,
       "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
       "question": "So sánh mật độ năng lượng trên 1 gam: 10 g chất béo so với 10 g tinh bột cung cấp nhiều hơn bao nhiêu kcal?",
       "options": [
@@ -4572,10 +4573,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "10 g lipid = 90 kcal; 10 g tinh bột (glucid) = 40 kcal → lipid nhiều hơn 50 kcal.",
       "images": [],
-      "id": 152,
       "slideNumber": null
     },
     {
+      "id": 153,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Khoa học dinh dưỡng hiện đại phát triển mạnh dựa vào thực nghiệm ban đầu trên đối tượng động vật nào (slide 6 Chương 6)?",
       "options": [
@@ -4602,10 +4603,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 6 Chương 6 nêu rõ thực nghiệm trên động vật nuôi và chuột cống trắng giúp khẳng định tính thiết yếu của các nhóm chất dinh dưỡng.",
       "images": [],
-      "id": 153,
       "slideNumber": null
     },
     {
+      "id": 154,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Điều gì xảy ra với nhu cầu Vitamin B1 khi tăng mạnh tỷ lệ năng lượng từ GLUCID trong khẩu phần ăn?",
       "options": [
@@ -4632,10 +4633,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 6 & 19 Chương 6: khi tăng năng lượng từ glucid thì phải tăng cường vitamin B1 để đảm bảo chuyển hóa bình thường (tránh thiếu B1/Beriberi).",
       "images": [],
-      "id": 154,
       "slideNumber": null
     },
     {
+      "id": 155,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Khi khẩu phần ăn tăng lượng Protein lên quá cao, lượng khoáng chất nào bị tăng bài xuất ra khỏi cơ thể?",
       "options": [
@@ -4662,10 +4663,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Cả Chương 5 và Chương 6 đều nhấn mạnh: khẩu phần tăng protein làm tăng bài xuất canxi ra khỏi cơ thể (nguy cơ loãng xương).",
       "images": [],
-      "id": 155,
       "slideNumber": null
     },
     {
+      "id": 156,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Theo tiêu chuẩn cân đối vitamin trên mỗi 1000 kcal của FAO/WHO (slide 18 Chương 6), mức cần có của vitamin B1, B2 và PP lần lượt là:",
       "options": [
@@ -4692,10 +4693,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 18 Chương 6 (ảnh): trong 1000 kcal cần 0,4 mg vitamin B1; 0,55 mg vitamin B2; 0,6 mg vitamin PP.",
       "images": [],
-      "id": 156,
       "slideNumber": null
     },
     {
+      "id": 157,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Theo mục 'Cân đối về khoáng chất' (slide 19 Chương 6), tỷ lệ Canxi / Photpho (Ca/P) chuẩn cho người bình thường, phụ nữ có thai và phụ nữ cho con bú lần lượt là:",
       "options": [
@@ -4722,10 +4723,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 19 Chương 6: Ca/P bình thường ≥0,7; mang thai ≥1; cho con bú = 1,5; trẻ em = 1–1,5; tỷ số Ca/Mg = 1 / 0,6.",
       "images": [],
-      "id": 157,
       "slideNumber": null
     },
     {
+      "id": 158,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Một bữa ăn của trẻ em đạt tỷ lệ Ca/Mg theo khuyến nghị cân đối khoáng chất ở Chương 6 là bao nhiêu?",
       "options": [
@@ -4752,10 +4753,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 19 Chương 6: tỷ số Ca/Mg trong khẩu phần nên là 1 / 0,6.",
       "images": [],
-      "id": 158,
       "slideNumber": null
     },
     {
+      "id": 159,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Theo slide 17 Chương 6 ('Cân đối về glucid'), tỷ lệ năng lượng từ GLUCID và giới hạn tối đa đối với ĐƯỜNG TINH là bao nhiêu?",
       "options": [
@@ -4782,10 +4783,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 17 Chương 6: Cg chiếm 60–65% năng lượng; đường tinh (đường đơn tự do) không vượt quá 10% tổng năng lượng.",
       "images": [],
-      "id": 159,
       "slideNumber": null
     },
     {
+      "id": 160,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Tỷ lệ cân đối năng lượng chuẩn giữa 3 chất sinh nhiệt P : L : G (slide 16 Chương 6) là:",
       "options": [
@@ -4812,10 +4813,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 16 Chương 6 nêu rõ khoảng cân đối P (12–14% / 12–15%), L (18–30% / 20–25%, <30%), G (56–70% / 60–65%).",
       "images": [],
-      "id": 160,
       "slideNumber": null
     },
     {
+      "id": 161,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "4 chủ đề lớn của nguyên tắc dinh dưỡng hợp lý cho người Việt Nam (slide 9 Chương 6) tập trung vào:",
       "options": [
@@ -4842,10 +4843,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 9 Chương 6 liệt kê 4 trụ cột: đa dạng thực phẩm, bảo vệ chất lượng/VSATTP, đáp ứng đủ năng lượng, rèn luyện thể lực.",
       "images": [],
-      "id": 161,
       "slideNumber": null
     },
     {
+      "id": 162,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "4 lời khuyên bổ sung cho đối tượng đặc thù (slide 13 Chương 6) đề cập đến điều nào?",
       "options": [
@@ -4872,10 +4873,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 13 Chương 6 nêu chính xác 4 lưu ý đặc thù về Fluor (ngừa sâu răng), giảm đường cho trẻ, tăng Ca cho nữ và đảm bảo Fe cho tuổi dậy thì & thai phụ.",
       "images": [],
-      "id": 162,
       "slideNumber": null
     },
     {
+      "id": 163,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Một bé trai 5 tuổi ở vùng nước sinh hoạt thiếu fluor có rất nhiều răng sâu, thích ăn kẹo ngọt mỗi tối. Cần áp dụng lời khuyên đặc thù nào từ Chương 6?",
       "options": [
@@ -4902,10 +4903,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Hạn chế đường tinh + bổ sung fluor hợp lý là biện pháp trực tiếp bảo vệ răng và ngừa sâu răng ở trẻ em.",
       "images": [],
-      "id": 163,
       "slideNumber": null
     },
     {
+      "id": 164,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Theo Tháp Dinh Dưỡng Cân Đối Việt Nam trung bình cho 1 người trưởng thành trong 1 THÁNG (slide 10 Chương 6), mức tiêu thụ muối và đường tối đa là:",
       "options": [
@@ -4932,10 +4933,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Đỉnh tháp dinh dưỡng tháng: <180 g muối (tức <6 g/ngày — ăn hạn chế) và ~500 g đường (ăn ít).",
       "images": [],
-      "id": 164,
       "slideNumber": null
     },
     {
+      "id": 165,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Theo cùng Tháp Dinh Dưỡng Cân Đối 1 tháng (slide 10 Chương 6), định lượng trung bình cho nhóm lương thực, rau và dầu mỡ lần lượt là:",
       "options": [
@@ -4962,10 +4963,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Tháp dinh dưỡng 1 tháng: 12 kg lương thực, 10 kg rau, quả chín theo khả năng, 2,5 kg cá/thủy sản, 1,5 kg thịt, 2 kg đậu phụ, 600 g dầu mỡ/vừng lạc, 500 g đường, <180 g muối.",
       "images": [],
-      "id": 165,
       "slideNumber": null
     },
     {
+      "id": 166,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Theo Tháp Ăn Uống Lành Mạnh của Đại học Harvard (slide 28 Chương 6), tầng NỀN MÓNG dưới cùng quan trọng nhất là gì?",
       "options": [
@@ -4992,10 +4993,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Tháp Harvard đặt tập thể dục hàng ngày & kiểm soát cân nặng làm nền móng; tầng trên là rau quả, chất béo tốt (ô liu, đậu nành...) và ngũ cốc nguyên hạt; đỉnh hạn chế thịt đỏ, ngũ cốc tinh chế, đồ ngọt, muối.",
       "images": [],
-      "id": 166,
       "slideNumber": null
     },
     {
+      "id": 167,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "So sánh với Tháp Ăn Uống Lành Mạnh Harvard, thực phẩm nào nằm ở ĐỈNH tháp ('dùng rất ít')?",
       "options": [
@@ -5022,10 +5023,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Đỉnh tháp Harvard cảnh báo hạn chế tối đa thịt chế biến/thịt đỏ, tinh bột tinh chế, đồ uống có đường và muối để ngừa bệnh mạn tính.",
       "images": [],
-      "id": 167,
       "slideNumber": null
     },
     {
+      "id": 168,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Theo Bảng Hướng dẫn khẩu phần ăn của Hoa Kỳ 1980–1995 (slide 12 Chương 6), nếu người trưởng thành dùng đồ uống có cồn thì mức giới hạn nêu năm 1995 là gì?",
       "options": [
@@ -5052,10 +5053,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Bảng 1 (slide 12 Chương 6): khuyến cáo 1995 nêu nếu dùng đồ uống có cồn thì chỉ dùng lượng nhỏ không quá 2 cốc/ngày.",
       "images": [],
-      "id": 168,
       "slideNumber": null
     },
     {
+      "id": 169,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Theo Bảng thành phần cơ thể của Garrow và cộng sự (2000, slide 24 Chương 6), nhận xét nào ĐÚNG giữa Người trưởng thành (70 kg), Trẻ suy dinh dưỡng (5 kg) và Người béo phì (100 kg)?",
       "options": [
@@ -5082,10 +5083,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Bảng Garrow (2000): Bào thai 20–25w mỡ 0,5%/nước 88%; Người trưởng thành mỡ 17%/nước 60%; Trẻ SDD mỡ 10%/nước 74%; Người béo phì mỡ 35%/nước 47%.",
       "images": [],
-      "id": 169,
       "slideNumber": null
     },
     {
+      "id": 170,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Từ lúc sinh ra đến khi trưởng thành, cân nặng cơ thể con người có thể tăng lên tới khoảng bao nhiêu lần (slide 23 Chương 6)?",
       "options": [
@@ -5112,10 +5113,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 23 Chương 6: từ lúc sinh đến trưởng thành cân nặng tăng đến ~20 lần nhờ nguồn dinh dưỡng thức ăn và nước uống.",
       "images": [],
-      "id": 170,
       "slideNumber": null
     },
     {
+      "id": 171,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Công thức tính chỉ số khối cơ thể BMI là gì (với W tính bằng kg, H tính bằng mét)?",
       "options": [
@@ -5142,10 +5143,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "BMI = cân nặng (kg) chia cho bình phương chiều cao (m): W / H².",
       "images": [],
-      "id": 171,
       "slideNumber": null
     },
     {
+      "id": 172,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Một người trưởng thành nặng 68 kg, cao 1,70 m. Chỉ số BMI là bao nhiêu?",
       "options": [
@@ -5172,10 +5173,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "BMI = 68 / (1,70²) = 68 / 2,89 ≈ 23,53 kg/m².",
       "images": [],
-      "id": 172,
       "slideNumber": null
     },
     {
+      "id": 173,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Cũng người có BMI = 23,5 kg/m² trên, nếu phân loại theo WHO (1995) vs Hội Đái tháo đường châu Á (2000) sẽ cho kết quả khác nhau thế nào?",
       "options": [
@@ -5202,10 +5203,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Điểm cực quan trọng đi thi: người châu Á có ngưỡng thừa cân/béo phì thấp hơn (23–24,9 là thừa cân, ≥25 là béo phì I) để phòng sớm bệnh tim mạch/đái tháo đường.",
       "images": [],
-      "id": 173,
       "slideNumber": null
     },
     {
+      "id": 174,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Một bệnh nhân nặng 90 kg, cao 1,65 m (BMI ≈ 33,1). Phân loại đúng theo WHO (1995) và theo Châu Á (2000) lần lượt là:",
       "options": [
@@ -5232,10 +5233,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "BMI = 90 / 2,7225 ≈ 33,06. Theo WHO 1995 (slide 26): 25–34,9 là béo phì I; theo Châu Á 2000 (slide 27): 30–34,9 là béo phì II.",
       "images": [],
-      "id": 174,
       "slideNumber": null
     },
     {
+      "id": 175,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Theo phân loại WHO (1995, slide 26 Chương 6), người có BMI ≥ 40 thuộc nhóm nào?",
       "options": [
@@ -5262,10 +5263,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "WHO 1995: <16 CED III; 17–18,4 CED II; 18,5–24,9 bình thường; 25–34,9 béo phì I; 35–39,9 béo phì II; ≥40 béo phì III.",
       "images": [],
-      "id": 175,
       "slideNumber": null
     },
     {
+      "id": 176,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Theo phân loại của Hội Đái tháo đường châu Á (2000, slide 27 Chương 6), người có BMI từ 16 đến 16,9 được xếp vào nhóm bệnh lý nào?",
       "options": [
@@ -5292,10 +5293,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Châu Á 2000: <16 gầy III; 16–16,9 gầy II; 17–18,4 gầy I; 18,5–22,9 (slide ghi 19,5–22,9) bình thường; 23–24,9 thừa cân; 25–29,9 béo phì I; 30–34,9 béo phì II; ≥35 béo phì III.",
       "images": [],
-      "id": 176,
       "slideNumber": null
     },
     {
+      "id": 177,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Theo phân loại Hội Đái tháo đường châu Á (2000), một phụ nữ cao 1,55 m nặng 37 kg (BMI ≈ 15,4) thuộc tình trạng nào và nên can thiệp ra sao?",
       "options": [
@@ -5322,10 +5323,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "BMI = 37 / (1,55²) ≈ 15,4 (<16) thuộc gầy độ III (suy dinh dưỡng nặng), cần phục hồi dinh dưỡng bài bản và tầm soát nguyên nhân.",
       "images": [],
-      "id": 177,
       "slideNumber": null
     },
     {
+      "id": 178,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Nhận định nào đúng về khái niệm 'cân đối trong khẩu phần ăn' (Chương 6)?",
       "options": [
@@ -5352,10 +5353,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Slide 14 Chương 6: đủ năng lượng + đủ chất dinh dưỡng cần thiết + cân đối giữa các chất sinh nhiệt, khoáng, vitamin và 4 nhóm thực phẩm.",
       "images": [],
-      "id": 178,
       "slideNumber": null
     },
     {
+      "id": 179,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Cặp câu '6 yêu cầu của bữa ăn hợp lý' (slide 8 Chương 6) bao gồm cả yếu tố tâm lý – xã hội và kinh tế nào?",
       "options": [
@@ -5382,10 +5383,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Bữa ăn hợp lý phải đảm bảo đủ năng lượng, đủ chất, hợp khẩu vị, an toàn vệ sinh, vui vẻ văn minh và hợp túi tiền.",
       "images": [],
-      "id": 179,
       "slideNumber": null
     },
     {
+      "id": 180,
       "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
       "question": "Bốn nhóm thực phẩm cơ bản cần cân đối trong khẩu phần (slide 20 Chương 6) gồm:",
       "options": [
@@ -5412,10 +5413,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Bốn nhóm thực phẩm kinh điển (ô vuông 4 nhóm slide 21): nhóm giàu đạm, giàu béo, giàu đường bột, giàu vitamin & khoáng chất.",
       "images": [],
-      "id": 180,
       "slideNumber": null
     },
     {
+      "id": 181,
       "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
       "question": "Trong tài liệu 'Xây dựng khẩu phần dinh dưỡng' (Đề 2), quy trình chuẩn để lập một khẩu phần ăn gồm mấy bước?",
       "options": [
@@ -5442,10 +5443,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Đề 2 trình bày rõ 6 bước: (1) Xác định nhu cầu năng lượng bữa ăn → (2) Tính % P, L, G từ tỷ lệ → (3) Quy đổi gam P, L, G cho 1000 kcal → (4) Lên thực đơn → (5) Lập bảng chọn phần A/B/C/D → (6) Bổ sung phần thiếu & nhân hệ số hao hụt 1,1.",
       "images": [],
-      "id": 181,
       "slideNumber": null
     },
     {
+      "id": 182,
       "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
       "question": "Ở Đề 2, người nữ lao động trí óc có nhu cầu 2200 kcal/ngày, bữa ăn trưa được tính 50% tổng năng lượng cả ngày. Nhu cầu năng lượng bữa trưa là:",
       "options": [
@@ -5472,10 +5473,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Bước 1 Đề 2: 50% × 2200 kcal = 1100 kcal cho bữa trưa.",
       "images": [],
-      "id": 182,
       "slideNumber": null
     },
     {
+      "id": 183,
       "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
       "question": "Với tỷ lệ P : L : G = 1 : 0,8 : 3 (dùng trong cả Đề 2 và Đề 3), tổng số năng lượng của 1 đơn vị tỷ lệ là bao nhiêu?",
       "options": [
@@ -5502,10 +5503,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "1 × 4 + 0,8 × 9 + 3 × 4 = 4 + 7,2 + 12 = 23,2.",
       "images": [],
-      "id": 183,
       "slideNumber": null
     },
     {
+      "id": 184,
       "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
       "question": "Từ tỷ lệ P : L : G = 1 : 0,8 : 3 (tổng 23,2), tỷ lệ % năng lượng quy ra cho 100 Calo của P, L, G lần lượt là:",
       "options": [
@@ -5532,10 +5533,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "P = 4×100/23,2 = 17,24%; L = 7,2×100/23,2 = 31,03%; G = 12×100/23,2 = 51,72%.",
       "images": [],
-      "id": 184,
       "slideNumber": null
     },
     {
+      "id": 185,
       "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
       "question": "Từ kết quả quy cho 100 Calo (P=17,24%, L=31,03%, G=51,72%), lượng gam P, L, G tương ứng cho 1000 Calo (Bước 3) là:",
       "options": [
@@ -5562,10 +5563,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "P = 172,4 / 4 = 43,1 g; L = 310,3 / 9 = 34,47 g; G = 517,2 / 4 = 129,3 g.",
       "images": [],
-      "id": 185,
       "slideNumber": null
     },
     {
+      "id": 186,
       "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
       "question": "Trong Bước 5 'Lập bảng chọn phần thực phẩm' (Đề 2 & Đề 3), Bảng A chứa nhóm thực phẩm nào?",
       "options": [
@@ -5592,10 +5593,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Trong phương pháp phân bảng Đề 2 & Đề 3: Bảng A là lương thực (gạo, bánh mì, khoai tây).",
       "images": [],
-      "id": 186,
       "slideNumber": null
     },
     {
+      "id": 187,
       "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
       "question": "Trong cùng phương pháp lập bảng của Đề 2 và Đề 3, Bảng B và Bảng C lần lượt là nhóm thực phẩm nào?",
       "options": [
@@ -5622,10 +5623,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Bảng A = lương thực/tinh bột; Bảng B = rau; Bảng C = trái cây/quả; Bảng D = thực phẩm giàu đạm.",
       "images": [],
-      "id": 187,
       "slideNumber": null
     },
     {
+      "id": 188,
       "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
       "question": "Trong bảng thực phẩm Đề 2 và Đề 3, nhóm thực phẩm giàu đạm như thịt heo nạc, thịt bò, thịt gà, cá thát lát, cá chép, đậu phụ, trứng, sữa tươi nằm ở bảng nào?",
       "options": [
@@ -5652,10 +5653,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Bảng D gom toàn bộ nhóm thực phẩm giàu protid động vật và thực vật (đậu phụ, trứng, sữa, thịt, cá, mắm).",
       "images": [],
-      "id": 188,
       "slideNumber": null
     },
     {
+      "id": 189,
       "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
       "question": "Tại Bước 6 (Bổ sung) của Đề 2, khi bảng thực phẩm chính còn thiếu 0,43 g Protid, người lập khẩu phần bù bằng gì và tính như thế nào?",
       "options": [
@@ -5682,10 +5683,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Đề 2: thiếu 0,43 g P bù bằng 0,43 × 13,1 = 5,633 g nước mắm (vì nước mắm cung cấp protid); thiếu G bù bằng đường; thiếu L bù bằng dầu mỡ.",
       "images": [],
-      "id": 189,
       "slideNumber": null
     },
     {
+      "id": 190,
       "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
       "question": "Ở Bước 6 của Đề 2, khi còn thiếu 12,41 g Glucid và 26,09 g Lipid, ta bổ sung lần lượt bằng:",
       "options": [
@@ -5712,10 +5713,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Trong bài tập cân đối khẩu phần chuẩn Đề 2: đường được coi là nguồn cung G thuần (~100%), dầu mỡ là nguồn cung L thuần (~100%).",
       "images": [],
-      "id": 190,
       "slideNumber": null
     },
     {
+      "id": 191,
       "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
       "question": "Tổng năng lượng từ 1000 kcal sau khi cộng bù đủ P, L, G ở Đề 2 đạt 1022 kcal. Để quy sang lượng thực phẩm thực tế cho bữa ăn 1100 kcal (kèm hệ số hao hụt 10% = × 1,1), năng lượng tính toán là:",
       "options": [
@@ -5742,10 +5743,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Đề 2: 1022 × 1,1 = 1124,2 kcal (nhân hệ số 1,1 tương ứng 1100/1000 = 1,1).",
       "images": [],
-      "id": 191,
       "slideNumber": null
     },
     {
+      "id": 192,
       "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
       "question": "Trong Đề 3 xây dựng khẩu phần CẢ NGÀY 2200 kcal/ngày, hệ số nhân từ bảng chuẩn 1000 kcal sang cả ngày 2200 kcal là bao nhiêu?",
       "options": [
@@ -5772,10 +5773,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Tỷ lệ 2200 / 1000 = 2,2 (lưu ý ở Đề 3 cuối bảng nhân hệ số 2,2 cho từng loại thực phẩm thực tế, ví dụ 16 g thịt bò × 2,2 = 35,2 g).",
       "images": [],
-      "id": 192,
       "slideNumber": null
     },
     {
+      "id": 193,
       "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
       "question": "Từ số liệu Đề 3, nếu lượng gạo tẻ quy cho 1000 kcal là 85,4 g và hệ số quy đổi là 2,2, lượng gạo tẻ cần cho CẢ NGÀY 2200 kcal là:",
       "options": [
@@ -5802,10 +5803,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "85,4 g × 2,2 = 187,88 g gạo tẻ/ngày (khớp chính xác cột cuối Đề 3).",
       "images": [],
-      "id": 193,
       "slideNumber": null
     },
     {
+      "id": 194,
       "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
       "question": "Trong bảng Đề 3, tổng năng lượng trước khi nhân 2,2 đạt 1038,672 kcal và bộ chỉ tiêu P, L, G sau khi bổ sung đạt chính xác:",
       "options": [
@@ -5832,10 +5833,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Đề 3 đạt đúng bộ chỉ tiêu 1000 kcal: P = 43,1 g; G = 129,3 g; L = 34,48 g (sau khi bù 5,175 g nước mắm, 11,223 g đường và 18,69 g dầu mỡ).",
       "images": [],
-      "id": 194,
       "slideNumber": null
     },
     {
+      "id": 195,
       "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
       "question": "Giả sử lập khẩu phần tỷ lệ P : L : G = 1 : 0,5 : 4. Tổng số kcal quy ước cho 1 đơn vị tỷ lệ là bao nhiêu?",
       "options": [
@@ -5862,10 +5863,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Áp dụng cùng công thức Đề 2: 1×4 + 0,5×9 + 4×4 = 4 + 4,5 + 16 = 24,5.",
       "images": [],
-      "id": 195,
       "slideNumber": null
     },
     {
+      "id": 196,
       "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
       "question": "Với tỷ lệ P : L : G = 1 : 0,5 : 4 (tổng 24,5), phần trăm năng lượng do LIPID cung cấp là bao nhiêu?",
       "options": [
@@ -5892,10 +5893,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "%L = (0,5 × 9 × 100) / 24,5 = 450 / 24,5 ≈ 18,37%.",
       "images": [],
-      "id": 196,
       "slideNumber": null
     },
     {
+      "id": 197,
       "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
       "question": "Một thực đơn 1000 kcal sau khi chọn xong Bảng A, B, C, D chỉ có 39,1 g Protein (mục tiêu 43,1 g). Cần bổ sung thêm bao nhiêu gam Protid (hoặc quy ra nước mắm theo hệ số 13,1)?",
       "options": [
@@ -5922,10 +5923,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Vận dụng thực tế kết hợp bài tập Đề 2: tính đúng thiếu 4 g P, nhưng vì nước mắm rất mặn (khuyến cáo <180 g muối/tháng), khi thiếu nhiều P cần ưu tiên tăng thực phẩm Bảng D thay vì dồn hết vào nước mắm!",
       "images": [],
-      "id": 197,
       "slideNumber": null
     },
     {
+      "id": 198,
       "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
       "question": "Vì sao trong thực tế xây dựng thực đơn (Đề 2 & Đề 3), người ta phải chọn ĐỦ cả 4 bảng A, B, C, D thay vì chỉ ăn mỗi gạo và dầu mỡ?",
       "options": [
@@ -5952,10 +5953,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Ăn đủ 4 bảng giúp thỏa mãn cả tỷ lệ P:L:G lẫn vi chất, chất xơ, tính đa dạng và khẩu vị.",
       "images": [],
-      "id": 198,
       "slideNumber": null
     },
     {
+      "id": 199,
       "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
       "question": "Xem xét món ăn bữa sáng Đề 3: 'Bánh mì ốp la + sữa bò tươi'. Cách phân loại đúng các nguyên liệu vào Bảng A và Bảng D là:",
       "options": [
@@ -5982,10 +5983,10 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Bánh mì giàu tinh bột (Bảng A); trứng gà và sữa tươi giàu đạm (Bảng D).",
       "images": [],
-      "id": 199,
       "slideNumber": null
     },
     {
+      "id": 200,
       "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
       "question": "Khi xây dựng khẩu phần thực tế cho một người trưởng thành có BMI = 27 (thừa cân/béo phì độ I) đang muốn giảm cân lành mạnh, bước điều chỉnh hợp lý nhất là:",
       "options": [
@@ -6012,8 +6013,566 @@ window.DINHDUONG_DATA = {
       "isMulti": false,
       "explanation": "Nguyên tắc giảm cân an toàn: tạo thâm hụt năng lượng hợp lý, duy trì đủ protein tránh mất cơ, tăng rau củ chất xơ tạo no lâu và tập luyện đều đặn.",
       "images": [],
-      "id": 200,
       "slideNumber": null
+    },
+    {
+      "id": 201,
+      "topic": "1. Dinh dưỡng người",
+      "question": "[Điền khuyết] Theo thống kê của WHO trong Chương 1, tỷ lệ dân số thuộc diện “vừa khỏe vừa bệnh” chiếm khoảng ___ %.",
+      "fillBlank": {
+        "answer": "75",
+        "numericAnswer": 75,
+        "acceptedAnswers": [
+          "75",
+          "75%"
+        ]
+      },
+      "explanation": "Theo slide 13 Chương 1 (WHO): chỉ ~10% dân số thực sự khỏe mạnh, 10–15% mắc bệnh cần can thiệp y tế, và ~75% thuộc diện “vừa khỏe vừa bệnh”."
+    },
+    {
+      "id": 202,
+      "topic": "1. Dinh dưỡng người",
+      "question": "[Điền khuyết] Nhà bác học người Pháp cuối thế kỷ XVIII chứng minh thức ăn bị đốt cháy trong cơ thể, giải phóng CO₂ và sinh nhiệt (đặt nền móng cho việc đo tiêu hao năng lượng) là ___.",
+      "fillBlank": {
+        "answer": "Lavoisier",
+        "acceptedAnswers": [
+          "Lavoisier",
+          "Lavoiser",
+          "Antoine Lavoisier"
+        ]
+      },
+      "explanation": "Slide 20 Chương 1 nêu Lavoisier (1743–1794, slide ghi Lavoiser) là người đặt cơ sở nghiên cứu tiêu hao năng lượng."
+    },
+    {
+      "id": 203,
+      "topic": "1. Dinh dưỡng người",
+      "question": "[Điền khuyết] Danh y Việt Nam (thế kỷ XIV) chia thức ăn thành các loại hàn và nhiệt, với quan điểm “thức ăn là thuốc, thuốc là thức ăn” là ___.",
+      "fillBlank": {
+        "answer": "Tuệ Tĩnh",
+        "acceptedAnswers": [
+          "Tuệ Tĩnh",
+          "Tue Tinh",
+          "Nguyễn Bá Tĩnh"
+        ]
+      },
+      "explanation": "Slide 19 Chương 1 ghi nhận Tuệ Tĩnh (thế kỷ XIV) với quan điểm phân loại thức ăn hàn–nhiệt."
+    },
+    {
+      "id": 204,
+      "topic": "1. Dinh dưỡng người",
+      "question": "[Điền khuyết] Nhà bác học người Nga phát hiện ra các vitamin vào cuối thế kỷ XIX đầu thế kỷ XX là ___.",
+      "fillBlank": {
+        "answer": "Lunin",
+        "acceptedAnswers": [
+          "Lunin",
+          "Nikolai Lunin",
+          "N. Lunin"
+        ]
+      },
+      "explanation": "Slide 20 Chương 1 ghi: tiếp theo Voit, Rubner là sự phát hiện ra các vitamin của nhà bác học người Nga Lunin."
+    },
+    {
+      "id": 205,
+      "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
+      "question": "[Điền khuyết] Theo bài giảng, 1 gam Lipid cung cấp ___ kcal cho cơ thể.",
+      "fillBlank": {
+        "answer": "9",
+        "numericAnswer": 9,
+        "acceptedAnswers": [
+          "9"
+        ]
+      },
+      "explanation": "Slide 10 Chương 2: 1 g Protein = 4 kcal, 1 g Glucid = 4 kcal, 1 g Lipid = 9 kcal."
+    },
+    {
+      "id": 206,
+      "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
+      "question": "[Điền khuyết] Trong 3 chất sinh nhiệt, 1 gam Protein cung cấp ___ kcal cho cơ thể.",
+      "fillBlank": {
+        "answer": "4",
+        "numericAnswer": 4,
+        "acceptedAnswers": [
+          "4"
+        ]
+      },
+      "explanation": "Slide 10 Chương 2: 1 g Protein cung cấp 4 kcal (tương đương Glucid = 4 kcal, thấp hơn Lipid = 9 kcal)."
+    },
+    {
+      "id": 207,
+      "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
+      "question": "[Điền khuyết] Khi nhịn đói, thiếu ăn kéo dài, năng lượng chuyển hóa cơ bản (CHCB) giảm khoảng ___ %.",
+      "fillBlank": {
+        "answer": "50",
+        "numericAnswer": 50,
+        "acceptedAnswers": [
+          "50",
+          "50%"
+        ]
+      },
+      "explanation": "Slide 11 Chương 2: khi nhịn đói, thiếu ăn kéo dài thì CHCB giảm 50%."
+    },
+    {
+      "id": 208,
+      "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
+      "question": "[Điền khuyết] Theo công thức cơ quan bảo hiểm Mỹ: Cân nặng lý tưởng (kg) = 50 + 0,75 × (Chiều cao cm − 150). Một người cao 166 cm có cân nặng lý tưởng là ___ kg.",
+      "fillBlank": {
+        "answer": "62",
+        "numericAnswer": 62,
+        "acceptedAnswers": [
+          "62"
+        ]
+      },
+      "explanation": "50 + 0,75 × (166 − 150) = 50 + 0,75 × 16 = 50 + 12 = 62 kg."
+    },
+    {
+      "id": 209,
+      "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
+      "question": "[Điền khuyết] Trong phân bổ bữa ăn hợp lý hàng ngày, khoảng cách giữa các bữa ăn không nên quá ___ giờ.",
+      "fillBlank": {
+        "answer": "4,5",
+        "numericAnswer": 4.5,
+        "acceptedAnswers": [
+          "4.5",
+          "4,5"
+        ]
+      },
+      "explanation": "Slide 36 Chương 2: khoảng cách giữa các bữa ăn không quá 4,5 giờ; bữa tối ăn trước khi ngủ 2–3 giờ."
+    },
+    {
+      "id": 210,
+      "topic": "2. Nhu cầu năng lượng và cân bằng dinh dưỡng",
+      "question": "[Điền khuyết] Trong điều hòa hóa học về nhu cầu năng lượng, khi tiêm liều nhỏ hormone ___ người ta thấy cảm giác thèm ăn.",
+      "fillBlank": {
+        "answer": "insulin",
+        "acceptedAnswers": [
+          "insulin",
+          "insuline"
+        ]
+      },
+      "explanation": "Slide 30 Chương 2: tiêm liều nhỏ insulin làm giảm đường huyết và kích thích cảm giác thèm ăn."
+    },
+    {
+      "id": 211,
+      "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
+      "question": "[Điền khuyết] Enzyme trong nước bọt giúp phân cắt carbohydrate ngay tại khoang miệng là ___.",
+      "fillBlank": {
+        "answer": "amylase",
+        "acceptedAnswers": [
+          "amylase",
+          "amylaza",
+          "amylase nước bọt",
+          "ptyalin"
+        ]
+      },
+      "explanation": "Slide 11 & 13 Chương 3: amylase nước bọt bắt đầu phân cắt tinh bột/carbohydrate tại miệng (pH ~6,5)."
+    },
+    {
+      "id": 212,
+      "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
+      "question": "[Điền khuyết] Thể tích chứa trung bình của dạ dày được nêu trong bài giảng Chương 3 là ___ ml.",
+      "fillBlank": {
+        "answer": "1200",
+        "numericAnswer": 1200,
+        "acceptedAnswers": [
+          "1200"
+        ]
+      },
+      "explanation": "Slide 15 Chương 3: thể tích dạ dày là 1200 ml; dạ dày sản xuất khoảng 2 lít HCl mỗi ngày."
+    },
+    {
+      "id": 213,
+      "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
+      "question": "[Điền khuyết] Trong dạ dày, thời gian lưu lại của Protein trung bình là ___ giờ.",
+      "fillBlank": {
+        "answer": "6",
+        "numericAnswer": 6,
+        "acceptedAnswers": [
+          "6"
+        ]
+      },
+      "explanation": "Slide 16 Chương 3: glucid lưu 4 giờ, protein lưu 6 giờ, lipid lưu 8 giờ."
+    },
+    {
+      "id": 214,
+      "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
+      "question": "[Điền khuyết] Đoạn giữa và là đoạn dài nhất của ruột non, đảm nhận vai trò hấp thu phần lớn các chất dinh dưỡng, gọi là ___.",
+      "fillBlank": {
+        "answer": "hỗng tràng",
+        "acceptedAnswers": [
+          "hỗng tràng",
+          "hong trang",
+          "jejunum"
+        ]
+      },
+      "explanation": "Slide 18 Chương 3: tá tràng (ngắn nhất, tiêu hóa cuối), hỗng tràng (dài nhất, hấp thu chính), hồi tràng (hấp thu vitamin B12)."
+    },
+    {
+      "id": 215,
+      "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
+      "question": "[Điền khuyết] Nếu duỗi thẳng, chiều dài ruột non nêu trong bài giảng khoảng ___ m.",
+      "fillBlank": {
+        "answer": "7,5",
+        "numericAnswer": 7.5,
+        "acceptedAnswers": [
+          "7.5",
+          "7,5"
+        ]
+      },
+      "explanation": "Slide 20 Chương 3: ruột non dài khoảng 7,5 m, đường kính 2,5 cm, diện tích bề mặt chưa tính lông nhung khoảng 0,6 m²."
+    },
+    {
+      "id": 216,
+      "topic": "3. Quá trình tiêu hóa và hấp thụ thức ăn",
+      "question": "[Điền khuyết] Acid HCl trong dịch vị dạ dày có vai trò diệt khuẩn và kích hoạt tiền enzyme phân cắt protein chuẩn là ___ (lưu ý hiệu đính slide 17).",
+      "fillBlank": {
+        "answer": "pepsin",
+        "acceptedAnswers": [
+          "pepsin",
+          "pepsinogen",
+          "pepsine"
+        ]
+      },
+      "explanation": "Hiệu đính y sinh từ slide 17 Chương 3: ở dạ dày HCl hoạt hóa pepsinogen thành pepsin (trypsin là enzyme của tuyến tụy hoạt động ở tá tràng)."
+    },
+    {
+      "id": 217,
+      "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
+      "question": "[Điền khuyết] Thiếu vitamin C gây bệnh chảy máu chân răng, xuất huyết dưới da còn gọi là bệnh ___ (tên tiếng Anh/Latinh).",
+      "fillBlank": {
+        "answer": "Scorbut",
+        "acceptedAnswers": [
+          "Scorbut",
+          "Scurvy",
+          "hoại huyết",
+          "bệnh hoại huyết"
+        ]
+      },
+      "explanation": "Thiếu vitamin C (tan trong nước, không tích trữ) gây bệnh Scorbut (hoại huyết) với biểu hiện chảy máu chân răng, lâu lành vết thương."
+    },
+    {
+      "id": 218,
+      "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
+      "question": "[Điền khuyết] Bệnh phù thũng, viêm đa dây thần kinh do thiếu Vitamin B1 (thiamin) có tên gọi là ___.",
+      "fillBlank": {
+        "answer": "Beriberi",
+        "acceptedAnswers": [
+          "Beriberi",
+          "Beri-beri",
+          "tê phù",
+          "bệnh tê phù"
+        ]
+      },
+      "explanation": "Slide 6 Chương 4 & bảng bệnh lý: thiếu Vitamin B1 (thiamin) gây bệnh Beriberi (tê phù)."
+    },
+    {
+      "id": 219,
+      "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
+      "question": "[Điền khuyết] Tên hóa học của Vitamin B2 là ___.",
+      "fillBlank": {
+        "answer": "Riboflavin",
+        "acceptedAnswers": [
+          "Riboflavin",
+          "Riboflavine"
+        ]
+      },
+      "explanation": "Slide 13 Chương 4: Vitamin B2 có tên hóa học Riboflavin, dễ bị phá hủy bởi tia tử ngoại và ánh sáng."
+    },
+    {
+      "id": 220,
+      "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
+      "question": "[Điền khuyết] Tên hóa học của Vitamin E (tan trong dầu, chống lão hóa, hỗ trợ sinh sản) là ___.",
+      "fillBlank": {
+        "answer": "Tocopherol",
+        "acceptedAnswers": [
+          "Tocopherol",
+          "α-tocopherol",
+          "alpha-tocopherol"
+        ]
+      },
+      "explanation": "Slide 15 Chương 4: Vitamin E còn gọi là Tocopherol, bền với môi trường acid và kiềm."
+    },
+    {
+      "id": 221,
+      "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
+      "question": "[Điền khuyết] Bệnh Pellagra (3D: viêm da, tiêu chảy, sa sút trí tuệ) do thiếu Vitamin PP, còn gọi là Vitamin ___.",
+      "fillBlank": {
+        "answer": "B3",
+        "acceptedAnswers": [
+          "B3",
+          "niacin",
+          "nicotinamide",
+          "vitamin B3",
+          "PP"
+        ]
+      },
+      "explanation": "Pellagra do thiếu Vitamin B3 (PP/niacin). Vitamin này thuộc nhóm tan trong nước."
+    },
+    {
+      "id": 222,
+      "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
+      "question": "[Điền khuyết] Khoáng chất thiết yếu tạo hormone tuyến giáp thyroxine và triiodothyronine (thiếu gây bướu cổ) là ___.",
+      "fillBlank": {
+        "answer": "Iốt",
+        "acceptedAnswers": [
+          "Iốt",
+          "Iot",
+          "Iodine",
+          "Iod",
+          "I"
+        ]
+      },
+      "explanation": "Slide 26 Chương 4: Iốt là nguyên liệu tổng hợp hormone tuyến giáp thyroxine (T4) và triiodothyronine (T3); thiếu gây bướu cổ và chậm phát triển trí tuệ."
+    },
+    {
+      "id": 223,
+      "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
+      "question": "[Điền khuyết] Trong cơ thể, khoảng ___ phần trăm (viết dạng phân số, ví dụ 1/3) lượng sắt nằm trong hemoglobin của hồng cầu.",
+      "fillBlank": {
+        "answer": "2/3",
+        "acceptedAnswers": [
+          "2/3",
+          "66,7%",
+          "67%"
+        ]
+      },
+      "explanation": "Slide 25 Chương 4: 2/3 lượng sắt ở hemoglobin (sắc tố hồng cầu), 1/3 còn lại dự trữ trong gan."
+    },
+    {
+      "id": 224,
+      "topic": "4. Vitamin, chất khoáng, vi lượng và bệnh lý",
+      "question": "[Điền khuyết] Thiếu Vitamin A kéo dài gây quáng gà và bệnh lý đặc trưng ở mắt là ___ (hai từ tiếng Việt).",
+      "fillBlank": {
+        "answer": "khô mắt",
+        "acceptedAnswers": [
+          "khô mắt",
+          "kho mat",
+          "xerophthalmia",
+          "bệnh khô mắt"
+        ]
+      },
+      "explanation": "Slide 6 & 18 Chương 4: Vitamin A ảnh hưởng đến thị giác và biểu mô; thiếu gây quáng gà, khô mắt."
+    },
+    {
+      "id": 225,
+      "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
+      "question": "[Điền khuyết] Trong cấu trúc nguyên tố của Protein (C 50%, H 7%, O 23%), nguyên tố Nitơ (N) chiếm tỷ lệ ổn định khoảng ___ %.",
+      "fillBlank": {
+        "answer": "16",
+        "numericAnswer": 16,
+        "acceptedAnswers": [
+          "16",
+          "16%"
+        ]
+      },
+      "explanation": "Slide 6 Chương 5: cấu trúc protein gồm C 50%, H 7%, O 23%, N 16%. Vì N ổn định nên người ta suy ra lượng protein từ lượng N đo được (hệ số 6,25)."
+    },
+    {
+      "id": 226,
+      "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
+      "question": "[Điền khuyết] Theo đề nghị của WHO/FAO, nhu cầu Protein an toàn cho người trưởng thành (nam và nữ) là ___ g/kg thể trọng/ngày.",
+      "fillBlank": {
+        "answer": "0,75",
+        "numericAnswer": 0.75,
+        "acceptedAnswers": [
+          "0.75",
+          "0,75"
+        ]
+      },
+      "explanation": "Slide 9 Chương 5: WHO/FAO đề nghị 0,75 g/kg; tối thiểu thống nhất là 1 g/kg; thực tế khẩu phần người Việt Nam là 1,25 g/kg."
+    },
+    {
+      "id": 227,
+      "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
+      "question": "[Điền khuyết] Trong tổng số 20 loại acid amin cấu tạo protein, có ___ loại acid amin thiết yếu (cơ thể không tự tổng hợp được).",
+      "fillBlank": {
+        "answer": "9",
+        "numericAnswer": 9,
+        "acceptedAnswers": [
+          "9"
+        ]
+      },
+      "explanation": "Slide 12 Chương 5: có 20 loại acid amin khác nhau, trong đó 9 loại thiết yếu phải lấy từ thực phẩm."
+    },
+    {
+      "id": 228,
+      "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
+      "question": "[Điền khuyết] Ăn thừa Protein kéo dài làm tăng acid uric máu, dễ gây bệnh khớp đặc trưng gọi là bệnh ___.",
+      "fillBlank": {
+        "answer": "gout",
+        "acceptedAnswers": [
+          "gout",
+          "gút",
+          "gut",
+          "bệnh gout",
+          "bệnh gút"
+        ]
+      },
+      "explanation": "Slide 10 Chương 5: thừa protein làm tích mỡ dự trữ, béo phì, tim mạch, ung thư đại tràng, bệnh gout và tăng đào thải canxi."
+    },
+    {
+      "id": 229,
+      "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
+      "question": "[Điền khuyết] Với trẻ sơ sinh, lipid cung cấp khoảng ___ % tổng năng lượng khẩu phần.",
+      "fillBlank": {
+        "answer": "50",
+        "numericAnswer": 50,
+        "acceptedAnswers": [
+          "50",
+          "50%"
+        ]
+      },
+      "explanation": "Slide 21 Chương 5: nhu cầu lipid theo năng lượng ở trẻ sơ sinh ~50%, trẻ 1–6 tuổi 15–25%, người lớn 15–25%, người cao tuổi 12–15%."
+    },
+    {
+      "id": 230,
+      "topic": "5. Chức năng các chất sinh nhiệt (P, L, G) và bệnh lý",
+      "question": "[Điền khuyết] Trong khẩu phần ăn khuyến nghị (Bộ Y tế), lượng acid béo no không được vượt quá ___ % tổng năng lượng khẩu phần.",
+      "fillBlank": {
+        "answer": "10",
+        "numericAnswer": 10,
+        "acceptedAnswers": [
+          "10",
+          "10%"
+        ]
+      },
+      "explanation": "Slide 20 Chương 5: acid béo no không vượt quá 10%, acid béo chưa no chiếm 4–10% năng lượng khẩu phần."
+    },
+    {
+      "id": 231,
+      "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
+      "question": "[Điền khuyết] Một người nặng 60 kg, cao 1,60 m có chỉ số BMI bằng ___ (làm tròn 2 chữ số thập phân).",
+      "fillBlank": {
+        "answer": "23,44",
+        "numericAnswer": 23.44,
+        "acceptedAnswers": [
+          "23.44",
+          "23,44"
+        ]
+      },
+      "explanation": "BMI = W / H² = 60 / (1,6 × 1,6) = 60 / 2,56 ≈ 23,44 kg/m² (thuộc nhóm Thừa cân theo phân loại châu Á 2000: 23–24,9)."
+    },
+    {
+      "id": 232,
+      "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
+      "question": "[Điền khuyết] Theo phân loại Hội Đái tháo đường châu Á (2000), người có BMI từ 23 đến 24,9 được xếp vào nhóm ___.",
+      "fillBlank": {
+        "answer": "thừa cân",
+        "acceptedAnswers": [
+          "thừa cân",
+          "thua can",
+          "overweight"
+        ]
+      },
+      "explanation": "Slide 27 Chương 6: châu Á (2000): <16 gầy độ III, 16–16,9 gầy độ II, 17–18,4 gầy độ I, 19,5–22,9 bình thường, 23–24,9 thừa cân, 25–29,9 béo phì độ I."
+    },
+    {
+      "id": 233,
+      "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
+      "question": "[Điền khuyết] Theo phân loại WHO (1995), ngưỡng BMI tối thiểu được xếp vào Béo phì độ III là BMI ≥ ___.",
+      "fillBlank": {
+        "answer": "40",
+        "numericAnswer": 40,
+        "acceptedAnswers": [
+          "40"
+        ]
+      },
+      "explanation": "Slide 26 Chương 6 (WHO 1995): ≥40 béo phì độ III (khác phân loại châu Á 2000 là ≥35)."
+    },
+    {
+      "id": 234,
+      "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
+      "question": "[Điền khuyết] Theo 10 lời khuyên dinh dưỡng hợp lý đến năm 2020 (Viện Dinh dưỡng Quốc gia), nên cho trẻ bú mẹ hoàn toàn trong ___ tháng đầu đời.",
+      "fillBlank": {
+        "answer": "6",
+        "numericAnswer": 6,
+        "acceptedAnswers": [
+          "6"
+        ]
+      },
+      "explanation": "Slide 30 Chương 6: lời khuyên số 8 — bú mẹ hoàn toàn trong 6 tháng đầu và tiếp tục bú mẹ đến 24 tháng."
+    },
+    {
+      "id": 235,
+      "topic": "6. Dinh dưỡng cân đối, tháp dinh dưỡng và phân loại BMI",
+      "question": "[Điền khuyết] Trong trường hợp BMI < 18,5 kéo dài do thiếu ăn theo phân loại WHO (1995), tình trạng thiếu năng lượng trường diễn được viết tắt bằng 3 chữ cái tiếng Anh là ___.",
+      "fillBlank": {
+        "answer": "CED",
+        "acceptedAnswers": [
+          "CED",
+          "C.E.D",
+          "C.E.D."
+        ]
+      },
+      "explanation": "Slide 26 Chương 6: C.E.D (Chronic Energy Deficiency) — thiếu năng lượng trường diễn độ I/II/III."
+    },
+    {
+      "id": 236,
+      "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
+      "question": "[Điền khuyết] Theo tài liệu “Xây dựng khẩu phần dinh dưỡng” (Đề 2 & Đề 3), quy trình lập khẩu phần gồm ___ bước.",
+      "fillBlank": {
+        "answer": "6",
+        "numericAnswer": 6,
+        "acceptedAnswers": [
+          "6"
+        ]
+      },
+      "explanation": "Quy trình chuẩn gồm 6 bước: xác định nhu cầu NL → tỷ lệ P:L:G → quy ra gam cho 1000 kcal → chọn bảng A/B/C/D → bổ sung → nhân hệ số quy đổi."
+    },
+    {
+      "id": 237,
+      "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
+      "question": "[Điền khuyết] Với tỷ lệ P : L : G = 1 : 0,8 : 3 (dùng trong Đề 2 & Đề 3), tổng năng lượng của 1 đơn vị tỷ lệ là ___ kcal.",
+      "fillBlank": {
+        "answer": "23,2",
+        "numericAnswer": 23.2,
+        "acceptedAnswers": [
+          "23.2",
+          "23,2"
+        ]
+      },
+      "explanation": "1×4 + 0,8×9 + 3×4 = 4 + 7,2 + 12 = 23,2 kcal."
+    },
+    {
+      "id": 238,
+      "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
+      "question": "[Điền khuyết] Trong Đề 3 xây dựng khẩu phần cả ngày 2200 kcal/ngày, hệ số nhân từ bảng chuẩn 1000 kcal sang cả ngày là ___.",
+      "fillBlank": {
+        "answer": "2,2",
+        "numericAnswer": 2.2,
+        "acceptedAnswers": [
+          "2.2",
+          "2,2"
+        ]
+      },
+      "explanation": "2200 / 1000 = 2,2."
+    },
+    {
+      "id": 239,
+      "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
+      "question": "[Điền khuyết] Trong Bước 5 “Lập bảng chọn phần thực phẩm” (Đề 2 & Đề 3), nhóm thực phẩm giàu đạm (thịt, cá, trứng, sữa, đậu phụ) nằm ở Bảng ___.",
+      "fillBlank": {
+        "answer": "D",
+        "acceptedAnswers": [
+          "D",
+          "bảng D",
+          "bang D"
+        ]
+      },
+      "explanation": "Bảng A: ngũ cốc/khoai củ; Bảng B: rau củ; Bảng C: trái cây; Bảng D: thực phẩm giàu đạm (thịt, cá, trứng, sữa, đậu phụ)."
+    },
+    {
+      "id": 240,
+      "topic": "7. Xây dựng khẩu phần dinh dưỡng (6 bước)",
+      "question": "[Điền khuyết] Trong Bước 6 (Bổ sung) của Đề 2, để bù 1 g Protid còn thiếu bằng nước mắm, người lập khẩu phần nhân với hệ số quy đổi ___ g nước mắm.",
+      "fillBlank": {
+        "answer": "13,1",
+        "numericAnswer": 13.1,
+        "acceptedAnswers": [
+          "13.1",
+          "13,1"
+        ]
+      },
+      "explanation": "Đề 2 Bước 6: thiếu 0,43 g Protid → 0,43 × 13,1 = 5,633 g nước mắm."
     }
   ]
 };
