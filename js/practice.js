@@ -9,6 +9,7 @@
   let clusterIndex = 0, recallStreaks = {};
   let pickerClusterIndex = 0;
   let selectedKeys = new Set(), graded = false, wasRevealed = false, lastCorrect = false;
+  let practiceFlipped = false;
   let optionCache = new Map(), autoNextTimer = null, fcDeck = [], fcIndex = 0;
 
   function clearAutoNext() {
@@ -19,6 +20,8 @@
     clearAutoNext();
     selectedKeys = new Set();
     graded = wasRevealed = lastCorrect = false;
+    practiceFlipped = false;
+    syncPracticeFlip();
     SWTApp.conceptHelper?.resetConceptBox(
       SWTApp.utils.byId('practice-concept-btn'),
       SWTApp.utils.byId('practice-concept-box')
@@ -586,7 +589,7 @@
       setText('practice-stem', 'Không có câu hỏi nào khớp bộ lọc hiện tại.');
       ['practice-multi-badge', 'practice-submit-multi-btn', 'practice-feedback'].forEach((id) => setHidden(id, true));
       setHidden('practice-knowledge-wrap', true);
-      setHidden('practice-flip-options-btn', true);
+      setHidden('practice-flip-hint', true);
       optsEl.hidden = true;
       renderImages(byId('practice-images'), []);
       setDisabledList(actionIds, true);
@@ -595,6 +598,7 @@
     }
 
     setDisabledList(actionIds, false);
+    setHidden('practice-flip-hint', false);
     const q = deck[index], rec = SWTApp.storage.getRecord(q.id), correctSet = new Set(q.correctKeys || []);
     const slotIdx = clusterSlotOf(q.id);
     const displayStep = (slotIdx >= 0 ? slotIdx : index) + 1;
@@ -631,10 +635,6 @@
       );
     }
     optsEl.hidden = false;
-    const flipButton = byId('practice-flip-options-btn');
-    if (flipButton) {
-      flipButton.hidden = graded || Boolean(q.fillBlank);
-    }
     if (byId('practice-reveal-btn')) byId('practice-reveal-btn').disabled = graded;
     updateQuickControls(q);
 
@@ -670,6 +670,21 @@
 
     if (byId('practice-prev-btn')) byId('practice-prev-btn').disabled = index <= 0;
     if (byId('practice-next-btn')) byId('practice-next-btn').disabled = false;
+    const backAnswers = byId('practice-back-answers');
+    backAnswers.replaceChildren();
+    setRichText('practice-back-question', q.question);
+    if (graded) {
+      const answers = q.fillBlank
+        ? [q.fillBlank.answer]
+        : q.options.filter((option) => correctSet.has(option.key)).map((option) => option.key + '. ' + option.text);
+      answers.forEach((answer) => {
+        const line = el('div', 'practice-back-answer');
+        SWTApp.utils.renderRichText(line, answer);
+        backAnswers.appendChild(line);
+      });
+    }
+    setText('practice-back-explanation', graded ? q.explanation : '');
+    syncPracticeFlip();
     updateClusterProgress();
   }
 
@@ -712,9 +727,28 @@
     }
   }
 
+  function syncPracticeFlip() {
+    const { byId } = SWTApp.utils;
+    byId('practice-flip-inner')?.classList.toggle('is-flipped', practiceFlipped);
+    const front = byId('practice-front');
+    const back = byId('practice-back');
+    if (front && back) {
+      front.inert = practiceFlipped;
+      back.inert = !practiceFlipped;
+      front.setAttribute('aria-hidden', String(practiceFlipped));
+      back.setAttribute('aria-hidden', String(!practiceFlipped));
+    }
+    byId('practice-flip-hint')?.setAttribute('aria-pressed', String(practiceFlipped));
+  }
+
   function flipPracticeCard() {
-    if (deck.length === 0 || graded) return false;
-    revealCurrent();
+    if (deck.length === 0) return false;
+    clearAutoNext();
+    if (!graded) revealCurrent();
+    else {
+      practiceFlipped = !practiceFlipped;
+      syncPracticeFlip();
+    }
     return true;
   }
 
@@ -732,7 +766,9 @@
 
   function revealCurrent() {
     clearAutoNext();
-    if (graded || deck.length === 0) return;
+    if (deck.length === 0) return;
+    practiceFlipped = true;
+    if (graded) { syncPracticeFlip(); return; }
     graded = wasRevealed = true;
     lastCorrect = false;
     SWTApp.storage.markRevealed(deck[index].id);
@@ -1083,7 +1119,18 @@
       byId('practice-prev-btn')?.addEventListener('click', () => goPractice(-1));
       byId('practice-next-btn')?.addEventListener('click', () => goPractice(1));
       byId('practice-reveal-btn')?.addEventListener('click', revealCurrent);
-      byId('practice-flip-options-btn')?.addEventListener('click', flipPracticeCard);
+      byId('practice-flip-hint')?.addEventListener('click', flipPracticeCard);
+      const practiceCard = byId('practice-question-card');
+      let pointerStart = null;
+      practiceCard?.addEventListener('pointerdown', (event) => {
+        pointerStart = { x: event.clientX, y: event.clientY };
+      });
+      practiceCard?.addEventListener('click', (event) => {
+        if (event.target.closest('button, input, select, textarea, a, label, form, summary, [contenteditable], .q-concept-box, .practice-knowledge-wrap, .practice-quick-controls')) return;
+        if (pointerStart && Math.hypot(event.clientX - pointerStart.x, event.clientY - pointerStart.y) > 12) return;
+        if (window.getSelection()?.toString().trim()) return;
+        flipPracticeCard();
+      });
       byId('practice-star-btn')?.addEventListener('click', () => this.toggleStar());
       byId('practice-concept-btn')?.addEventListener('click', () => {
         clearAutoNext();

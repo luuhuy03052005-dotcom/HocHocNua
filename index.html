@@ -16,7 +16,7 @@
   <title>Học tập 123 — Ôn tập và thi thử</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="css/tokens.css?v=multi-course-49">
-  <link rel="stylesheet" href="css/app.css?v=multi-course-50">
+  <link rel="stylesheet" href="css/app.css?v=multi-course-51">
   <script defer src="data/questions.js?v=multi-course-49"></script>
   <script defer src="data/questions-ssg105.js?v=multi-course-49"></script>
   <script defer src="data/questions-prj301.js?v=multi-course-49"></script>
@@ -30,7 +30,7 @@
   <script defer src="js/storage.js?v=multi-course-50"></script>
   <script defer src="js/custom-sets.js?v=multi-course-49"></script>
   <script defer src="js/concept-helper.js?v=multi-course-49"></script>
-  <script defer src="js/practice.js?v=multi-course-50"></script>
+  <script defer src="js/practice.js?v=multi-course-51"></script>
   <script defer src="js/exam.js?v=multi-course-50"></script>
   <script defer src="js/keyword.js?v=multi-course-50"></script>
   <script defer src="js/study.js?v=multi-course-49"></script>
@@ -148,7 +148,7 @@
         </section>
         </div>
 
-        <article id="practice-question-card" class="card" aria-label="Câu hỏi luyện tập" aria-roledescription="Thẻ câu hỏi có thể vuốt trái hoặc phải">
+        <article id="practice-question-card" class="card" aria-label="Câu hỏi luyện tập" aria-roledescription="Thẻ câu hỏi có thể lật và vuốt">
           <div class="question-meta">
             <span id="practice-counter" class="counter-pill">0 / 0</span>
             <span id="practice-slide-badge" class="badge">Slide -</span>
@@ -165,10 +165,12 @@
               </button>
             </div>
           </div>
+          <div class="practice-flip-scene">
+          <div id="practice-flip-inner" class="practice-flip-inner">
+          <div id="practice-front" class="practice-flip-face practice-flip-front">
           <div id="practice-stem" class="question-stem">Đang tải bộ câu hỏi...</div>
           <div id="practice-images" class="question-images" hidden></div>
           <div id="practice-concept-box" class="q-concept-box" hidden></div>
-          <button type="button" id="practice-flip-options-btn" class="practice-flip-options-btn" aria-controls="practice-feedback">Lật flashcard · xem đáp án đúng</button>
           <div id="practice-options" class="options-list" role="group" aria-label="Các lựa chọn trả lời"></div>
           <div><button type="button" id="practice-submit-multi-btn" class="btn btn-primary" hidden>Chốt đáp án (Enter)</button></div>
           <div id="practice-feedback" class="feedback-box" role="status" aria-live="polite" hidden></div>
@@ -178,6 +180,16 @@
             </button>
             <div id="practice-knowledge-panel" class="practice-knowledge-panel" hidden></div>
           </section>
+          </div>
+          <div id="practice-back" class="practice-flip-face practice-flip-back" aria-hidden="true" inert>
+            <h3 class="practice-back-title">Đáp án đúng</h3>
+            <div id="practice-back-question" class="practice-back-question"></div>
+            <div id="practice-back-answers" class="practice-back-answers"></div>
+            <p id="practice-back-explanation" class="feedback-explanation"></p>
+          </div>
+          </div>
+          </div>
+          <button type="button" id="practice-flip-hint" class="practice-flip-hint" aria-controls="practice-flip-inner" aria-pressed="false">👆nhấn để lật</button>
           <div class="practice-quick-controls" aria-label="Điều khiển trả lời nhanh">
             <button type="button" id="practice-prev-btn" class="quick-nav-btn" aria-label="Câu trước" title="Câu trước (mũi tên trái)">←</button>
             <div class="practice-answer-keys" role="group" aria-label="Chọn nhanh đáp án">
