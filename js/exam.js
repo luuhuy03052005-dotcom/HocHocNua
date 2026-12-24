@@ -16,6 +16,7 @@
   let rangeEnd = 1;
   let orderedPool = [];
   let lastExamQId = null;
+  let activeReviewCtx = null;
 
   function isRandomEnabled() {
     return Boolean(SWTApp.utils.byId('exam-random-questions')?.checked);
@@ -379,6 +380,7 @@
       b.addEventListener('click', () => { currentIdx = idx; renderExamActive(); });
       palEl.appendChild(b);
     });
+    SWTApp.aiChat?.syncContext?.();
   }
 
   function submitExam() {
@@ -416,8 +418,30 @@
         cBtn.setAttribute('aria-expanded', 'false');
         cBtn.title = 'Xem khái niệm & kiến thức câu này';
         cBtn.append(el('span', 'q-concept-icon', '?'), el('span', '', 'Kiến thức'));
+        const aiBtn = el('button', 'btn btn-ghost btn-sm q-ai-btn', '🤖 Hỏi AI');
+        aiBtn.type = 'button';
+        aiBtn.title = 'Mở AI Tutor phân tích câu này';
+        const reviewCtx = {
+          source: 'exam-review',
+          question: q,
+          status: ok ? 'correct' : 'wrong',
+          selectedKeys: Array.from(sel),
+          graded: true,
+          isRight: ok,
+          examIndex: idx + 1,
+          examTotal: examQs.length
+        };
+        aiBtn.addEventListener('click', () => {
+          activeReviewCtx = reviewCtx;
+          SWTApp.aiChat?.setExamReviewQuestion?.(reviewCtx, true);
+        });
+        card.addEventListener('click', (ev) => {
+          if (ev.target.closest('button')) return;
+          activeReviewCtx = reviewCtx;
+          SWTApp.aiChat?.setExamReviewQuestion?.(reviewCtx, false);
+        });
         const metaActions = el('div', 'question-meta-actions');
-        metaActions.appendChild(cBtn);
+        metaActions.append(cBtn, aiBtn);
         head.append(
           el('span', 'badge ' + (ok ? 'badge-success' : 'badge-danger'), 'Câu ' + (idx + 1) + ' — ' + statusText),
           el('span', 'badge', q.slideNumber ? 'Slide ' + q.slideNumber : '#' + q.id),
@@ -481,10 +505,12 @@
 
     const retryBtn = byId('exam-retry-wrong-btn');
     if (retryBtn) { retryBtn.hidden = lastWrongIds.length === 0; retryBtn.textContent = 'Luyện ngay ' + lastWrongIds.length + ' câu sai'; }
+    activeReviewCtx = null;
     SWTApp.practice?.refreshAll();
     renderBank();
     setHidden('exam-active', true);
     setHidden('exam-result', false);
+    SWTApp.aiChat?.syncContext?.();
   }
 
   function renderBank() {
@@ -673,7 +699,7 @@
           showDistinction: graded
         });
       });
-      byId('exam-new-btn')?.addEventListener('click', () => { stopTimer(); setHidden('exam-active', true); setHidden('exam-result', true); setHidden('exam-setup', false); });
+      byId('exam-new-btn')?.addEventListener('click', () => { stopTimer(); activeReviewCtx = null; setHidden('exam-active', true); setHidden('exam-result', true); setHidden('exam-setup', false); SWTApp.aiChat?.syncContext?.(); });
       byId('exam-retry-wrong-btn')?.addEventListener('click', () => { if (lastWrongIds.length > 0) { SWTApp.practice?.startRetrySet(lastWrongIds); SWTApp.app?.selectTab('tab-practice'); } });
       byId('bank-search-input')?.addEventListener('input', renderBank);
       byId('bank-topic-select')?.addEventListener('change', renderBank);
@@ -688,6 +714,36 @@
     refreshBank: renderBank,
     startWithQuestions: startExamWithQuestions,
     onTabActivated(tabId) { if (tabId === 'tab-bank') renderBank(); },
+    getActiveContext() {
+      const { byId } = SWTApp.utils;
+      const activeEl = byId('exam-active');
+      if (activeEl && !activeEl.hidden) {
+        const q = examQs[currentIdx] || null;
+        if (!q) return { source: 'exam-active', question: null, status: 'free' };
+        const sel = answers.get(q.id) || new Set();
+        const graded = isQuestionGradedInActiveExam(q, sel);
+        const isRight = graded && SWTApp.utils.isCorrectAnswer(q, sel);
+        let status = 'exam';
+        if (graded) status = isRight ? 'correct' : 'wrong';
+        else if (sel.size > 0) status = 'selected';
+        return {
+          source: 'exam-active',
+          question: q,
+          status,
+          selectedKeys: Array.from(sel),
+          graded,
+          isRight,
+          flagged: flagged.has(q.id),
+          examIndex: currentIdx + 1,
+          examTotal: examQs.length
+        };
+      }
+      const resEl = byId('exam-result');
+      if (resEl && !resEl.hidden && activeReviewCtx) {
+        return { ...activeReviewCtx };
+      }
+      return { source: 'exam-setup', question: null, status: 'free' };
+    },
     isActive: () => Boolean(SWTApp.utils.byId('exam-active') && !SWTApp.utils.byId('exam-active').hidden),
     selectByNumber(n) { const o = examQs[currentIdx]?.options?.[n - 1]; if (o) { selectExamOption(o.key); return true; } return false; },
     selectByLetter(c) { const o = examQs[currentIdx]?.options?.find((x) => x.key.toUpperCase() === c); if (o) { selectExamOption(o.key); return true; } return false; },

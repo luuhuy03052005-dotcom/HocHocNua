@@ -15,27 +15,29 @@
   </script>
   <title>Học tập 123 — Ôn tập và thi thử</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="css/tokens.css?v=multi-course-49">
-  <link rel="stylesheet" href="css/app.css?v=multi-course-51">
+  <link rel="stylesheet" href="css/tokens.css?v=multi-course-55">
+  <link rel="stylesheet" href="css/app.css?v=multi-course-55">
   <script defer src="data/questions.js?v=multi-course-49"></script>
   <script defer src="data/questions-ssg105.js?v=multi-course-49"></script>
   <script defer src="data/questions-prj301.js?v=multi-course-49"></script>
   <script defer src="data/questions-wdu203c.js?v=multi-course-49"></script>
+  <script defer src="data/questions-dinhduong.js?v=multi-course-55"></script>
   <script defer src="data/study-wdu203c.js?v=multi-course-49"></script>
   <script defer src="data/study-ssg105.js?v=multi-course-49"></script>
   <script defer src="data/study-ssg105-extra.js?v=multi-course-49"></script>
   <script defer src="data/study-ssg105-recall.js?v=multi-course-49"></script>
   <script defer src="data/study-prj301.js?v=multi-course-49"></script>
   <script defer src="data/study-swt301.js?v=multi-course-49"></script>
-  <script defer src="js/storage.js?v=multi-course-50"></script>
+  <script defer src="js/storage.js?v=multi-course-55"></script>
   <script defer src="js/custom-sets.js?v=multi-course-49"></script>
   <script defer src="js/concept-helper.js?v=multi-course-49"></script>
-  <script defer src="js/practice.js?v=multi-course-51"></script>
-  <script defer src="js/exam.js?v=multi-course-50"></script>
+  <script defer src="js/practice.js?v=multi-course-55"></script>
+  <script defer src="js/exam.js?v=multi-course-55"></script>
   <script defer src="js/keyword.js?v=multi-course-50"></script>
   <script defer src="js/study.js?v=multi-course-49"></script>
-  <script defer src="js/notes.js?v=multi-course-49"></script>
-  <script defer src="js/app.js?v=multi-course-50"></script>
+  <script defer src="js/notes.js?v=multi-course-55"></script>
+  <script defer src="js/ai-chat.js?v=multi-course-55"></script>
+  <script defer src="js/app.js?v=multi-course-55"></script>
 </head>
 <body>
   <header class="topbar">
@@ -1922,6 +1924,96 @@
     <input type="text" id="fn-title-input" class="fn-title-input" placeholder="Tiêu đề ghi chú..." autocomplete="off">
 
     <div id="fn-editor" class="fn-editor" contenteditable="true" spellcheck="false" data-placeholder="Gõ ghi chú... (Mẹo: gõ - rồi bấm cách để tự tạo gạch đầu dòng)"></div>
+  </aside>
+
+  <!-- BONG BÓNG & KHUNG CHATBOX AI NỔI (GEMINI API - BYOK) -->
+  <button type="button" id="ai-bubble" class="ai-bubble" aria-label="Mở AI Tutor (Kéo để di chuyển)" title="AI Tutor (Bấm để mở · Kéo để di chuyển)">
+    <svg class="ai-bubble-icon" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3z"/>
+      <path d="M19 16l.9 2.1L22 19l-2.1.9L19 22l-.9-2.1L16 19l2.1-.9L19 16z"/>
+    </svg>
+    <span id="ai-bubble-dot" class="ai-bubble-dot" aria-hidden="true"></span>
+  </button>
+
+  <aside id="ai-panel" class="ai-panel" aria-label="Khung chat AI Tutor" hidden>
+    <div class="ai-resize-handle ai-resize-n" data-ai-resize="n" aria-hidden="true"></div>
+    <div class="ai-resize-handle ai-resize-s" data-ai-resize="s" aria-hidden="true"></div>
+    <div class="ai-resize-handle ai-resize-e" data-ai-resize="e" aria-hidden="true"></div>
+    <div class="ai-resize-handle ai-resize-w" data-ai-resize="w" aria-hidden="true"></div>
+    <div class="ai-resize-handle ai-resize-ne" data-ai-resize="ne" aria-hidden="true"></div>
+    <div class="ai-resize-handle ai-resize-nw" data-ai-resize="nw" aria-hidden="true"></div>
+    <div class="ai-resize-handle ai-resize-se" data-ai-resize="se" aria-hidden="true" title="Kéo để chỉnh kích thước tự do"></div>
+    <div class="ai-resize-handle ai-resize-sw" data-ai-resize="sw" aria-hidden="true"></div>
+
+    <header id="ai-drag-handle" class="ai-header" title="Kéo thanh này để di chuyển khung AI">
+      <div class="ai-header-left">
+        <span class="fn-drag-grip" aria-hidden="true">⋮⋮</span>
+        <span class="ai-header-title">AI Tutor</span>
+        <span id="ai-context-badge" class="ai-context-badge is-free">Hỏi tự do</span>
+      </div>
+      <div class="ai-header-actions">
+        <button type="button" id="ai-history-btn" class="fn-icon-btn" title="Xem lịch sử chat theo câu">Lịch sử</button>
+        <button type="button" id="ai-new-chat-btn" class="fn-icon-btn" title="Làm mới đoạn chat hiện tại">Mới</button>
+        <button type="button" id="ai-settings-btn" class="fn-icon-btn" title="Cài đặt Gemini API &amp; Model" aria-label="Cài đặt">⚙</button>
+        <button type="button" id="ai-minimize-btn" class="fn-icon-btn" title="Thu vào bong bóng (Esc)" aria-label="Thu gọn">−</button>
+      </div>
+    </header>
+
+    <div id="ai-chat-view" class="ai-view ai-chat-view">
+      <div id="ai-messages" class="ai-messages" role="log" aria-live="polite"></div>
+      <div id="ai-quick-bar" class="ai-quick-bar" role="group" aria-label="Gợi ý câu hỏi nhanh"></div>
+      <form id="ai-composer" class="ai-composer">
+        <textarea id="ai-input" class="ai-input" rows="1" placeholder="Hỏi về câu này hoặc kiến thức liên quan... (Enter gửi)"></textarea>
+        <button type="submit" id="ai-send-btn" class="btn btn-primary btn-sm ai-send-btn">Gửi</button>
+        <button type="button" id="ai-stop-btn" class="btn btn-secondary btn-sm ai-stop-btn" hidden>Dừng</button>
+      </form>
+    </div>
+
+    <div id="ai-settings-view" class="ai-view ai-settings-view" hidden>
+      <div class="ai-subhead">
+        <strong>Cài đặt Gemini API</strong>
+        <button type="button" id="ai-settings-back-btn" class="fn-icon-btn">← Quay lại</button>
+      </div>
+      <label class="ai-field">
+        <span>Gemini API Key</span>
+        <div class="ai-key-row">
+          <input type="password" id="ai-api-key-input" placeholder="Dán API Key (lưu cục bộ trên trình duyệt)" autocomplete="off">
+          <button type="button" id="ai-toggle-key-btn" class="fn-icon-btn">Hiện</button>
+        </div>
+        <small class="ai-hint-line">Chỉ lưu trong trình duyệt này (localStorage). Không nhập key trả phí trên máy công cộng.</small>
+      </label>
+      <label class="ai-field">
+        <span>Model Gemini</span>
+        <select id="ai-model-select">
+          <option value="gemini-flash-lite-latest">gemini-flash-lite-latest (Mặc định · Nhanh)</option>
+          <option value="gemini-2.5-flash">gemini-2.5-flash</option>
+          <option value="gemini-2.5-flash-lite">gemini-2.5-flash-lite</option>
+          <option value="gemini-2.5-pro">gemini-2.5-pro</option>
+          <option value="custom">Tùy chỉnh…</option>
+        </select>
+        <input type="text" id="ai-custom-model-input" placeholder="VD: gemini-2.5-flash" autocomplete="off" hidden>
+      </label>
+      <label class="switch-control ai-switch-row">
+        <input type="checkbox" id="ai-hint-first-toggle" switch checked>
+        <span>Gợi ý trước khi chưa trả lời (không lộ đáp án)</span>
+      </label>
+      <div class="ai-settings-actions">
+        <button type="button" id="ai-save-settings-btn" class="btn btn-primary btn-sm">Lưu</button>
+        <button type="button" id="ai-test-key-btn" class="btn btn-secondary btn-sm">Kiểm tra Key</button>
+      </div>
+      <div id="ai-test-status" class="ai-test-status" role="status"></div>
+      <div class="ai-danger-zone">
+        <button type="button" id="ai-clear-history-btn" class="btn btn-ghost btn-sm btn-danger-subtle">Xóa toàn bộ lịch sử chat</button>
+      </div>
+    </div>
+
+    <div id="ai-history-view" class="ai-view ai-history-view" hidden>
+      <div class="ai-subhead">
+        <strong>Lịch sử theo câu</strong>
+        <button type="button" id="ai-history-back-btn" class="fn-icon-btn">← Quay lại</button>
+      </div>
+      <div id="ai-history-list" class="ai-history-list"></div>
+    </div>
   </aside>
 </body>
 </html>

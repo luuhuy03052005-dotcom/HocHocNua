@@ -8,7 +8,7 @@
     SSG105: { id: 'SSG105', code: 'SSG105', subtitle: 'SSG105 — Communication & Teamwork Skills — Semester 4', dataKey: 'SSG105_DATA', isCustom: false },
     PRJ301: { id: 'PRJ301', code: 'PRJ301', subtitle: 'PRJ301 — Java Web Application Development — Semester 4', dataKey: 'PRJ301_DATA', isCustom: false },
     WDU203C: { id: 'WDU203c', code: 'WDU203c', subtitle: 'WDU203c — User Experience Design — Semester 5', dataKey: 'WDU203C_DATA', isCustom: false },
-    DINHDUONG: { id: 'DINHDUONG', code: 'DINHDUONG', subtitle: 'Dinh dưỡng thực phẩm', isCustom: false }
+    DINHDUONG: { id: 'DINHDUONG', code: 'DINHDUONG', subtitle: 'DINHDUONG — Dinh dưỡng thực phẩm', dataKey: 'DINHDUONG_DATA', isCustom: false }
   };
   let questions = [];
   let activeTabId = 'tab-practice';
@@ -67,33 +67,6 @@
       seenStems.add(stem);
       return true;
     });
-  }
-
-  async function loadNutritionQuestions() {
-    const response = await fetch('data/Bo_de_dinh_duong_200_cau_101_300.json');
-    if (!response.ok) throw new Error('HTTP ' + response.status);
-    const data = await response.json();
-    const chapters = new Map(data.sources.map((chapter) => [chapter.chapter, 'Chương ' + chapter.chapter + ' — ' + chapter.title]));
-    return {
-      meta: { title: data.title, topics: Array.from(chapters.values()) },
-      questions: data.questions.map((question) => {
-        const isFillBlank = question.type === 'fill_blank';
-        return {
-          id: question.number,
-          sourceNumber: question.number,
-          topic: chapters.get(question.chapter),
-          question: question.question,
-          explanation: question.explanation,
-          options: isFillBlank ? [] : Object.entries(question.options).map(([key, text]) => ({ key, text })),
-          correctKeys: isFillBlank ? [] : [question.answer],
-          fillBlank: isFillBlank ? {
-            answer: question.answer,
-            acceptedAnswers: question.accepted_answers,
-            numericAnswer: question.numeric_answer
-          } : undefined
-        };
-      })
-    };
   }
 
   function populateTopicSelects(rawData) {
@@ -191,6 +164,7 @@
     SWTApp.exam?.onTabActivated(activeTabId);
     SWTApp.keyword?.onTabActivated(activeTabId);
     SWTApp.customSets?.onTabActivated?.(activeTabId);
+    SWTApp.aiChat?.syncContext?.();
   }
 
   function initTabs() {
@@ -366,17 +340,7 @@
           questions: currentCourse.customSet.questions || []
         }
       : (window[currentCourse.dataKey] || { meta: {}, questions: [] });
-    let loadError = '';
-    if (currentCourse === COURSE_CONFIG.DINHDUONG) {
-      try {
-        raw = await loadNutritionQuestions();
-      } catch (error) {
-        console.error('Không tải được bộ đề Dinh dưỡng', error);
-        loadError = window.location.protocol === 'file:'
-          ? 'Hãy mở trang qua máy chủ HTTP để tải bộ đề Dinh dưỡng từ file JSON.'
-          : 'Không tải được bộ đề Dinh dưỡng. Hãy tải lại trang để thử lại.';
-      }
-    }
+    const loadError = '';
     questions = prepareQuestions(raw);
 
     applyTheme(SWTApp.storage.getPrefs().theme);
@@ -397,6 +361,7 @@
     SWTApp.keyword?.init(questions);
     SWTApp.study?.init(currentCourse.isCustom ? currentCourse.id : currentCourse.code);
     SWTApp.customSets?.init?.();
+    SWTApp.aiChat?.init?.();
     updateHeaderStats();
 
     const initialTab = new URLSearchParams(window.location.search).get('tab');

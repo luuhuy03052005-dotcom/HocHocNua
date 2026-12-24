@@ -12,7 +12,7 @@
     if (up === 'SSG105') return 'ssg105_progress_v1';
     if (up === 'PRJ301') return 'prj301_progress_v1';
     if (up === 'WDU203C') return 'wdu203c_progress_v1';
-    if (up === 'DINHDUONG') return 'dinhduong_progress_v1';
+    if (up === 'DINHDUONG') return 'dinhduong_v2_progress_v1';
     return 'custom_' + raw.toLowerCase().replace(/[^a-z0-9_-]/g, '_') + '_progress_v1';
   }
   const STORAGE_KEY = storageKeyForCourse(upperCourse.startsWith('C_') ? rawCourse : upperCourse);

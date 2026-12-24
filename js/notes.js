@@ -6,6 +6,7 @@
   const MIN_H = 230;
   const DEFAULT_W = 340;
   const DEFAULT_H = 380;
+  const SWTApp = (window.SWTApp = window.SWTApp || {});
 
   let state = {
     isOpen: false,
@@ -250,6 +251,15 @@
       updateBubbleBadge();
     }
 
+    function bringToFront() {
+      if (typeof SWTApp.floatingZ === 'function') {
+        SWTApp.floatingZ('notes');
+      } else {
+        panel.style.zIndex = '963';
+        bubble.style.zIndex = '964';
+      }
+    }
+
     function setOpen(nextOpen) {
       state.isOpen = Boolean(nextOpen);
       resetDeleteConfirm();
@@ -259,6 +269,7 @@
         applyPanelRect();
         renderStrip();
         renderActiveNote();
+        bringToFront();
       } else {
         syncCurrentNoteFromDom();
         panel.hidden = true;
@@ -268,6 +279,45 @@
       updateBubbleBadge();
       saveStateNow();
     }
+
+    panel.addEventListener('pointerdown', () => bringToFront());
+
+    function appendContent({ title, html }) {
+      const cleanHtml = String(html || '').trim();
+      if (!cleanHtml) return;
+      if (!state.isOpen) {
+        setOpen(true);
+      } else {
+        syncCurrentNoteFromDom();
+        bringToFront();
+      }
+      const note = getActiveNote();
+      if (!note) return;
+      const hasExisting = Boolean((note.html || '').replace(/<[^>]*>/g, '').trim());
+      const headerHtml = title
+        ? '<div style="margin-top:' + (hasExisting ? '10px' : '0') + ';font-weight:700;color:#2563eb;">' + escapeHtml(title) + '</div>'
+        : (hasExisting ? '<hr style="border:0;border-top:1px dashed #cbd5e1;margin:8px 0;">' : '');
+      note.html = (hasExisting ? note.html : '') + headerHtml + cleanHtml + '<div><br></div>';
+      note.updatedAt = Date.now();
+      renderActiveNote();
+      renderStrip();
+      updateBubbleBadge();
+      saveStateNow();
+      editor.scrollTop = editor.scrollHeight;
+    }
+
+    SWTApp.notes = {
+      appendContent,
+      focusPanel() {
+        if (!state.isOpen) setOpen(true);
+        else bringToFront();
+      },
+      setZIndex(panelZ) {
+        panel.style.zIndex = String(panelZ);
+        bubble.style.zIndex = String(panelZ + 1);
+      },
+      isOpen: () => state.isOpen
+    };
 
     // --- Bubble Drag + Click ---
     let bDrag = null;

@@ -594,6 +594,7 @@
       renderImages(byId('practice-images'), []);
       setDisabledList(actionIds, true);
       updateQuickControls(null);
+      SWTApp.aiChat?.syncContext?.();
       return;
     }
 
@@ -686,6 +687,7 @@
     setText('practice-back-explanation', graded ? q.explanation : '');
     syncPracticeFlip();
     updateClusterProgress();
+    SWTApp.aiChat?.syncContext?.();
   }
 
   function animatePracticeChange(direction) {
@@ -729,7 +731,11 @@
 
   function syncPracticeFlip() {
     const { byId } = SWTApp.utils;
-    byId('practice-flip-inner')?.classList.toggle('is-flipped', practiceFlipped);
+    const inner = byId('practice-flip-inner');
+    const changed = inner && inner.classList.contains('is-flipped') !== practiceFlipped;
+    const previousHeight = inner?.getBoundingClientRect().height;
+    if (changed) inner.getAnimations().forEach((animation) => animation.cancel());
+    inner?.classList.toggle('is-flipped', practiceFlipped);
     const front = byId('practice-front');
     const back = byId('practice-back');
     if (front && back) {
@@ -739,6 +745,13 @@
       back.setAttribute('aria-hidden', String(!practiceFlipped));
     }
     byId('practice-flip-hint')?.setAttribute('aria-pressed', String(practiceFlipped));
+    if (changed && previousHeight > 0 && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      inner.animate(
+        [{ height: previousHeight + 'px' }, { height: inner.getBoundingClientRect().height + 'px' }],
+        { duration: 280, easing: 'ease-in-out' }
+      );
+    }
+    SWTApp.aiChat?.syncContext?.();
   }
 
   function flipPracticeCard() {
@@ -978,7 +991,11 @@
   }
 
   const isFlipped = () => SWTApp.utils.byId('fc-card')?.dataset.flipped === 'true';
-  const setFlipped = (val) => { const c = SWTApp.utils.byId('fc-card'); if (c) c.dataset.flipped = val ? 'true' : 'false'; };
+  const setFlipped = (val) => {
+    const c = SWTApp.utils.byId('fc-card');
+    if (c) c.dataset.flipped = val ? 'true' : 'false';
+    SWTApp.aiChat?.syncContext?.();
+  };
 
   function buildFlashcardDeck() {
     const { byId } = SWTApp.utils;
@@ -1003,6 +1020,7 @@
       renderImages(byId('fc-images'), []);
       SWTApp.conceptHelper?.resetConceptBox(byId('fc-concept-btn'), byId('fc-concept-box'));
       setDisabledList(btns, true);
+      SWTApp.aiChat?.syncContext?.();
       return;
     }
 
@@ -1037,6 +1055,7 @@
     });
     if (q.fillBlank) ansBox.appendChild(el('div', 'fc-correct-line is-correct', q.fillBlank.answer));
     if (q.explanation) ansBox.appendChild(el('p', 'fc-explanation', q.explanation));
+    SWTApp.aiChat?.syncContext?.();
   }
 
   function gradeCard(level) {
@@ -1214,7 +1233,42 @@
           if (fcIndex >= fcDeck.length) fcIndex = 0;
           renderFlashcard();
         }
+        SWTApp.aiChat?.syncContext?.();
       }
+    },
+    getActiveContext(tabId) {
+      if (tabId === 'tab-flashcard') {
+        const q = fcDeck[fcIndex] || null;
+        if (!q) return { source: 'flashcard', question: null, status: 'free' };
+        const flipped = isFlipped();
+        return {
+          source: 'flashcard',
+          question: q,
+          status: flipped ? 'flipped' : 'unanswered',
+          selectedKeys: [],
+          graded: flipped,
+          flipped
+        };
+      }
+      const q = deck[index] || null;
+      if (!q) return { source: 'practice', question: null, status: 'free' };
+      const selArr = Array.from(selectedKeys);
+      let status = 'unanswered';
+      if (graded) {
+        status = wasRevealed ? 'flipped' : (lastCorrect ? 'correct' : 'wrong');
+      } else if (selArr.length > 0) {
+        status = 'selected';
+      }
+      return {
+        source: 'practice',
+        question: q,
+        status,
+        selectedKeys: selArr,
+        graded,
+        wasRevealed,
+        lastCorrect,
+        flipped: practiceFlipped
+      };
     },
     startCustomSet(ids, label) {
       if (!Array.isArray(ids) || ids.length === 0) return;
